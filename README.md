@@ -14,7 +14,7 @@
 
 | 경로 | 내용 |
 |---|---|
-| **`report/`** | 분석 리포트 본문 ([`UPBIT.md`](report/UPBIT.md), 554줄) |
+| **`report/`** | 분석 리포트 본문 ([`UPBIT.md`](report/UPBIT.md)) + 전수표 [`listing-config-signal.md`](report/listing-config-signal.md)·[`delisting-wallet-signal.md`](report/delisting-wallet-signal.md) |
 | **`data/`** | **자료** — 정적 분석으로 앱에서 추출·복호화한 산출물 |
 | `data/strings/` | 복호화 문자열 (`decrypted_strings_bulk.tsv` 9,603행 등), URL 표, 커버리지 |
 | `data/endpoints/` | **API 지도** (`endpoints.tsv` 432행), 요청 클래스 맵, 호스트 목록, 콜사이트 덤프(`callsites/`) |
@@ -50,13 +50,13 @@
 ```
 GET https://ccx.upbit.com/api/v1/status/network/histories?currency=<코인>&net_type=<망>&page=1&per=50
 ```
-상장 코인은 거래지원 공지 **수주~수개월 전**에 `paused` 지갑 config가 생기고 지금도 공개 조회된다 — **DIA는 공지 68일 전**(2026-10-16 벌크배치). **한계**: 어떤 티커가 배치에 있는지 열거하는 공개 경로가 없어, 티커를 알거나 유니버스를 스윕해야 한다.
+상장 코인은 거래지원 공지 **수주~수개월 전**에 `paused` 지갑 config가 생기고 지금도 공개 조회된다 — **2026-10-16 단일 배치 23개 코인이 10-19~12-23(10주)에 걸쳐 순차 상장**(DIA +68일). 전수표: **[`report/listing-config-signal.md`](report/listing-config-signal.md)**. **한계**: 어떤 티커가 배치에 있는지 열거하는 공개 경로가 없어, 티커를 알거나 유니버스를 스윕해야 한다.
 
-### ✅ 상폐/유의 지갑 메시지 (실전 선점 가능)
+### ⚠️ 상폐/유의 지갑 메시지 (공지와 동시 — 선점 아님, 정정)
 ```
 GET https://ccx.upbit.com/api/v1/status/wallet   # message에 '**유의종목 지정' / '**거래지원 종료'
 ```
-전체 스냅샷을 폴링하면 유의/종료 공지를 동시~수분 선행으로 잡는다(XCN +13분). 열거 불필요 → **바로 쓸 수 있음**. 탐지기: [`tools/monitor/wallet_signal.py`](tools/monitor/wallet_signal.py)
+전수 실측 결과 지갑 상태변화는 유의 공지보다 **3~20초 뒤**(앞서지 않음). 이전의 'XCN +13분'은 XCN의 둘째 공지만 이긴 것 → 지갑은 공지의 **실시간 미러**일 뿐. 상세·정정: **[`report/delisting-wallet-signal.md`](report/delisting-wallet-signal.md)**. 탐지기: [`tools/monitor/wallet_signal.py`](tools/monitor/wallet_signal.py)
 
 ### ❌ 나머지는 전부 공지 후행/무관 (기각)
 | 신호원 | 공지 대비 |
