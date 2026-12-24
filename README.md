@@ -23,7 +23,7 @@
 | `measurements/samples/` | 실제 응답 샘플 26종 (공지·마스터·뉴스·공시·광고·KV 등) |
 | `measurements/probes/` | HTTP 호출 로그(`httpprobe3/4.log`), 폴링 지연 측정(`poll_measure.*`) |
 | **`tools/`** | **스크립트** (기능별) |
-| `tools/monitor/` | 🤖 `upbit_monitor.py` — 공지·마스터·뉴스·공시 변화 감시 봇 |
+| `tools/monitor/` | 🤖 `upbit_monitor.py` — 공지·마스터·뉴스·공시 감시 봇 / `wallet_signal.py` — **지갑상태 선행신호** 감시 |
 | `tools/http/` | 공개 엔드포인트 프로브·폴링 지연 측정 |
 | `tools/decrypt/` | 문자열 복호화(표준·새 형식), 상수 추출, Java 평가기 |
 | `tools/endpoints/` | API 지도 생성, 콜사이트 추출, 소스 검색 |
@@ -42,31 +42,40 @@
 
 ---
 
-## 🎯 정보 우위: "공지보다 먼저" 잡을 수 있는가
+## 🎯 정보 우위: "공지보다 먼저" 잡을 수 있는가 → **지갑 상태 API가 유일한 선행 소스**
 
-**결론: 공개 소스 중 가장 빠른 신호는 공지(announcements) API 자체이며, 그보다 앞서는 공개 신호는 (현재 기준) 없다.**
+호스트군을 나눠 전수 조사한 결과(리포트 §25), 공지에 **앞서 존재하는 공개 데이터는 입출금 지갑 상태(`status/*`)가 유일**하다.
 
-최근 상장 12건 모두 **공지가 가장 먼저** 떴고, 나머지는 전부 뒤따라온다:
+### ✅ 지갑 config 선행생성 (신규상장, 과거증명 확정)
+```
+GET https://ccx.upbit.com/api/v1/status/network/histories?currency=<코인>&net_type=<망>&page=1&per=50
+```
+상장 코인은 거래지원 공지 **수주~수개월 전**에 `paused` 지갑 config가 생기고 지금도 공개 조회된다 — **DIA는 공지 68일 전**(2026-10-16 벌크배치). **한계**: 어떤 티커가 배치에 있는지 열거하는 공개 경로가 없어, 티커를 알거나 유니버스를 스윕해야 한다.
 
-| 신호원 | 공지 대비 | 비고 |
-|---|---|---|
-| **공지 API** (`announcements`) | **기준(최전선)** | 1초 폴링 시 게시 후 ~1.1초 내 감지 (RTT ~110ms) |
-| `crix_master` / `coin_master` | 33초 ~ 5시간 **뒤** | 개시 시각·카운트다운·`PREDELISTING` 확인용 |
-| 로고 CDN `static.upbit.com/logos/{티커}.png` | 9~16분 **뒤** | GEN/DNA/DIA 로고 Last-Modified가 공지보다 늦음 → 선점 불가 (2026-12-25 실측) |
-| 공지 ID 순차 선점 `announcements/{id+1}` | **불가** | 미발행 ID는 HTTP 404 (최신 6942, 6943+ 전부 404) |
-| 푸시(FCM) | 발송·전달지연 **뒤** | 폴링이 더 빠를 것으로 추정 |
+### ✅ 상폐/유의 지갑 메시지 (실전 선점 가능)
+```
+GET https://ccx.upbit.com/api/v1/status/wallet   # message에 '**유의종목 지정' / '**거래지원 종료'
+```
+전체 스냅샷을 폴링하면 유의/종료 공지를 동시~수분 선행으로 잡는다(XCN +13분). 열거 불필요 → **바로 쓸 수 있음**. 탐지기: [`tools/monitor/wallet_signal.py`](tools/monitor/wallet_signal.py)
 
-이론상 "공지보다 먼저"일 수 있는 건 **공시 사전 공고**(`cms-disclosure-api`, 이벤트·수수료무료 등 시작 전 게시)와 **광고 캠페인 diff**뿐이나, *신규 상장 자체*가 아니라 이벤트성 정보라 선점 가치는 제한적. (리포트 §19.4)
+### ❌ 나머지는 전부 공지 후행/무관 (기각)
+| 신호원 | 공지 대비 |
+|---|---|
+| `announcements` API | **기준(공개 최전선, ~1.1초 내 감지)** |
+| 로고·국문백서 CDN (`logos/`, `whitepaper/ko/`) | 7~37분 **뒤** |
+| `crix_master`/`coin_master`, `market/all` | 33초~5시간 **뒤**, PREVIEW·선행코드 0 |
+| 광고(`ads`)·공시(`cms-disclosure`)·coin_info/pub | 미래예약 0·상장예고 0·타임스탬프 없음 |
+| 공지 ID 순차 / 푸시(FCM) | 미발행 404 / 전달지연 뒤 |
 
-→ **우위는 "독점 정보"가 아니라 "감지 속도(1초 폴링)와 자동화"에서만 나온다.**
-
----
+→ **신규상장**: 모르는 코인 선발견은 지갑 config 열거 경로(미발견) 확보가 관건. **상폐/유의**: 지갑 메시지 폴링으로 지금 바로 선점 가능.
 
 ## 🤖 바로 쓰기 — 감시 봇
 
 ```bash
-python tools/monitor/upbit_monitor.py                    # 계속 실행 (합계 ~1.6 req/s)
+python tools/monitor/upbit_monitor.py                    # 공지·마스터·뉴스·공시 (합계 ~1.6 req/s)
 python tools/monitor/upbit_monitor.py --seconds 3600 --quiet   # 1시간만
+python tools/monitor/wallet_signal.py --interval 10      # 상폐/유의 지갑 메시지 선행 감시
+python tools/monitor/wallet_signal.py --sweep TICKERS.txt # 티커 스윕으로 상장대기(paused-only) 후보 탐색
 ```
 
 | 대상 | 간격 | 알림 조건 |

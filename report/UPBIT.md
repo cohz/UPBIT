@@ -569,3 +569,59 @@ python upbit_monitor.py --seconds 3600 --quiet   # 1시간만, 통계 줄 숨김
 - 로고는 공지 **직후**(약 10분) 업로드되므로 "거래지원 안내" 공지만 잡으면 되고, 로고 폴링은 불필요.
 - 유일하게 공지보다 이를 수 있는 공개 소스는 §19.4의 **공시 사전 공고**(이벤트·수수료무료)와 **광고 캠페인 diff**뿐이며, 신규 상장 자체의 선행 신호는 아니다.
 - → 공개 루트의 최전선은 **공지 API 1초 폴링**이 맞다. 그 앞단(초안·스테이징)은 전부 비공개로 막혀 있다.
+
+---
+
+## 24. 웹소켓 protobuf 스키마 분석 (`data/resources/realtime.proto`)
+
+§18의 앱 전용 실시간 피드를 proto로 복원했다. 프레임 = `[4B 길이(BE)][1B 타입][protobuf]`. 공통 헤더 `FrontModelInfo{code, streamType(SNAPSHOT/REALTIME), timestamp}`, 전용 채널은 `PrivateFrontModelInfo{frontModelInfo, accessKeys[]}`.
+
+메시지 9종(타입바이트): Forex(0)·RecentCrix(1)·CrixTrade(2)·CrixOrderbook(3)·CrixOrder(4,전용)·ShortRecentCrix(5)·CrixEvent(6)·CrixAsset(8,전용). CrixOrder/CrixAsset은 `accessKeys` 필요(인증, 두 번째 호스트).
+
+### 상장/상폐에 직결되는 enum 2개
+- **`CrixMarketState`: `PREVIEW=0, ACTIVE=1, UNAVAILABLE=2, PREDELISTING=3, DELISTED=4`** — REST `crix_master` JSON엔 ACTIVE/DELISTED/PREDELISTING 문자열 3종만 보였는데 실시간 모델엔 **`PREVIEW`(상장 직전 미리보기)** 상태가 따로 있다. 다만 조사 결과(§25) 이 PREVIEW 값을 **공지 전에 공개로 채워주는 엔드포인트는 현재 없다**(그릇만 존재). 앱의 `/preview/v1`은 프리뷰 모드 인증일 뿐, 별도 상장예정 데이터 피드가 아니다.
+- **`MarketEventType`**: MARKET_WARNING, TRADING_SUSPENDED, PRICE_FLUCTUATIONS, TRADING_VOLUME_SOARING, DEPOSIT_AMOUNT_SOARING, GLOBAL_PRICE_DIFFERENCES, CONCENTRATION_OF_SMALL_ACCOUNTS, TRADE_FEE_STATE, MEME, MARKET_STATE. `CrixEvent`에 `warningLevel` 포함 → 앱은 유의/경보를 공지 폴링이 아니라 이 실시간 이벤트로 즉시 받는다.
+
+`RecentCrix`는 `delistingDate`/`delistingDateTime`은 담지만 `listingDate`는 없다(개시시각은 REST 마스터에서만). 가격·호가·체결 스키마는 공개 API와 동일.
+
+## 25. 공지 "전" 공개 선행신호 탐색 — 결과 (2026-12-25, 에이전트 병렬조사)
+
+§19가 "공지가 가장 먼저"임을 보였고, 공지 **게시 전**에 이벤트를 드러내는 공개 소스가 있는지 호스트군을 나눠 전수 조사했다. **하나 찾았다: 입출금 지갑 상태(`status/*`).** 나머지 후보는 모두 기각.
+
+### ✅ 찾은 것 — 지갑 상태 API가 공지에 앞선다
+
+**신규상장 — 지갑 config 선행생성 (과거증명 확정):**
+```
+GET https://ccx.upbit.com/api/v1/status/network/histories?currency=<코인>&net_type=<망>&page=1&per=50
+```
+상장 코인은 거래지원 공지 **수주~수개월 전**에 `paused` 지갑 config가 생성되고, 그 행은 지금도 공개로 조회된다. 실측(가장 오래된 행):
+
+| 코인 | 망 | config 최초생성(paused) | 거래지원 공지 | 선행 |
+|---|---|---|---|---|
+| DIA | ETH | **2026-10-16 19:17:42** | 12-23 15:50 | **~68일** |
+| BNB | BNB | 2026-10-16 19:17:41 | 12-15 11:23 | ~60일 |
+| EIGEN | ETH | 2026-10-16 19:17:42 | 11-19 | ~34일 |
+
+2026-10-16 19:17:4x 에 여러 코인 config가 1.4초 내 **벌크 생성**됨 → 상장 대기열. 이후 순차 상장으로 소진.
+- **한계(라이브 선점 제약)**: 어떤 티커가 배치에 있는지 **열거하는 공개 경로가 없다**. `network/histories`는 `currency`+`net_type`이 필수, `status/wallet`은 활성 지갑 421개만 노출(상장전 paused config는 안 보임). 즉 **티커를 이미 알아야** 선행 config를 확인 가능. 우회: 티커 유니버스를 `network/histories`로 전수 스윕해 "최초행 paused + working 이력 없음" 서명을 찾으면 차기 상장 후보(142개 샘플에선 미발견, 대상 확대 필요). `deposit_only`(입금개시)·`coin_master.created_at`은 전부 공지 **후** → 지연지표.
+
+**상폐/유의 — 지갑 메시지 선행/동시:**
+```
+GET https://ccx.upbit.com/api/v1/status/wallet   # 421개 통화 스냅샷, message 포함
+```
+message에 `**유의종목 지정` / `**거래지원 종료(예정)` 문구가 실린다. 현재 라이브 보유(9개): 0G·AHT·APE·CVC·DNT·HBD·KAVA·REI·WAVES. 이 문구/상태가 바뀌는 순간을 폴링하면 유의/종료 공지를 동시~수분 선행으로 잡는다.
+- XCN(12-24): 지갑 `paused` 22:41:57 → 유의 공지 22:55:02(**+13분 선행**). 단 같은 코인의 입출금중단 공지(22:41:43)와는 사실상 동시라, "첫 공지"를 이기는지는 상폐 표본을 더 모아 정량화 필요.
+- **열거 불필요**(전체 스냅샷 폴링) → 상폐/유의 쪽은 실전 선점 가능. 탐지기: `tools/monitor/wallet_signal.py`.
+
+### ❌ 기각한 후보 (증거와 함께)
+- **로고·국문백서 CDN**(`static.upbit.com/logos/`, `/whitepaper/ko/`): 전부 공지 **7~37분 후** 업로드. 선행 아님.
+- **공지 ID 순차**(`announcements/{id+1}`): 미발행 ID는 404.
+- **crix_master / market/all**: PREVIEW·미래 listingDate·선행 코드 0개. 등록은 공지보다 33초~5시간 뒤. 공개 웹소켓은 모르는 코드 구독 불가.
+- **광고**(`ads/v1/ads`): 미래 startedAt 0개, 상장 배너 자체 없음.
+- **공시**(`cms-disclosure`): 상장 사전예고 0건(사전공시는 전부 기존 상장코인 이벤트).
+- **coin-report / news**: 피드 노후화(2025-10 이후 신규 없음).
+- **coin_info/pub**(`api-manager`): "not published yet" 게이팅은 있으나 BONK가 9월부터 PUB·미거래 → 상장과 느슨, body에 타임스탬프 없음. 깨끗한 신호 아님.
+- **popup_groups / banner_groups / KV / graphql**: 상장 관련 선행 엔트리 없음.
+
+### 결론
+공개 신호 중 **공지에 앞서 존재하는 데이터는 "상장 지갑 config"가 유일**하다(DIA 68일 전, 확정). 단 열거 경로가 없어 라이브 선점은 티커 사전지정 또는 유니버스 스윕이 필요하다. **상폐/유의는 지갑 메시지 폴링으로 공지와 동시~수분 선점 가능.** 신규상장 개시 자체의 "모르는 코인 선발견"은 여전히 열거 경로(미발견) 확보가 관건이다.
