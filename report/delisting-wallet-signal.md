@@ -55,6 +55,21 @@ GET https://ccx.upbit.com/api/v1/status/network/histories?...   # 상태변화 �
 - 유의 지정 → 거래지원 종료까지는 **수주** 간격(예: WAVES 유의 11-10 → 종료 12-11, 약 31일; CVC·REI 유의 11-27 → 종료 12-17~18). 유의 공지를 잡으면 상폐 일정은 공지 본문으로 충분히 앞서 안다.
 - 입출금 중단(paused) 자체는 거래 유의/종료 공지와 **별도 공지**로 먼저 뜨기도 한다(XCN: 입출금중단 22:41 → 유의 22:55). 단 둘 다 announcements API에 올라오므로 공지 폴링으로 동일하게 잡힌다.
 
+## 기계판독 상폐 캘린더 — crix_master `PREDELISTING` (라이브 2026-12-25 08:09 KST)
+
+`crix-static.upbit.com/v2/crix_master`(gzip JSON)의 `marketState=="PREDELISTING"` + `delistingDate` = **예정된 거래종료일을 날짜로** 노출(지갑 메시지보다 다루기 쉬운 공식 소스). 현재 5종:
+
+| 코인 | 거래종료 예정일 | 마켓 |
+|---|---|---|
+| WAVES | 2027-01-11 | KRW·BTC |
+| AHT | 2027-01-18 | KRW·BTC·USDT |
+| REI | 2027-01-18 | BTC |
+| CVC | 2027-01-18 | KRW·BTC |
+| INIT | 2027-01-25 | BTC·USDT |
+
+- 공지(유의지정)와 **동일 정보**지만 기계판독이 쉬워 보유리스크 자동회피/대시보드에 적합.
+- `delistingDate`가 미래값으로 떠 있는 동안 보유 중이면 종료 전 정리 판단에 활용. (선행 secret은 아님 — 공지와 같은 시점에 반영)
+
 ## 정정 사항
 
 - 이전 리포트/README의 '상폐·유의 지갑 메시지로 공지 수분 선행(실전 선점 가능)'은 **과대평가**였다. 실측상 지갑은 공지 수초 뒤. 선행 공개신호로 확인된 것은 **신규 상장 지갑 config(수주 전)** 뿐이다 → `listing_report.md`.
