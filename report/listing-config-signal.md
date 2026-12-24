@@ -7,7 +7,7 @@
 GET https://ccx.upbit.com/api/v1/status/network/histories?currency=<코인>&net_type=<망>&page=1&per=50
 ```
 - 대상: `announcements`(category=trade) '신규 거래지원' 공지에서 추출한 코인 **150개** (2025-07~2026-12).
-- `net_type`은 후보 탐색으로 해석 → **114개 해결 / 36개 미해결**(네이티브 체인 내부명 미상).
+- `net_type`은 후보 탐색으로 해석 → **118개 해결 / 29개 하드경계(조회불가) / 3개 비(非)crix코드**. 자세한 해결루트·경계는 하단 전용 섹션 참조.
 - **config 최초생성** = histories 가장 오래된 행. **lead = 공지 − config생성**(양수=공지보다 먼저).
 - ⚠️ histories는 최근 행만 보존(코인당 3~14행) → 오래전 상장 코인은 원래 config가 밀려나 lead≈0. 큰 선행은 **2026-10 이후** 코인에서 관측됨.
 
@@ -160,8 +160,20 @@ GET https://ccx.upbit.com/api/v1/status/network/histories?currency=<코인>&net_
 | 2025-07-11T13:42 | ENA | ETH | 2025-07-11T14:31:52 | paused | +-0.0일 | 당일/보존밀림 |
 | 2025-07-10T12:30 | BABY | BABY | 2025-07-10T13:21:29 | paused | +-0.0일 | 당일/보존밀림 |
 
-## net_type 미해결 36개 (추후 보완)
-`GEN, NOT, JOE, SAPIEN, STABLE, OUSD, AXIS, PONS, POD, CASHCAT, HEMI, CP, QUID, HOME, AI, OPG, CTR, UP2, VVV, MEGA, KAT, EDGE, ELSA, ZK, TRUST, CPOOL, ZORA, MIRA, B3, RESOLV, TOSHI, AVNT, LINEA, AERO, IP, OP`
+## net_type 미해결 36개 — 해결루트 + 하드 경계 (2026-12-25 재조사)
+
+해결 경로: ① `net_type=ETH&page=1&per=3` 1콜로 currency 분류(400=crix無 / 404=crix有·他net / 200=ETH). ② crix有면 전체 유효 net(현재 약 75개)로 스윕. 유효 net은 GEN(유효 currency)에 대해 400 안 나는 문자열로 열거.
+
+**이번에 해결 (4개):** `JOE→AVAX, MEGA→MEGAETH, ZK→ZKSYNC, OP→OPTIMISM`. 추가로 유효 net 7개 신규 발견(FRAX·AURORA·LISK·IOTA·VANA·BOB·PEAQ).
+
+**하드 경계로 확정 — public 경로로 해결 불가 (29개):**
+`GEN, NOT, SAPIEN, STABLE, OUSD, AXIS, PONS, POD, CASHCAT, CP, QUID, HOME, AI, OPG, CTR, UP2, VVV, KAT, EDGE, ELSA, TRUST, ZORA, MIRA, B3, RESOLV, TOSHI, AVNT, LINEA, AERO`
+- crix에는 **존재(404)** 하나 **약 75개 유효 net 전체에서 200이 없음** = histories로 조회 가능한 지갑 config 부재.
+- 원인 확정: 이들 다수가 **USDT 마켓** 상장(예: ZORA·TOSHI·AERO·AVNT·LINEA·GEN = `CRIX.UPBIT.USDT-*`, B3=KRW, RESOLV=DELISTED)이며 **Base/Linea/Story 체인**이다. 그런데 `net_type=BASE/LINEA/STORY`(심지어 `ETHEREUM`)는 **전부 400 "net_type does not have a valid value"** — 업비트 histories API가 이 체인명을 net 문자열로 **받지 않는다**. → 해당 체인 코인은 이 공개 경로로 net_type·config 조회가 원천 불가.
+
+**crix 베이스 코드가 아님 — 400 (3개):** `HEMI, CPOOL, IP` (티커 자체가 crix_master에 없음; 상장코드 상이 추정).
+
+> **상장신호(EDGE A)에의 함의**: paused-config 선행신호는 **net 문자열이 API 수용 어휘에 있는 체인(주요 지원 체인·KRW/기성 net)에서만 관측 가능**하다. Base/Linea/Story 계열 USDT 마켓 상장은 이 경로로 신호가 노출되지 않는다 → 신호 커버리지의 구조적 한계.
 
 ## 한계 — 왜 '라이브 선점'엔 열거가 필요한가
 
