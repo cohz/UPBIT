@@ -1,0 +1,8 @@
+{"type": "info", "text": "string path length: 0"}
+{"type": "info", "text": "reflective char[]: 4 [\u0000,A,€]"}
+{"type": "info", "text": "Character box 0: \u0000"}
+{"type": "info", "text": "toCharArray round trip: 4"}
+{"type": "info", "text": "decrypt, zeros from string ERR Error: java.lang.ArrayIndexOutOfBoundsException: length=0; index=2"}
+{"type": "info", "text": "decrypt, zeros reflective: null"}
+{"type": "info", "text": "decrypt, char boxed ERR TypeError: not a function"}
+{"type": "done"}

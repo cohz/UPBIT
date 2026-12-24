@@ -1,0 +1,93 @@
+// Probes the hidden c(long, long, long, int) around the first call site of
+// KrUrls. The inputs are precomputed decimal strings (see gen_csample.py) and
+// boxed with Long.valueOf(String), so no 64-bit arithmetic is needed here.
+// Hooks only OkHttp, the configuration that already worked once.
+//
+// Frida 17 does not bundle the Java bridge; the host prepends it as `bridge`.
+var Java = (typeof bridge !== 'undefined') ? (bridge.default || bridge.Java || bridge) : undefined;
+
+var INPUTS = __INPUTS__;
+
+function log(text) {
+    send({ type: 'info', text: String(text) });
+}
+
+// OkHttp's method names are obfuscated in this build, so pick the hooks by
+// signature: Request.Builder.url(HttpUrl or String).
+function hookOkHttp() {
+    var Builder = Java.use('okhttp3.Request$Builder');
+    var methods = Builder.class.getDeclaredMethods();
+    var count = 0;
+    for (var i = 0; i < methods.length; i++) {
+        var m = methods[i];
+        var types = m.getParameterTypes();
+        if (types.length !== 1 || String(m.getReturnType().getName()) !== 'okhttp3.Request$Builder') {
+            continue;
+        }
+        var typeName = String(types[0].getName());
+        if (typeName !== 'okhttp3.HttpUrl' && typeName !== 'java.lang.String') {
+            continue;
+        }
+        var target = Builder[String(m.getName())].overload(typeName);
+        (function (t) {
+            t.implementation = function () {
+                send({ type: 'http', url: String(arguments[0]) });
+                return t.call(this, arguments[0]);
+            };
+        })(target);
+        count++;
+    }
+    log('okhttp hooks: ' + count);
+}
+
+// The decryptor resolves a and c through the obfuscation runtime; the hash is
+// the runtime's cache key and the two leading values are the constants the
+// decryptor passes for that member (see KrUrls.a).
+function resolve(name, params, cacheHash) {
+    var X = Java.use('j.xKmt');
+    var cached = X.S9sc.overload('int').call(X, cacheHash);
+    if (cached !== null) {
+        return cached;
+    }
+    return X.aj6e.overload('int', 'int', 'char', 'int', 'boolean', 'java.lang.String', '[Ljava.lang.Class;')
+            .call(X, name === 'a' ? 1460 : 54, name === 'a' ? 12 : 6, String.fromCharCode(0),
+                    name === 'a' ? -2009411190 : 1266383861, false, name, Java.array('java.lang.Class', params));
+}
+
+setTimeout(function () {
+    Java.perform(function () {
+        try {
+            hookOkHttp();
+        } catch (e) {
+            log('hookOkHttp: ' + String(e).slice(0, 200));
+        }
+        try {
+            var Method = Java.use('java.lang.reflect.Method');
+            var inv = Method.invoke.overload('java.lang.Object', '[Ljava.lang.Object;');
+            var Integer = Java.use('java.lang.Integer');
+            var Long = Java.use('java.lang.Long');
+            var valueOfInt = Integer.valueOf.overload('int');
+            var valueOfString = Long.valueOf.overload('java.lang.String');
+            var cMethod = Java.cast(resolve('c', [Long.TYPE.value, Long.TYPE.value, Long.TYPE.value, Integer.TYPE.value], 1645332859), Method);
+            log('c: ' + String(cMethod.getDeclaringClass().getName()));
+            var out = [];
+            for (var i = 0; i < INPUTS.length; i++) {
+                var probe = INPUTS[i];
+                var args = Java.array('java.lang.Object', [
+                    valueOfString.call(Long, probe[1]), valueOfString.call(Long, probe[2]),
+                    valueOfString.call(Long, probe[3]), valueOfInt.call(Integer, probe[4])]);
+                out.push(probe[0] + '\t' + probe[1] + '\t' + probe[2] + '\t' + probe[4] + '\t' + probe[3] + '\t' + String(inv.call(cMethod, null, args)));
+                if ((i % 25) === 24) {
+                    send({ type: 'csamples', rows: out });
+                    out = [];
+                }
+            }
+            send({ type: 'csamples', rows: out });
+            log('c samples done: ' + INPUTS.length);
+        } catch (e) {
+            send({ type: 'csamples', rows: [] });
+            log('sample: ' + String(e).slice(0, 200));
+        }
+        log('done');
+    });
+}, 1000);

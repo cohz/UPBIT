@@ -1,0 +1,13 @@
+{"type": "info", "text": "ct: CRIX_TRADE name=CRIX_TRADE"}
+{"type": "info", "text": "ct values: [UNKNOWN, CRIX_TRADE, CRIX_ORDERBOOK, FOREX, RECENT_CRIX, CRIX_ORDER, SHORT_RECENT_CRIX, CRIX_EVENT, CRIX_ASSET]"}
+{"type": "info", "text": "iface: BaF4,aj6e"}
+{"type": "info", "text": "x5we ctors: public j.x5We(com.dunamu.exchange.realtime.command.CommandType,j.x5We$S4y6,int) || public j.x5We(com.dunamu.exchange.realtime.command.CommandType,j.x5We$S4y6,int,int,kotlin.jvm.internal.DefaultConstructorMarker)"}
+{"type": "info", "text": "provider: org.probe.WsProvider2@54a11ec class=org.probe.WsProvider2"}
+{"type": "info", "text": "ctor: RealTimeSingleCommand(type=CRIX_TRADE, priority=0, codeList=[], isOnlySnapshot=false)"}
+{"type": "info", "text": "OCBc.S4y6: [{\"type\":\"crixTrade\",\"codes\":[\"KRW-BTC\"]},{\"ticket\":\"upbit_android-1.39.0-68fa9ef5-9642-4ff8-820e-a8bad82ea4a8\"},{\"format\":\"PRTBUF_LIST\"}]"}
+{"type": "info", "text": "cmd.toString: RealTimeSingleCommand(type=CRIX_TRADE, priority=0, codeList=[KRW-BTC], isOnlySnapshot=false)"}
+{"type": "info", "text": "D1A0.aj6e: upbit_android-1.39.0-68fa9ef5-9642-4ff8-820e-a8bad82ea4a8"}
+{"type": "info", "text": "D1A0.S4y6: 2017_cryptocurrenty_kad5020dcf50ab9a4"}
+{"type": "info", "text": "cmd.S4y6: crixTradenormal"}
+{"type": "info", "text": "cmd.aj6e: 0"}
+{"type": "done"}

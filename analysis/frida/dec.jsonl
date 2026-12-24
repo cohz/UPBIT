@@ -1,0 +1,40 @@
+{"type": "info", "text": "okhttp hooks: 5"}
+{"type": "info", "text": "decryptors hooked: 25, failed: 1"}
+{"type": "info", "text": "cache j.xKmt: TypeError: not a function"}
+{"type": "info", "text": "cache j.xKmt_1: Error: java.lang.ClassNotFoundException: Didn't find class \"j.xKmt_1\" on path: DexPathList[[zip file \"/data/app/~~lL2qClPOc64yjsP3JCfpeA==/com.dunamu.exchange-9Lj1-PSjIRH5crVb2lrUnQ==/base.apk\"],nativeLibraryDirectories=[/data/app/~~lL2qClPOc64yjsP3JCfpeA==/com.dunamu.exchange-9Lj1-PSjIRH5crVb2lrUnQ==/lib/arm, /data/app/~~lL2qClPOc64yjsP3JCfpeA==/com.dunamu.exchange-9Lj1-PSjIRH5crVb2lrUnQ==/base.apk!/lib/armeabi-v7a, /system/lib, /system/vendor/lib]]"}
+{"type": "info", "text": "cache j.catQ: Error: java.lang.ClassNotFoundException: Didn't find class \"j.catQ\" on path: DexPathList[[zip file \"/data/app/~~lL2qClPOc64yjsP3JCfpeA==/com.dunamu.exchange-9Lj1-PSjIRH5crVb2lrUnQ==/base.apk\"],nativeLibraryDirectories=[/data/app/~~lL2qClPOc64yjsP3JCfpeA==/com.dunamu.exchange-9Lj1-PSjIRH5crVb2lrUnQ==/lib/arm, /data/app/~~lL2qClPOc64yjsP3JCfpeA==/com.dunamu.exchange-9Lj1-PSjIRH5crVb2lrUnQ==/base.apk!/lib/armeabi-v7a, /system/lib, /system/vendor/lib]]"}
+{"type": "info", "text": "ready"}
+{"type": "http", "url": "https://ctfv8e.cdn-settings.appsflyersdk.com/android/v2/a095b5363ff70373f69579f60d4cdfaec46ee7d3d812d49001e7363f5b5fdbd9/settings"}
+{"type": "http", "url": "https://ctfv8e.launches.appsflyersdk.com/api/v6.18/androidevent?app_id=com.dunamu.exchange&buildnumber=6.18.1"}
+{"type": "http", "url": "https://ads-content.upbit.com/5fc06aa2-b9a5-4551-be7d-dee39028fbf8.jpg"}
+{"type": "http", "url": "https://ads-content.upbit.com/5fc06aa2-b9a5-4551-be7d-dee39028fbf8.jpg"}
+{"type": "http", "url": "https://ads-content.upbit.com/..."}
+{"type": "http", "url": "https://ads-content.upbit.com/"}
+{"type": "http", "url": "https://ads-content.upbit.com/..."}
+{"type": "http", "url": "https://ads-content.upbit.com/5fc06aa2-b9a5-4551-be7d-dee39028fbf8.jpg"}
+{"type": "http", "url": "https://ads-content.upbit.com/10910ab6-39d4-4fa9-b0a5-846bf13f2bad.jpg"}
+{"type": "http", "url": "https://ads-content.upbit.com/10910ab6-39d4-4fa9-b0a5-846bf13f2bad.jpg"}
+{"type": "http", "url": "https://ads-content.upbit.com/..."}
+{"type": "http", "url": "https://ads-content.upbit.com/"}
+{"type": "http", "url": "https://ads-content.upbit.com/10910ab6-39d4-4fa9-b0a5-846bf13f2bad.jpg"}
+{"type": "http", "url": "https://ads-content.upbit.com/f78445de-fed4-46c3-aaa9-22a19330e723.jpg"}
+{"type": "http", "url": "https://ads-content.upbit.com/f78445de-fed4-46c3-aaa9-22a19330e723.jpg"}
+{"type": "http", "url": "https://ads-content.upbit.com/..."}
+{"type": "http", "url": "https://ads-content.upbit.com/"}
+{"type": "http", "url": "https://ads-content.upbit.com/f78445de-fed4-46c3-aaa9-22a19330e723.jpg"}
+{"type": "http", "url": "https://ads-content.upbit.com/9850c733-22c3-4a4b-8892-f065d3363421.jpg"}
+{"type": "http", "url": "https://ads-content.upbit.com/9850c733-22c3-4a4b-8892-f065d3363421.jpg"}
+{"type": "http", "url": "https://ads-content.upbit.com/..."}
+{"type": "http", "url": "https://ads-content.upbit.com/"}
+{"type": "http", "url": "https://ads-content.upbit.com/9850c733-22c3-4a4b-8892-f065d3363421.jpg"}
+{"type": "http", "url": "https://api2.amplitude.com/2/httpapi"}
+{"type": "http", "url": "https://api-manager.upbit.com/api/v1/kv/hybrid_allow_hosts?nonce=1798080426123"}
+{"type": "http", "url": "https://api-manager.upbit.com/"}
+{"type": "http", "url": "https://api-manager.upbit.com/..."}
+{"type": "http", "url": "https://pages.upbit.com/api/kr_status.json?nonce=1798080426249"}
+{"type": "http", "url": "https://pages.upbit.com/"}
+{"type": "http", "url": "https://ctfv8e.cdn-settings.appsflyersdk.com/android/v2/a095b5363ff70373f69579f60d4cdfaec46ee7d3d812d49001e7363f5b5fdbd9/settings"}
+{"type": "http", "url": "https://pages.upbit.com/..."}
+{"type": "http", "url": "https://pages.upbit.com/api/kr_status.json?nonce=1798080426249"}
+{"type": "http", "url": "https://api-manager.upbit.com/api/v1/kv/hybrid_allow_hosts?nonce=1798080426123"}
+{"type": "http", "url": "https://ctfv8e.launches.appsflyersdk.com/api/v6.18/androidevent?app_id=com.dunamu.exchange&buildnumber=6.18.1"}

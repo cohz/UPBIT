@@ -1,0 +1,38 @@
+[
+ {
+  "name": "bulk_00",
+  "jobs": 1001,
+  "calls": 2500,
+  "classes": 669
+ },
+ {
+  "name": "bulk_01",
+  "jobs": 1656,
+  "calls": 2500,
+  "classes": 674
+ },
+ {
+  "name": "bulk_02",
+  "jobs": 1551,
+  "calls": 2500,
+  "classes": 640
+ },
+ {
+  "name": "bulk_03",
+  "jobs": 971,
+  "calls": 2501,
+  "classes": 351
+ },
+ {
+  "name": "bulk_04",
+  "jobs": 953,
+  "calls": 2500,
+  "classes": 332
+ },
+ {
+  "name": "bulk_05",
+  "jobs": 1085,
+  "calls": 2129,
+  "classes": 578
+ }
+]

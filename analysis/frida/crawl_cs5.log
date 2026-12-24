@@ -1,0 +1,4 @@
+not foreground (1)
+tap (960,100) 
+not foreground (2)
+done: taps=1 relaunches=2 screens=1

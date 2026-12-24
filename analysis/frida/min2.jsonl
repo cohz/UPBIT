@@ -1,0 +1,10 @@
+{"type": "info", "text": "okhttp hooks: 4"}
+{"type": "sample", "text": null}
+{"type": "info", "text": "decryptor: 123.08 us per char (13 chars per call)"}
+{"type": "info", "text": "decryptor: 89.00 us per char (1000 chars per call)"}
+{"type": "info", "text": "list j.JZl9: Error: java.lang.ClassNotFoundException: Didn't find class \"j.JZl9\" on path: DexPathList[[zip file \"/data/app/~~lL2qClPOc64yjsP3JCfpeA==/com.dunamu.exchange-9Lj"}
+{"type": "info", "text": "j.xKmt loader: dalvik.system.PathClassLoader"}
+{"type": "jzmethods", "name": "j.xKmt", "sigs": ["$$c(int,byte,byte,)java.lang.String", "S4y6(java.lang.Object,)int", "S9sc(int,)java.lang.Object", "aj6e(int,)int", "aj6e(int,int,char,)java.lang.Object", "aj6e(int,int,char,int,boolean,java.lang.String,[Ljava.lang.Class;,)java.lang.Object", "aj6e(java.lang.String,android.content.pm.ApplicationInfo,)java.net.URL"]}
+{"type": "info", "text": "dex j.xKmt: Error: getDeclaredMethod: cannot call instance method without an instance"}
+{"type": "info", "text": "list j.catQ: Error: java.lang.ClassNotFoundException: Didn't find class \"j.catQ\" on path: DexPathList[[zip file \"/data/app/~~lL2qClPOc64yjsP3JCfpeA==/com.dunamu.exchange-9Lj"}
+{"type": "info", "text": "done"}

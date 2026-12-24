@@ -1,0 +1,20 @@
+progress 200 of 3642 5s
+progress 400 of 3642 11s
+progress 600 of 3642 16s
+progress 800 of 3642 20s
+progress 1000 of 3642 23s
+progress 1200 of 3642 25s
+progress 1400 of 3642 28s
+progress 1600 of 3642 30s
+progress 1800 of 3642 32s
+progress 2000 of 3642 34s
+progress 2200 of 3642 36s
+progress 2400 of 3642 38s
+progress 2600 of 3642 40s
+progress 2800 of 3642 42s
+progress 3000 of 3642 44s
+progress 3200 of 3642 46s
+progress 3400 of 3642 48s
+progress 3600 of 3642 50s
+classes 3642, with calls 3143, calls 47347, failed 9937, errors 29850
+slowest: [('j\\tIZt.java', 11.56), ('re\\twap\\ui\\order\\TwapOrderViewModel.java', 8.46), ('\\ui\\detail\\view\\SimpleOrderFragment.java', 5.85), ('dx\\recyclerview\\widget\\RecyclerView.java', 5.01), ('j\\xZcS.java', 4.87), ('j\\J6n.java', 4.42), ('hange\\ui\\detail\\view\\DetailActivity.java', 3.77), ('fcl\\futurewizchart\\ChartView.java', 3.34), ('urewizchart\\overlay\\CustomLineChart.java', 2.98), ('j\\SLjC.java', 2.37), ('exchange\\ui\\banking\\WalletViewModel.java', 2.27), ('urewizchart\\setting\\ChartSettingKey.java', 2.24)]

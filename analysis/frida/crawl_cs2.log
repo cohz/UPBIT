@@ -1,0 +1,5 @@
+not foreground (1)
+tap (960,100) 
+not foreground (2)
+tap (162,272) 폴더: 시스템 앱
+done: taps=2 relaunches=2 screens=1

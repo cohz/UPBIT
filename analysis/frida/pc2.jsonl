@@ -1,0 +1,79 @@
+{"type": "info", "text": "ViewConfiguration.getDoubleTapTimeout = 300"}
+{"type": "info", "text": "ViewConfiguration.getScrollBarFadeDuration = 250"}
+{"type": "info", "text": "ViewConfiguration.getGlobalActionKeyTimeout = \"500\""}
+{"type": "info", "text": "ViewConfiguration.getTapTimeout = 100"}
+{"type": "info", "text": "ViewConfiguration.getMaximumFlingVelocity = 8000"}
+{"type": "info", "text": "ViewConfiguration.getMinimumFlingVelocity = 50"}
+{"type": "info", "text": "ViewConfiguration.getEdgeSlop = 12"}
+{"type": "info", "text": "ViewConfiguration.getZoomControlsTimeout = \"3000\""}
+{"type": "info", "text": "ViewConfiguration.getJumpTapTimeout = 500"}
+{"type": "info", "text": "ViewConfiguration.getWindowTouchSlop = 16"}
+{"type": "info", "text": "ViewConfiguration.getFadingEdgeLength = 12"}
+{"type": "info", "text": "ViewConfiguration.getTouchSlop = 8"}
+{"type": "info", "text": "ViewConfiguration.getKeyRepeatTimeout = 400"}
+{"type": "info", "text": "ViewConfiguration.getLongPressTimeout = 400"}
+{"type": "info", "text": "ViewConfiguration.getKeyRepeatDelay = 50"}
+{"type": "info", "text": "ViewConfiguration.getScrollDefaultDelay = 300"}
+{"type": "info", "text": "ViewConfiguration.getPressedStateDuration = 64"}
+{"type": "info", "text": "ViewConfiguration.getScrollBarSize = 4"}
+{"type": "info", "text": "ViewConfiguration.getMaximumDrawingCacheSize = 1536000"}
+{"type": "info", "text": "ViewConfiguration.getScrollFriction = 0.014999999664723873"}
+{"type": "info", "text": "ViewConfiguration.getDeviceGlobalActionKeyTimeout ERR Error: getDeviceGlobalActionKeyTimeout: cannot call instance method without an instance"}
+{"type": "info", "text": "ViewConfiguration.getDoubleTapMinTime = 40"}
+{"type": "info", "text": "ViewConfiguration.getScaledTouchSlop = 14"}
+{"type": "info", "text": "Process.myTid = 5655"}
+{"type": "info", "text": "Process.myPid = 5085"}
+{"type": "info", "text": "Process.myUid = 10097"}
+{"type": "info", "text": "Process.getElapsedCpuTime = \"8314\""}
+{"type": "info", "text": "Process.getThreadPriority(myTid) = 0"}
+{"type": "info", "text": "Process.getThreadPriority(0) = 0"}
+{"type": "info", "text": "Process.getGidForName(\"\") = -1"}
+{"type": "info", "text": "Process.getUidForName(\"\") = -1"}
+{"type": "info", "text": "Color.rgb(0,0,0) = -16777216"}
+{"type": "info", "text": "Color.blue(0) = 0"}
+{"type": "info", "text": "Color.argb(0,0,0,0) = 0"}
+{"type": "info", "text": "Color.alpha(0) = 0"}
+{"type": "info", "text": "KeyEvent.normalizeMetaState(0) = 0"}
+{"type": "info", "text": "KeyEvent.getMaxKeyCode = 316"}
+{"type": "info", "text": "KeyEvent.getModifierMetaStateMask = 487679"}
+{"type": "info", "text": "KeyEvent.getDeadChar(0,0) = 0"}
+{"type": "info", "text": "KeyEvent.keyCodeFromString(\"\") = 0"}
+{"type": "info", "text": "KeyEvent.isModifierKey(0) = false"}
+{"type": "info", "text": "ELV.getPackedPositionGroup(0) = 0"}
+{"type": "info", "text": "ELV.getPackedPositionForGroup(0) = \"0\""}
+{"type": "info", "text": "ELV.getPackedPositionForChild(0,0) = \"-9223372036854775808\""}
+{"type": "info", "text": "ELV.getPackedPositionType(0) = 0"}
+{"type": "info", "text": "ELV.getPackedPositionChild(0) = -1"}
+{"type": "info", "text": "ELV.getPackedPositionGroup(1) = 0"}
+{"type": "info", "text": "ELV.getPackedPositionType(1) = 0"}
+{"type": "info", "text": "TypedValue.complexToFloat(0) = 0"}
+{"type": "info", "text": "TypedValue.complexToFraction(0,0,0) = 0"}
+{"type": "info", "text": "PointF.length(0,0) = 0"}
+{"type": "info", "text": "ImageFormat.getBitsPerPixel(0) = -1"}
+{"type": "info", "text": "Cdma class present ERR Error: java.lang.ClassNotFoundException: Didn't find class \"android.telephony.CdmaCellLocation\" on path: DexPathList[[zip file \"/data/app/~~lL2qClPOc64yjsP3JCfp"}
+{"type": "info", "text": "SystemClock.currentThreadTimeMillis>0 = true"}
+{"type": "info", "text": "SystemClock.elapsedRealtimeNanos>0 = true"}
+{"type": "info", "text": "TextUtils.getOffsetBefore(\"\",0) ERR Error: getOffsetBefore(): argument types do not match any of:\n\t.overload('java.lang.CharSequence', 'int')"}
+{"type": "info", "text": "TextUtils.getOffsetAfter(\"\",0) ERR Error: getOffsetAfter(): argument types do not match any of:\n\t.overload('java.lang.CharSequence', 'int')"}
+{"type": "info", "text": "TextUtils.getTrimmedLength(\"\") ERR Error: getTrimmedLength(): argument types do not match any of:\n\t.overload('java.lang.CharSequence')"}
+{"type": "info", "text": "TextUtils.getCapsMode(\"\",0,0) ERR Error: getCapsMode(): argument types do not match any of:\n\t.overload('java.lang.CharSequence', 'int', 'int')"}
+{"type": "info", "text": "TextUtils.indexOf(\"\",48,0) ERR Error: indexOf(): argument types do not match any of:\n\t.overload('java.lang.CharSequence', 'char')\n\t.overload('java.lang.CharSequence', 'java.lang.CharSequence'"}
+{"type": "info", "text": "TextUtils.indexOf(\"\",48,0,0) ERR Error: indexOf(): argument types do not match any of:\n\t.overload('java.lang.CharSequence', 'char')\n\t.overload('java.lang.CharSequence', 'java.lang.CharSequence'"}
+{"type": "info", "text": "TextUtils.lastIndexOf(\"\",48,0,0) ERR Error: lastIndexOf(): argument types do not match any of:\n\t.overload('java.lang.CharSequence', 'char')\n\t.overload('java.lang.CharSequence', 'char', 'int')\n\t.ove"}
+{"type": "info", "text": "TextUtils.lastIndexOf(\"\",48,0) ERR Error: lastIndexOf(): argument types do not match any of:\n\t.overload('java.lang.CharSequence', 'char')\n\t.overload('java.lang.CharSequence', 'char', 'int')\n\t.ove"}
+{"type": "info", "text": "View.combineMeasuredStates(0,0) = 0"}
+{"type": "info", "text": "View.getDefaultSize(0,0) = 0"}
+{"type": "info", "text": "View.resolveSize(0,0) = 0"}
+{"type": "info", "text": "View.resolveSizeAndState(0,0,0) = 0"}
+{"type": "info", "text": "View.MeasureSpec.getMode(0) ERR TypeError: cannot read property 'getMode' of undefined"}
+{"type": "info", "text": "View.MeasureSpec.getSize(0) ERR TypeError: cannot read property 'getSize' of undefined"}
+{"type": "info", "text": "View.MeasureSpec.makeMeasureSpec(0,0) ERR TypeError: cannot read property 'makeMeasureSpec' of undefined"}
+{"type": "info", "text": "Gravity.getAbsoluteGravity(0,0) = 0"}
+{"type": "info", "text": "AudioTrack.getMaxVolume = 1"}
+{"type": "info", "text": "AudioTrack.getMinVolume = 0"}
+{"type": "info", "text": "AndroidCharacter.getMirror(65) = 65"}
+{"type": "info", "text": "AndroidCharacter.getMirror(40) = 41"}
+{"type": "info", "text": "Drawable.resolveOpacity(0,0) = 0"}
+{"type": "info", "text": "MotionEvent.axisFromString(\"\") = -1"}
+{"type": "info", "text": "MotionEvent.axisFromString(\"AXIS_X\") = 0"}
+{"type": "done"}

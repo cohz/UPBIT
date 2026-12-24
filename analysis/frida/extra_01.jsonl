@@ -1,0 +1,68 @@
+{"type": "str", "batch": "extra_01", "cls": "j.gLCQ", "method": "a", "lines": 402, "text": "uma"}
+{"type": "str", "batch": "extra_01", "cls": "j.gLCQ", "method": "a", "lines": 410, "text": "vip"}
+{"type": "str", "batch": "extra_01", "cls": "j.H3XD", "method": "a", "lines": 382, "text": "more-features"}
+{"type": "str", "batch": "extra_01", "cls": "j.hbpa", "method": "a", "lines": 439, "text": "Failed to create RequestBody from attachment"}
+{"type": "str", "batch": "extra_01", "cls": "j.hbpa", "method": "a", "lines": 469, "text": "x-amz-checksum-sha256"}
+{"type": "str", "batch": "extra_01", "cls": "j.hbpa", "method": "a", "lines": 479, "text": "Content-Type"}
+{"type": "str", "batch": "extra_01", "cls": "j.HmmB", "method": "a", "lines": 501, "text": "members"}
+{"type": "str", "batch": "extra_01", "cls": "j.HmmB", "method": "a", "lines": 509, "text": "me"}
+{"type": "str", "batch": "extra_01", "cls": "j.HmmB", "method": "a", "lines": 518, "text": "async"}
+{"type": "str", "batch": "extra_01", "cls": "j.HPcQ", "method": "a", "lines": 526, "text": "InvestmentBreakdownHoldingHideLowUIM(title="}
+{"type": "str", "batch": "extra_01", "cls": "j.i7nE", "method": "a", "lines": 581, "text": "-"}
+{"type": "str", "batch": "extra_01", "cls": "j.iCeU", "method": "a", "lines": 426, "text": "USD"}
+{"type": "str", "batch": "extra_01", "cls": "j.iCeU", "method": "a", "lines": 448, "text": " "}
+{"type": "str", "batch": "extra_01", "cls": "j.IZPx", "method": "a", "lines": 402, "text": "popup_groups"}
+{"type": "str", "batch": "extra_01", "cls": "j.IZPx", "method": "a", "lines": 411, "text": "screen_key"}
+{"type": "str", "batch": "extra_01", "cls": "j.jPIJ", "method": "a", "lines": 445, "text": "toast"}
+{"type": "str", "batch": "extra_01", "cls": "j.kckM", "method": "a", "lines": 239, "text": "-"}
+{"type": "info", "batch": "extra_01", "text": "j.kfPZ_1: Error: java.lang.ClassNotFoundException: Didn't find class \"j.kfPZ_1\" on path: DexPathList[[zip file \"/data/app/~~lL2qClPOc64yjsP3JCfpeA==/com.dunamu.exchange-9"}
+{"type": "str", "batch": "extra_01", "cls": "j.lCjh", "method": "a", "lines": 438, "text": "MarketCoinListUIM(streamMap="}
+{"type": "str", "batch": "extra_01", "cls": "j.LTlV", "method": "a", "lines": 394, "text": "personal_settings"}
+{"type": "str", "batch": "extra_01", "cls": "j.LTlV", "method": "a", "lines": 403, "text": "exchange_sector_tag"}
+{"type": "str", "batch": "extra_01", "cls": "j.LTlV", "method": "a", "lines": 411, "text": "content"}
+{"type": "str", "batch": "extra_01", "cls": "j.LTlV", "method": "a", "lines": 419, "text": "key"}
+{"type": "str", "batch": "extra_01", "cls": "j.mbey", "method": "a", "lines": 400, "text": " "}
+{"type": "str", "batch": "extra_01", "cls": "j.mbey", "method": "a", "lines": 487, "text": " "}
+{"type": "str", "batch": "extra_01", "cls": "j.mdO", "method": "a", "lines": 556, "text": "WalletStatusHistoryItemUIM(date="}
+{"type": "str", "batch": "extra_01", "cls": "j.MeQa", "method": "a", "lines": 497, "text": "NEED_KYC_NEXT"}
+{"type": "str", "batch": "extra_01", "cls": "j.MeQa", "method": "a", "lines": 1044, "text": "ubt_CannotTradePopupUILogic.requestKey"}
+{"type": "info", "batch": "extra_01", "text": "j.Mk: decryptor a(int,int,char) not found"}
+{"type": "str", "batch": "extra_01", "cls": "j.mr0p", "method": "a", "lines": 372, "text": "forexmaster"}
+{"type": "str", "batch": "extra_01", "cls": "j.MTiV", "method": "a", "lines": 563, "text": "FavoriteHeaderUIM(favoriteCoinAddDeleteHeaderFItem="}
+{"type": "str", "batch": "extra_01", "cls": "j.N0Iy", "method": "a", "lines": 370, "text": "withdraws"}
+{"type": "str", "batch": "extra_01", "cls": "j.N0Iy", "method": "a", "lines": 378, "text": "phone"}
+{"type": "str", "batch": "extra_01", "cls": "j.N0Iy", "method": "a", "lines": 386, "text": "chance"}
+{"type": "str", "batch": "extra_01", "cls": "j.N0Iy", "method": "a", "lines": 394, "text": "currency"}
+{"type": "str", "batch": "extra_01", "cls": "j.Nec6", "method": "a", "lines": 460, "text": "{\"alarm_silent\":false,\"alarm_login\":true,\"alarm_trading\":true,\"alarm_watch_order\":true,\"alarm_staking\":true,\"alarm_deposit_and_withdrawal\":true,\"screen_lock_on\":false,\"screen_lock_show_asset\":true,\"screen_lock_show_coin_held\":true,\"screen_exchange_show_asset\":true,\"screen_exchange_show_coin_held\":true,\"app_lock_on\":false,\"email_acceptance\":false,\"margin_reservation\":false,\"thirdparty_confirmation\":false,\"ad_confirmation\":false,\"foreign_ip_blocking\":false,\"bittrex_thirdparty_confirmation\":false,\"withdraw_limit_confirmation\":false,\"first_krw_deposit_at\":null,\"first_fiat_deposit_at\":null,\"first_coin_deposit_at\":null,\"neo_hot_wallet_storage_confirmation\":false,\"open_api_confirmation\":false,\"trade_duty_confirmation\":false,\"third_party_agreement\":false,\"unit_currency_confirmation\":false,\"unit_currency\":\"KRW\",\"use_whitelists\":false,\"locale\":null,\"cash_receipt_info\":null,\"cash_receipt_created_at\":null,\"order_receipt_confirmation\":false,\"ad_confirmation_disabled_at\":null,\"asset_alarm_disabled_at\":\"2024-03-09T23:32:43+00:00\",\"staking_registered\":false,\"staking_v2_registered\":false,\"email_auth\":true}"}
+{"type": "str", "batch": "extra_01", "cls": "j.NFdw", "method": "a", "lines": 511, "text": "WithdrawPersonalAddressSelectionPageUIM(isErrorVisible="}
+{"type": "str", "batch": "extra_01", "cls": "j.nhhp", "method": "a", "lines": 114, "text": "/"}
+{"type": "str", "batch": "extra_01", "cls": "j.nIto", "method": "a", "lines": 542, "text": "https"}
+{"type": "str", "batch": "extra_01", "cls": "j.nIto", "method": "a", "lines": 572, "text": "https"}
+{"type": "str", "batch": "extra_01", "cls": "j.nIto", "method": "a", "lines": 603, "text": "https"}
+{"type": "str", "batch": "extra_01", "cls": "j.NIYg", "method": "a", "lines": 126, "text": "-"}
+{"type": "str", "batch": "extra_01", "cls": "j.NJ", "method": "a", "lines": 627, "text": "TwoFactorAuthUIM(type="}
+{"type": "str", "batch": "extra_01", "cls": "j.nOVW", "method": "a", "lines": 401, "text": "members"}
+{"type": "str", "batch": "extra_01", "cls": "j.nOVW", "method": "a", "lines": 410, "text": "nick"}
+{"type": "str", "batch": "extra_01", "cls": "j.nOVW", "method": "a", "lines": 418, "text": "suggestion"}
+{"type": "str", "batch": "extra_01", "cls": "j.NQ6I", "method": "a", "lines": 377, "text": "upbit"}
+{"type": "str", "batch": "extra_01", "cls": "j.NQ6I", "method": "a", "lines": 385, "text": "web"}
+{"type": "str", "batch": "extra_01", "cls": "j.NQ6I", "method": "a", "lines": 393, "text": "token"}
+{"type": "str", "batch": "extra_01", "cls": "j.NQ6I", "method": "a", "lines": 421, "text": "state"}
+{"type": "str", "batch": "extra_01", "cls": "j.NQ6I", "method": "a", "lines": 437, "text": "redirect_host"}
+{"type": "str", "batch": "extra_01", "cls": "j.OiE2", "method": "a", "lines": 578, "text": "subscriptions"}
+{"type": "str", "batch": "extra_01", "cls": "j.OiE2", "method": "a", "lines": 586, "text": "id"}
+{"type": "str", "batch": "extra_01", "cls": "j.P9", "method": "a", "lines": 119, "text": " "}
+{"type": "str", "batch": "extra_01", "cls": "j.pEeG", "method": "a", "lines": 559, "text": "crix"}
+{"type": "str", "batch": "extra_01", "cls": "j.pEeG", "method": "a", "lines": 567, "text": "notice"}
+{"type": "str", "batch": "extra_01", "cls": "j.pEeG", "method": "a", "lines": 576, "text": "code"}
+{"type": "str", "batch": "extra_01", "cls": "j.pEeG", "method": "a", "lines": 584, "text": "noticeType"}
+{"type": "str", "batch": "extra_01", "cls": "j.pEeG", "method": "a", "lines": 592, "text": "nonce"}
+{"type": "str", "batch": "extra_01", "cls": "j.plfQ", "method": "a", "lines": 550, "text": "https"}
+{"type": "str", "batch": "extra_01", "cls": "j.plfQ", "method": "a", "lines": 575, "text": "https"}
+{"type": "str", "batch": "extra_01", "cls": "j.pxB", "method": "a", "lines": 729, "text": "type"}
+{"type": "str", "batch": "extra_01", "cls": "j.pxB", "method": "a", "lines": 864, "text": "id"}
+{"type": "str", "batch": "extra_01", "cls": "j.pxB", "method": "a", "lines": 876, "text": "from"}
+{"type": "str", "batch": "extra_01", "cls": "j.pxB", "method": "a", "lines": 884, "text": "to"}
+{"type": "str", "batch": "extra_01", "cls": "j.pxB", "method": "a", "lines": 1469, "text": "id"}
+{"type": "str", "batch": "extra_01", "cls": "j.QE2c", "method": "a", "lines": 460, "text": "TwapIntervalSheetItemUIM(text="}
+{"type": "done", "batch": "extra_01", "from": 0, "jobs": 34, "ok": 65, "err": 0}

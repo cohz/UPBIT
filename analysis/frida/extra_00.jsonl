@@ -1,0 +1,121 @@
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 126, "text": "ccx.upbit.com"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 135, "text": "ccx1.upbit-dev.com"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 164, "text": "crix-ws-first.upbit.com/websocket"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 173, "text": "crix-ws-first-beta.upbit-dev.com/websocket"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 182, "text": "crix-ws-first-sandbox.upbit-dev.com/websocket"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 193, "text": "crix-ws-second.upbit.com/websocket"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 202, "text": "crix-ws-second-beta.upbit-dev.com/websocket"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 211, "text": "crix-ws-second-sandbox.upbit-dev.com/websocket"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 222, "text": "crix-api-cdn.upbit.com"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 240, "text": "crix-api-sandbox.upbit-dev.com"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 251, "text": "crix-static.upbit.com"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 260, "text": "crix-beta-static.upbit-dev.com"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 269, "text": "crix-sandbox-static.upbit-dev.com"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 298, "text": "crix-sandbox-static.upbit-dev.com"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 309, "text": "api-manager.upbit.com"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 318, "text": "api-manager.upbit-dev.com"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 329, "text": "pub-info.upbit.com"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 338, "text": "pub-info.upbit-dev.com"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 358, "text": "push-api.upbit-dev.com"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 370, "text": "cs-hc.upbit.com"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 379, "text": "ufo-api-beta.upbit-dev.com"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 389, "text": "ufo-api-sandbox.upbit-dev.com"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 400, "text": "static.upbit.com"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 409, "text": "upbit-static.upbit-dev.com"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 420, "text": "static.upbit.com"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 429, "text": "upbit-static.upbit-dev.com"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.common.korea.network.urls.KrUrls", "method": "a", "lines": 437, "text": "https://"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 154, "text": "ContextType: 간편주문\n"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 272, "text": "ContextType: 현재가 전액 매도"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 288, "text": "ContextType: 기본"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 307, "text": "매도(Ask,Sell)"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 318, "text": "매수(Bid,Buy)"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 786, "text": "OrderValidationResult: KYC 거래 불가"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 808, "text": "OrderValidationResult: CARF 거래 불가"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 820, "text": "OrderValidationResult: 태국 보안레벨 상 거래불가 유저임"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 843, "text": "OrderValidationResult: 간편주문 평단가 없음"}
+{"type": "err", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 852, "step": "read", "text": "Error: invalid string"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 864, "text": "OrderValidationResult: 주문 수량 0 이하"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 876, "text": "OrderValidationResult: 주문 가격 0 이하"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 891, "text": "OrderValidationResult: 주문 총액 0 이하"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 900, "text": ""}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 911, "text": "OrderValidationResult: 보유 수량 부족"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 925, "text": "OrderValidationResult: 최소 주문 금액 "}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 956, "text": "OrderValidationResult: 지정가 호가 단위 불일치, 호가 단위: "}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 980, "text": "OrderValidationResult: 예약 주문가 호가 단위 불일치, 호가 단위: "}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 1004, "text": "OrderValidationResult: 예약 감시가 호가 단위 불일치, 호가 단위: "}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 1028, "text": "OrderValidationResult: 보유 금액 부족"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 1051, "text": "OrderValidationResult: 최대 주문 가능 총액 ("}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 1080, "text": "OrderValidationResult: 예약 가격과 현재 가격 동일"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 1091, "text": "OrderValidationResult: 통과"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 1102, "text": "OrderValidationResult: 예약 가격과 주문 가격 차이 큼 경고"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 1117, "text": "OrderValidationResult: 코인마켓캡 가격과 차이 큼 경고"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 1134, "text": "OrderedTotal: "}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 1431, "text": "Phase"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 1500, "text": "Phase"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.data.logic.order.validation.ValidationEventTracker", "method": "a", "lines": 1592, "text": "Phase"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.korea.ui.investmentbreakdown.profitloss.ProfitLossViewModel$loadKeyValue$1", "method": "a", "lines": 563, "text": "profitloss_disclaimer"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.korea.ui.kyc.DefaultInfoUIM$Companion$setupInitialValues$2$7$3", "method": "a", "lines": 462, "text": "EMAIL_ADDRESS"}
+{"type": "info", "batch": "extra_00", "text": "com.dunamu.exchange.korea.ui.kyc.idcard.MobileIdCardVerificationViewModel$pollingVerify$1: decryptor a(int,int,char) not found"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.korea.ui.kyc.idcard.domestic.view.DomesticIDCardConfirmFragment$onCreateView$4", "method": "a", "lines": 669, "text": "ubt_KEY_DRIVER_LICENSE_ENCRYPTED"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.korea.ui.more.MoreViewModel$1", "method": "a", "lines": 451, "text": "ubt_settings_enter page"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.network.rest.get.GetOrders", "method": "a", "lines": 551, "text": "orders"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.network.rest.get.GetOrders", "method": "a", "lines": 559, "text": "get"}
+{"type": "err", "batch": "extra_00", "cls": "com.dunamu.exchange.network.rest.get.GetOrders", "method": "a", "lines": 569, "step": "invoke", "text": "Error: java.lang.NegativeArraySizeException: -16777210"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.network.rest.get.GetOrders", "method": "a", "lines": 607, "text": "state"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.ui.deposit.crypto.DepositCryptoViewModel$requestGenerateAddress$1", "method": "a", "lines": 677, "text": "ubt_입금주소생성_버튼입력"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.ui.exchange.RecentSearchedCoinListEventTracker", "method": "a", "lines": 128, "text": "마켓코드"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.ui.exchange.RecentSearchedCoinListEventTracker", "method": "a", "lines": 138, "text": "최근검색종목_클릭"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.ui.more.lab.LabEventTracker", "method": "a", "lines": 436, "text": "화면진입_실험실"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.ui.more.lab.LabEventTracker", "method": "a", "lines": 480, "text": "off"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.ui.more.lab.LabEventTracker", "method": "a", "lines": 517, "text": "설정값"}
+{"type": "str", "batch": "extra_00", "cls": "com.dunamu.exchange.ui.more.lab.LabEventTracker", "method": "a", "lines": 526, "text": "detail"}
+{"type": "str", "batch": "extra_00", "cls": "j.A4FM", "method": "a", "lines": 548, "text": "transfers"}
+{"type": "str", "batch": "extra_00", "cls": "j.A4FM", "method": "a", "lines": 556, "text": "chance"}
+{"type": "str", "batch": "extra_00", "cls": "j.AdLd", "method": "a", "lines": 458, "text": "TwapProcessingOrderUIM(isVisible="}
+{"type": "str", "batch": "extra_00", "cls": "j.AL2Q", "method": "a", "lines": 533, "text": "PersonalWalletUserInputUIM(alias="}
+{"type": "str", "batch": "extra_00", "cls": "j.AMfu", "method": "a", "lines": 506, "text": "ListingCountdownUIM(hoursText="}
+{"type": "err", "batch": "extra_00", "cls": "j.ArJ2", "method": "a", "lines": 433, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=20; index=-16777216"}
+{"type": "str", "batch": "extra_00", "cls": "j.ArJ2", "method": "a", "lines": 441, "text": "currency"}
+{"type": "str", "batch": "extra_00", "cls": "j.ArJ2", "method": "a", "lines": 449, "text": "net_type"}
+{"type": "str", "batch": "extra_00", "cls": "j.b6hQ", "method": "a", "lines": 502, "text": "ubt_REQUEST_KEY_INVALID_CLIENT_FEE"}
+{"type": "str", "batch": "extra_00", "cls": "j.b6hQ", "method": "a", "lines": 542, "text": "ubt_REQUEST_KEY_INVALID_CLIENT_FEE"}
+{"type": "str", "batch": "extra_00", "cls": "j.bJ2C", "method": "a", "lines": 568, "text": "RealtimeStream(code="}
+{"type": "str", "batch": "extra_00", "cls": "j.bOzJ", "method": "a", "lines": 472, "text": "ubt_CARFRequiredPopupUILogic.requestKey"}
+{"type": "str", "batch": "extra_00", "cls": "j.bOzJ", "method": "a", "lines": 504, "text": "ubt_CARFRequiredPopupUILogic.requestKey"}
+{"type": "str", "batch": "extra_00", "cls": "j.bRd9", "method": "a", "lines": 381, "text": "order-plans"}
+{"type": "str", "batch": "extra_00", "cls": "j.bRd9", "method": "a", "lines": 389, "text": "processing"}
+{"type": "str", "batch": "extra_00", "cls": "j.bRd9", "method": "a", "lines": 405, "text": "end_date"}
+{"type": "str", "batch": "extra_00", "cls": "j.bRd9", "method": "a", "lines": 413, "text": "currency"}
+{"type": "str", "batch": "extra_00", "cls": "j.BX7M", "method": "a", "lines": 439, "text": "investments"}
+{"type": "str", "batch": "extra_00", "cls": "j.BX7M", "method": "a", "lines": 468, "text": "currencies[]"}
+{"type": "str", "batch": "extra_00", "cls": "j.DEN3", "method": "a", "lines": 510, "text": "WithdrawAddressSelectionEmptyUIM(message="}
+{"type": "str", "batch": "extra_00", "cls": "j.DrXa", "method": "a", "lines": 643, "text": "DayTimeUIM(days="}
+{"type": "str", "batch": "extra_00", "cls": "j.DtPZ", "method": "a", "lines": 394, "text": "https"}
+{"type": "str", "batch": "extra_00", "cls": "j.DtPZ", "method": "a", "lines": 431, "text": "https"}
+{"type": "str", "batch": "extra_00", "cls": "j.DtPZ", "method": "a", "lines": 439, "text": "login"}
+{"type": "str", "batch": "extra_00", "cls": "j.DtPZ", "method": "a", "lines": 468, "text": "https"}
+{"type": "str", "batch": "extra_00", "cls": "j.DtPZ", "method": "a", "lines": 476, "text": "login"}
+{"type": "str", "batch": "extra_00", "cls": "j.DykF", "method": "a", "lines": 133, "text": "http://"}
+{"type": "str", "batch": "extra_00", "cls": "j.DykF", "method": "a", "lines": 183, "text": "https://"}
+{"type": "str", "batch": "extra_00", "cls": "j.ErbX", "method": "a", "lines": 410, "text": "on-chain-verify"}
+{"type": "str", "batch": "extra_00", "cls": "j.ErbX", "method": "a", "lines": 426, "text": "response_type"}
+{"type": "str", "batch": "extra_00", "cls": "j.ErbX", "method": "a", "lines": 434, "text": "client_id"}
+{"type": "str", "batch": "extra_00", "cls": "j.ErbX", "method": "a", "lines": 442, "text": "redirect_uri"}
+{"type": "str", "batch": "extra_00", "cls": "j.F7NB", "method": "a", "lines": 574, "text": "ChartIntervalPopupItemUIM(key="}
+{"type": "str", "batch": "extra_00", "cls": "j.ffFP", "method": "a", "lines": 474, "text": "SelfRestrictionUIM(restrictionStateUIMs="}
+{"type": "str", "batch": "extra_00", "cls": "j.fH", "method": "a", "lines": 128, "text": "recurring-buy"}
+{"type": "str", "batch": "extra_00", "cls": "j.fH", "method": "a", "lines": 403, "text": "https"}
+{"type": "str", "batch": "extra_00", "cls": "j.fH", "method": "a", "lines": 414, "text": "api"}
+{"type": "str", "batch": "extra_00", "cls": "j.fH", "method": "a", "lines": 423, "text": "v1"}
+{"type": "str", "batch": "extra_00", "cls": "j.fH", "method": "a", "lines": 447, "text": "https"}
+{"type": "str", "batch": "extra_00", "cls": "j.fH", "method": "a", "lines": 466, "text": "v1"}
+{"type": "str", "batch": "extra_00", "cls": "j.fH", "method": "a", "lines": 490, "text": "https"}
+{"type": "str", "batch": "extra_00", "cls": "j.fH", "method": "a", "lines": 500, "text": "api"}
+{"type": "str", "batch": "extra_00", "cls": "j.fH", "method": "a", "lines": 509, "text": "v1"}
+{"type": "str", "batch": "extra_00", "cls": "j.FKZy", "method": "a", "lines": 741, "text": "CertificateIssuanceAdditionalAccountUIM(toolbarText="}
+{"type": "str", "batch": "extra_00", "cls": "j.ftTM", "method": "a", "lines": 404, "text": "timestamp"}
+{"type": "str", "batch": "extra_00", "cls": "j.fvaT", "method": "a", "lines": 800, "text": "PersonalWalletUIM(userInput="}
+{"type": "str", "batch": "extra_00", "cls": "j.Fw9i", "method": "a", "lines": 370, "text": "pockets"}
+{"type": "str", "batch": "extra_00", "cls": "j.Fw9i", "method": "a", "lines": 380, "text": "deactivate"}
+{"type": "done", "batch": "extra_00", "from": 0, "jobs": 33, "ok": 116, "err": 3}

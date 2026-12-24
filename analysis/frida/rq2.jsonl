@@ -1,0 +1,710 @@
+{"type": "err", "cls": "com.dunamu.exchange.network.rest.get.GetOrdersActive", "line": 564, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-127"}
+{"type": "err", "cls": "com.dunamu.exchange.network.rest.get.GetOrdersActive", "line": 576, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-127"}
+{"type": "err", "cls": "com.dunamu.exchange.network.rest.get.GetOrdersActive", "line": 608, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-122"}
+{"type": "err", "cls": "com.dunamu.exchange.network.rest.get.GetOrdersActive", "line": 625, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-123"}
+{"type": "err", "cls": "com.dunamu.exchange.network.rest.get.GetOrdersActive", "line": 636, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-117"}
+{"type": "err", "cls": "com.dunamu.exchange.network.rest.get.GetOrdersActive", "line": 644, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-120"}
+{"type": "err", "cls": "com.dunamu.exchange.network.rest.get.GetOrdersActive", "line": 652, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-113"}
+{"type": "err", "cls": "com.dunamu.exchange.network.rest.get.GetOrdersActive", "line": 660, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=944779337"}
+{"type": "info", "text": "com.dunamu.exchange.network.rest.get.GetOrdersActive: 0 of 8 calls ok"}
+{"type": "str", "cls": "com.dunamu.exchange.network.rest.get.GetOrdersPageActive", "line": 256, "text": "{"}
+{"type": "err", "cls": "com.dunamu.exchange.network.rest.get.GetOrdersPageActive", "line": 1030, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=8; regionStart=0; regionLength=932240132"}
+{"type": "err", "cls": "com.dunamu.exchange.network.rest.get.GetOrdersPageActive", "line": 1044, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=8; regionStart=0; regionLength=64"}
+{"type": "str", "cls": "com.dunamu.exchange.network.rest.get.GetOrdersPageActive", "line": 1083, "text": ""}
+{"type": "str", "cls": "com.dunamu.exchange.network.rest.get.GetOrdersPageActive", "line": 1094, "text": ""}
+{"type": "info", "text": "com.dunamu.exchange.network.rest.get.GetOrdersPageActive: 3 of 5 calls ok"}
+{"type": "str", "cls": "j.a40L", "line": 547, "text": "orders"}
+{"type": "str", "cls": "j.a40L", "line": 554, "text": "clear"}
+{"type": "str", "cls": "j.a40L", "line": 561, "text": "filtered"}
+{"type": "str", "cls": "j.a40L", "line": 568, "text": "markets[]"}
+{"type": "str", "cls": "j.a40L", "line": 577, "text": "order_by"}
+{"type": "str", "cls": "j.a40L", "line": 583, "text": "ASC"}
+{"type": "info", "text": "j.a40L: 6 of 6 calls ok"}
+{"type": "str", "cls": "j.a5gT", "line": 469, "text": "certifications"}
+{"type": "str", "cls": "j.a5gT", "line": 476, "text": "krw_account"}
+{"type": "str", "cls": "j.a5gT", "line": 483, "text": "cms_account"}
+{"type": "str", "cls": "j.a5gT", "line": 490, "text": "delete"}
+{"type": "str", "cls": "j.a5gT", "line": 497, "text": "authy"}
+{"type": "str", "cls": "j.a5gT", "line": 522, "text": "authy_tid"}
+{"type": "str", "cls": "j.a5gT", "line": 529, "text": "token_tx_id"}
+{"type": "info", "text": "j.a5gT: 7 of 7 calls ok"}
+{"type": "str", "cls": "j.A9ht", "line": 482, "text": "qna"}
+{"type": "str", "cls": "j.A9ht", "line": 489, "text": "add"}
+{"type": "str", "cls": "j.A9ht", "line": 508, "text": "question_id"}
+{"type": "str", "cls": "j.A9ht", "line": 515, "text": "content"}
+{"type": "info", "text": "j.A9ht: 4 of 4 calls ok"}
+{"type": "err", "cls": "j.AAUU", "line": 441, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-127"}
+{"type": "err", "cls": "j.AAUU", "line": 448, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-1851256792"}
+{"type": "err", "cls": "j.AAUU", "line": 472, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-124"}
+{"type": "err", "cls": "j.AAUU", "line": 486, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-1851256799"}
+{"type": "info", "text": "j.AAUU: 0 of 4 calls ok"}
+{"type": "str", "cls": "j.adij", "line": 543, "text": "coin_master"}
+{"type": "str", "cls": "j.adij", "line": 549, "text": "retsam_nioc"}
+{"type": "info", "text": "j.adij: 2 of 2 calls ok"}
+{"type": "err", "cls": "j.aEz", "line": 577, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=36; regionStart=0; regionLength=932240132"}
+{"type": "err", "cls": "j.aEz", "line": 584, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=36; regionStart=0; regionLength=48"}
+{"type": "info", "text": "j.aEz: 0 of 2 calls ok"}
+{"type": "str", "cls": "j.ah0", "line": 531, "text": "registration_chance"}
+{"type": "str", "cls": "j.ah0", "line": 538, "text": "address"}
+{"type": "str", "cls": "j.ah0", "line": 545, "text": "net_type"}
+{"type": "info", "text": "j.ah0: 3 of 3 calls ok"}
+{"type": "info", "text": "j.AMVr_1: Error: java.lang.ClassNotFoundException: Didn't find class \"j.AMVr_1\" on path: DexPathList[[zip file \"/data/app/~~lL2qClPOc64yjsP3JCfpeA==/com.dunamu.exchange-9"}
+{"type": "str", "cls": "j.ascI", "line": 465, "text": "whitelists"}
+{"type": "str", "cls": "j.ascI", "line": 472, "text": "config"}
+{"type": "str", "cls": "j.ascI", "line": 479, "text": "whitelists"}
+{"type": "str", "cls": "j.ascI", "line": 486, "text": "config"}
+{"type": "info", "text": "j.ascI: 4 of 4 calls ok"}
+{"type": "str", "cls": "j.AWde", "line": 599, "text": "certifications"}
+{"type": "str", "cls": "j.AWde", "line": 606, "text": "two_factor_auths"}
+{"type": "str", "cls": "j.AWde", "line": 652, "text": "|"}
+{"type": "str", "cls": "j.AWde", "line": 660, "text": "supportable_two_factors"}
+{"type": "info", "text": "j.AWde: 4 of 4 calls ok"}
+{"type": "str", "cls": "j.AYIx", "line": 633, "text": ""}
+{"type": "str", "cls": "j.AYIx", "line": 640, "text": ""}
+{"type": "str", "cls": "j.AYIx", "line": 647, "text": "q"}
+{"type": "info", "text": "j.AYIx: 3 of 3 calls ok"}
+{"type": "str", "cls": "j.BKE7", "line": 461, "text": "v2"}
+{"type": "str", "cls": "j.BKE7", "line": 468, "text": "notification-settings"}
+{"type": "str", "cls": "j.BKE7", "line": 475, "text": "general"}
+{"type": "info", "text": "j.BKE7: 3 of 3 calls ok"}
+{"type": "str", "cls": "j.bRrC", "line": 480, "text": "certifications"}
+{"type": "str", "cls": "j.bRrC", "line": 487, "text": "company"}
+{"type": "str", "cls": "j.bRrC", "line": 494, "text": "fds"}
+{"type": "info", "text": "j.bRrC: 3 of 3 calls ok"}
+{"type": "str", "cls": "j.Cgup", "line": 1037, "text": "app_update"}
+{"type": "str", "cls": "j.Cgup", "line": 1067, "text": "app_version"}
+{"type": "str", "cls": "j.Cgup", "line": 1076, "text": "os"}
+{"type": "str", "cls": "j.Cgup", "line": 1122, "text": "model"}
+{"type": "str", "cls": "j.Cgup", "line": 1129, "text": "os_version"}
+{"type": "info", "text": "j.Cgup: 5 of 5 calls ok"}
+{"type": "err", "cls": "j.Cgup", "line": 1115, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=40; index=-181638391"}
+{"type": "info", "text": "j.Cgup: 0 of 1 calls ok"}
+{"type": "str", "cls": "j.cJ2j", "line": 511, "text": ""}
+{"type": "info", "text": "j.cJ2j: 1 of 1 calls ok"}
+{"type": "str", "cls": "j.CK3Q", "line": 581, "text": ""}
+{"type": "str", "cls": "j.CK3Q", "line": 588, "text": "i"}
+{"type": "str", "cls": "j.CK3Q", "line": 609, "text": ""}
+{"type": "str", "cls": "j.CK3Q", "line": 615, "text": "t"}
+{"type": "info", "text": "j.CK3Q: 4 of 4 calls ok"}
+{"type": "err", "cls": "j.D32G", "line": 510, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=4; regionStart=0; regionLength=16"}
+{"type": "str", "cls": "j.D32G", "line": 517, "text": ""}
+{"type": "str", "cls": "j.D32G", "line": 524, "text": "r"}
+{"type": "str", "cls": "j.D32G", "line": 531, "text": "c"}
+{"type": "info", "text": "j.D32G: 3 of 4 calls ok"}
+{"type": "str", "cls": "j.DAeE", "line": 487, "text": "uma"}
+{"type": "str", "cls": "j.DAeE", "line": 494, "text": "carfs"}
+{"type": "str", "cls": "j.DAeE", "line": 501, "text": "countries"}
+{"type": "info", "text": "j.DAeE: 3 of 3 calls ok"}
+{"type": "str", "cls": "j.dAt6", "line": 497, "text": "get_public_key"}
+{"type": "info", "text": "j.dAt6: 1 of 1 calls ok"}
+{"type": "err", "cls": "j.ddD", "line": 782, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=8; regionStart=0; regionLength=48"}
+{"type": "str", "cls": "j.ddD", "line": 789, "text": ""}
+{"type": "err", "cls": "j.ddD", "line": 803, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=8; regionStart=0; regionLength=16"}
+{"type": "str", "cls": "j.ddD", "line": 815, "text": "b"}
+{"type": "str", "cls": "j.ddD", "line": 822, "text": ""}
+{"type": "str", "cls": "j.ddD", "line": 845, "text": "[locale"}
+{"type": "info", "text": "j.ddD: 4 of 6 calls ok"}
+{"type": "err", "cls": "j.Dl5h", "line": 441, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=18; index=-1851256805"}
+{"type": "err", "cls": "j.Dl5h", "line": 455, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=18; index=-113"}
+{"type": "err", "cls": "j.Dl5h", "line": 462, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=18; index=-46"}
+{"type": "err", "cls": "j.Dl5h", "line": 486, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=18; index=-1851256802"}
+{"type": "info", "text": "j.Dl5h: 0 of 4 calls ok"}
+{"type": "err", "cls": "j.eEZL", "line": 526, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=20; index=-1851256677"}
+{"type": "err", "cls": "j.eEZL", "line": 533, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=20; index=-122"}
+{"type": "err", "cls": "j.eEZL", "line": 540, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=20; index=-121"}
+{"type": "err", "cls": "j.eEZL", "line": 579, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=20; index=-127"}
+{"type": "info", "text": "j.eEZL: 0 of 4 calls ok"}
+{"type": "err", "cls": "j.epgc", "line": 479, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=14; index=-1851256805"}
+{"type": "err", "cls": "j.epgc", "line": 486, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=14; index=-127"}
+{"type": "info", "text": "j.epgc: 0 of 2 calls ok"}
+{"type": "str", "cls": "j.EW3H", "line": 527, "text": ""}
+{"type": "err", "cls": "j.EW3H", "line": 534, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=8; regionStart=0; regionLength=16"}
+{"type": "str", "cls": "j.EW3H", "line": 541, "text": "m"}
+{"type": "info", "text": "j.EW3H: 2 of 3 calls ok"}
+{"type": "str", "cls": "j.ExYO", "line": 476, "text": "cryptocurrency"}
+{"type": "str", "cls": "j.ExYO", "line": 483, "text": "search"}
+{"type": "str", "cls": "j.ExYO", "line": 490, "text": "quoteCurrencyCode"}
+{"type": "str", "cls": "j.ExYO", "line": 497, "text": "keyword"}
+{"type": "info", "text": "j.ExYO: 4 of 4 calls ok"}
+{"type": "err", "cls": "j.F1ov", "line": 478, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=8; index=-127"}
+{"type": "err", "cls": "j.F1ov", "line": 492, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=8; index=-127"}
+{"type": "err", "cls": "j.F1ov", "line": 500, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=8; index=-126"}
+{"type": "info", "text": "j.F1ov: 0 of 3 calls ok"}
+{"type": "err", "cls": "j.f52", "line": 497, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=12; index=-1851256805"}
+{"type": "err", "cls": "j.f52", "line": 504, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=12; index=-126"}
+{"type": "info", "text": "j.f52: 0 of 2 calls ok"}
+{"type": "err", "cls": "j.FiG8", "line": 448, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=14; index=-1851256805"}
+{"type": "err", "cls": "j.FiG8", "line": 477, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=14; index=-1851256802"}
+{"type": "err", "cls": "j.FiG8", "line": 490, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=14; index=-117"}
+{"type": "err", "cls": "j.FiG8", "line": 497, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=14; index=-117"}
+{"type": "err", "cls": "j.FiG8", "line": 540, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=14; index=1851256554"}
+{"type": "err", "cls": "j.FiG8", "line": 553, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=14; index=-114"}
+{"type": "err", "cls": "j.FiG8", "line": 560, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=14; index=-117"}
+{"type": "err", "cls": "j.FiG8", "line": 569, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=14; index=1851256554"}
+{"type": "info", "text": "j.FiG8: 0 of 8 calls ok"}
+{"type": "str", "cls": "j.fJbj", "line": 495, "text": ""}
+{"type": "str", "cls": "j.fJbj", "line": 502, "text": "r"}
+{"type": "str", "cls": "j.fJbj", "line": 510, "text": "i"}
+{"type": "str", "cls": "j.fJbj", "line": 517, "text": ""}
+{"type": "info", "text": "j.fJbj: 4 of 4 calls ok"}
+{"type": "err", "cls": "j.FqW0", "line": 686, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=24; index=-643608707"}
+{"type": "info", "text": "j.FqW0: 0 of 1 calls ok"}
+{"type": "str", "cls": "j.fsgK", "line": 570, "text": ""}
+{"type": "str", "cls": "j.fsgK", "line": 577, "text": "e"}
+{"type": "str", "cls": "j.fsgK", "line": 584, "text": "f"}
+{"type": "info", "text": "j.fsgK: 3 of 3 calls ok"}
+{"type": "str", "cls": "j.Fsqy", "line": 485, "text": "configs"}
+{"type": "str", "cls": "j.Fsqy", "line": 492, "text": "latest"}
+{"type": "str", "cls": "j.Fsqy", "line": 499, "text": "market"}
+{"type": "info", "text": "j.Fsqy: 3 of 3 calls ok"}
+{"type": "err", "cls": "j.G0XQ", "line": 485, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=18; index=-127"}
+{"type": "info", "text": "j.G0XQ: 0 of 1 calls ok"}
+{"type": "err", "cls": "j.G3u1", "line": 614, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=16; regionStart=0; regionLength=932240132"}
+{"type": "str", "cls": "j.G3u1", "line": 620, "text": ""}
+{"type": "err", "cls": "j.G3u1", "line": 653, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=4; regionStart=0; regionLength=932240132"}
+{"type": "str", "cls": "j.G3u1", "line": 667, "text": "o"}
+{"type": "str", "cls": "j.G3u1", "line": 681, "text": ""}
+{"type": "info", "text": "j.G3u1: 3 of 5 calls ok"}
+{"type": "err", "cls": "j.GgpN", "line": 486, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=12; index=-127"}
+{"type": "err", "cls": "j.GgpN", "line": 493, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=12; index=-119"}
+{"type": "info", "text": "j.GgpN: 0 of 2 calls ok"}
+{"type": "err", "cls": "j.ghfJ", "line": 727, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=17; index=-1851256805"}
+{"type": "err", "cls": "j.ghfJ", "line": 741, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=17; index=-120"}
+{"type": "err", "cls": "j.ghfJ", "line": 758, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=17; index=-116"}
+{"type": "err", "cls": "j.ghfJ", "line": 765, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=17; index=-118"}
+{"type": "err", "cls": "j.ghfJ", "line": 772, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=17; index=-124"}
+{"type": "err", "cls": "j.ghfJ", "line": 779, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=17; index=-126"}
+{"type": "info", "text": "j.ghfJ: 0 of 6 calls ok"}
+{"type": "str", "cls": "j.gJIw", "line": 644, "text": "investments"}
+{"type": "str", "cls": "j.gJIw", "line": 651, "text": "events"}
+{"type": "str", "cls": "j.gJIw", "line": 658, "text": "by-pocket"}
+{"type": "str", "cls": "j.gJIw", "line": 665, "text": "chart-trades"}
+{"type": "str", "cls": "j.gJIw", "line": 672, "text": "event_at_start"}
+{"type": "str", "cls": "j.gJIw", "line": 679, "text": "event_at_end"}
+{"type": "str", "cls": "j.gJIw", "line": 686, "text": "market"}
+{"type": "str", "cls": "j.gJIw", "line": 704, "text": "limit"}
+{"type": "info", "text": "j.gJIw: 8 of 8 calls ok"}
+{"type": "str", "cls": "j.GKbv", "line": 816, "text": ""}
+{"type": "err", "cls": "j.GKbv", "line": 898, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=12; regionStart=0; regionLength=41"}
+{"type": "info", "text": "j.GKbv: 1 of 2 calls ok"}
+{"type": "str", "cls": "j.Gtr", "line": 661, "text": ""}
+{"type": "str", "cls": "j.Gtr", "line": 668, "text": ""}
+{"type": "str", "cls": "j.Gtr", "line": 682, "text": "c"}
+{"type": "info", "text": "j.Gtr: 3 of 3 calls ok"}
+{"type": "err", "cls": "j.gVep", "line": 430, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=14; index=-127"}
+{"type": "err", "cls": "j.gVep", "line": 437, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=14; index=-119"}
+{"type": "err", "cls": "j.gVep", "line": 464, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=14; index=-126"}
+{"type": "info", "text": "j.gVep: 0 of 3 calls ok"}
+{"type": "str", "cls": "j.gxY3", "line": 470, "text": "upbit"}
+{"type": "str", "cls": "j.gxY3", "line": 477, "text": "auth"}
+{"type": "info", "text": "j.gxY3: 2 of 2 calls ok"}
+{"type": "str", "cls": "j.GyU", "line": 554, "text": ""}
+{"type": "err", "cls": "j.GyU", "line": 561, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=8; regionStart=0; regionLength=16"}
+{"type": "str", "cls": "j.GyU", "line": 568, "text": ""}
+{"type": "str", "cls": "j.GyU", "line": 575, "text": "c"}
+{"type": "str", "cls": "j.GyU", "line": 582, "text": ""}
+{"type": "info", "text": "j.GyU: 4 of 5 calls ok"}
+{"type": "str", "cls": "j.H2qD", "line": 475, "text": "bank_kycx"}
+{"type": "str", "cls": "j.H2qD", "line": 482, "text": "bank_account_status"}
+{"type": "str", "cls": "j.H2qD", "line": 499, "text": "third_party_terms_agreed"}
+{"type": "info", "text": "j.H2qD: 3 of 3 calls ok"}
+{"type": "str", "cls": "j.hGJK", "line": 1011, "text": "investments"}
+{"type": "str", "cls": "j.hGJK", "line": 1018, "text": "events"}
+{"type": "str", "cls": "j.hGJK", "line": 1025, "text": "by-pocket"}
+{"type": "str", "cls": "j.hGJK", "line": 1032, "text": "event_at_start"}
+{"type": "str", "cls": "j.hGJK", "line": 1039, "text": "event_at_end"}
+{"type": "str", "cls": "j.hGJK", "line": 1046, "text": "currency"}
+{"type": "info", "text": "j.hGJK: 6 of 6 calls ok"}
+{"type": "err", "cls": "j.hI7Y", "line": 490, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=13; index=-1851256805"}
+{"type": "err", "cls": "j.hI7Y", "line": 497, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=13; index=-124"}
+{"type": "info", "text": "j.hI7Y: 0 of 2 calls ok"}
+{"type": "str", "cls": "j.hpLW", "line": 538, "text": "certificationUuid 가 없습니다"}
+{"type": "str", "cls": "j.hpLW", "line": 552, "text": "TEE 서명 실패"}
+{"type": "info", "text": "j.hpLW: 2 of 2 calls ok"}
+{"type": "str", "cls": "j.i8Oa", "line": 457, "text": "v2"}
+{"type": "str", "cls": "j.i8Oa", "line": 464, "text": "news"}
+{"type": "str", "cls": "j.i8Oa", "line": 471, "text": "category"}
+{"type": "info", "text": "j.i8Oa: 3 of 3 calls ok"}
+{"type": "str", "cls": "j.If0D", "line": 467, "text": "uma"}
+{"type": "str", "cls": "j.If0D", "line": 474, "text": "otp"}
+{"type": "str", "cls": "j.If0D", "line": 481, "text": "email"}
+{"type": "str", "cls": "j.If0D", "line": 488, "text": "request"}
+{"type": "str", "cls": "j.If0D", "line": 513, "text": "email"}
+{"type": "str", "cls": "j.If0D", "line": 530, "text": "email"}
+{"type": "info", "text": "j.If0D: 6 of 6 calls ok"}
+{"type": "err", "cls": "j.IVfc", "line": 839, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-1851256805"}
+{"type": "err", "cls": "j.IVfc", "line": 875, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-1851256800"}
+{"type": "err", "cls": "j.IVfc", "line": 882, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-117"}
+{"type": "err", "cls": "j.IVfc", "line": 889, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-118"}
+{"type": "err", "cls": "j.IVfc", "line": 924, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-113"}
+{"type": "err", "cls": "j.IVfc", "line": 935, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-116"}
+{"type": "err", "cls": "j.IVfc", "line": 946, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-111"}
+{"type": "info", "text": "j.IVfc: 0 of 7 calls ok"}
+{"type": "err", "cls": "j.jad", "line": 456, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=17; index=-1851256805"}
+{"type": "err", "cls": "j.jad", "line": 463, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=17; index=-120"}
+{"type": "info", "text": "j.jad: 0 of 2 calls ok"}
+{"type": "str", "cls": "j.jGs0", "line": 629, "text": "order_receipts"}
+{"type": "str", "cls": "j.jGs0", "line": 661, "text": "target"}
+{"type": "str", "cls": "j.jGs0", "line": 671, "text": "Required value was null."}
+{"type": "str", "cls": "j.jGs0", "line": 749, "text": "watch_price_value"}
+{"type": "info", "text": "j.jGs0: 4 of 4 calls ok"}
+{"type": "str", "cls": "j.Jpu0", "line": 474, "text": "https"}
+{"type": "str", "cls": "j.Jpu0", "line": 486, "text": "lang"}
+{"type": "str", "cls": "j.Jpu0", "line": 495, "text": "deposit-withdraw-desc"}
+{"type": "str", "cls": "j.Jpu0", "line": 502, "text": "crypto-currency-withdraw-desc2"}
+{"type": "str", "cls": "j.Jpu0", "line": 510, "text": ".json"}
+{"type": "info", "text": "j.Jpu0: 5 of 5 calls ok"}
+{"type": "err", "cls": "j.JXeb", "line": 522, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=13; index=-127"}
+{"type": "err", "cls": "j.JXeb", "line": 529, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=13; index=-120"}
+{"type": "err", "cls": "j.JXeb", "line": 536, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=13; index=-118"}
+{"type": "info", "text": "j.JXeb: 0 of 3 calls ok"}
+{"type": "err", "cls": "j.JxTP", "line": 518, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=44; index=1246088645"}
+{"type": "info", "text": "j.JxTP: 0 of 1 calls ok"}
+{"type": "str", "cls": "j.k06h", "line": 682, "text": "investments"}
+{"type": "str", "cls": "j.k06h", "line": 689, "text": "events"}
+{"type": "str", "cls": "j.k06h", "line": 696, "text": "by-member"}
+{"type": "str", "cls": "j.k06h", "line": 703, "text": "event_at_start"}
+{"type": "str", "cls": "j.k06h", "line": 710, "text": "event_at_end"}
+{"type": "str", "cls": "j.k06h", "line": 717, "text": "currency"}
+{"type": "str", "cls": "j.k06h", "line": 724, "text": "event_types[]"}
+{"type": "str", "cls": "j.k06h", "line": 733, "text": "limit"}
+{"type": "str", "cls": "j.k06h", "line": 740, "text": "cursor_uuid"}
+{"type": "info", "text": "j.k06h: 9 of 9 calls ok"}
+{"type": "err", "cls": "j.K0CS", "line": 581, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=11; index=-124"}
+{"type": "err", "cls": "j.K0CS", "line": 602, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=11; index=-120"}
+{"type": "info", "text": "j.K0CS: 0 of 2 calls ok"}
+{"type": "str", "cls": "j.k254", "line": 469, "text": "members"}
+{"type": "str", "cls": "j.k254", "line": 476, "text": "terms_agreement"}
+{"type": "str", "cls": "j.k254", "line": 483, "text": "token"}
+{"type": "str", "cls": "j.k254", "line": 506, "text": "term"}
+{"type": "str", "cls": "j.k254", "line": 513, "text": "two_factor_type"}
+{"type": "info", "text": "j.k254: 5 of 5 calls ok"}
+{"type": "str", "cls": "j.K2bQ", "line": 928, "text": "count"}
+{"type": "info", "text": "j.K2bQ: 1 of 1 calls ok"}
+{"type": "str", "cls": "j.KbbB", "line": 453, "text": "certifications"}
+{"type": "str", "cls": "j.KbbB", "line": 460, "text": "krw_account"}
+{"type": "str", "cls": "j.KbbB", "line": 467, "text": "cms_account_ars"}
+{"type": "str", "cls": "j.KbbB", "line": 474, "text": "request"}
+{"type": "str", "cls": "j.KbbB", "line": 499, "text": "tx_id"}
+{"type": "str", "cls": "j.KbbB", "line": 506, "text": "async_token"}
+{"type": "str", "cls": "j.KbbB", "line": 512, "text": "true"}
+{"type": "info", "text": "j.KbbB: 7 of 7 calls ok"}
+{"type": "str", "cls": "j.KDf0", "line": 640, "text": ""}
+{"type": "info", "text": "j.KDf0: 1 of 1 calls ok"}
+{"type": "err", "cls": "j.KK00", "line": 525, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=16; index=-127"}
+{"type": "err", "cls": "j.KK00", "line": 532, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=16; index=-1851256802"}
+{"type": "err", "cls": "j.KK00", "line": 539, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=16; index=-120"}
+{"type": "err", "cls": "j.KK00", "line": 546, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=16; index=-127"}
+{"type": "info", "text": "j.KK00: 0 of 4 calls ok"}
+{"type": "str", "cls": "j.kmS6", "line": 766, "text": "subscriptions"}
+{"type": "str", "cls": "j.kmS6", "line": 805, "text": "id"}
+{"type": "str", "cls": "j.kmS6", "line": 844, "text": "options"}
+{"type": "str", "cls": "j.kmS6", "line": 875, "text": "key"}
+{"type": "str", "cls": "j.kmS6", "line": 892, "text": "value"}
+{"type": "info", "text": "j.kmS6: 5 of 5 calls ok"}
+{"type": "err", "cls": "j.Kumd", "line": 508, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=4; regionStart=0; regionLength=932240132"}
+{"type": "str", "cls": "j.Kumd", "line": 522, "text": ""}
+{"type": "str", "cls": "j.Kumd", "line": 531, "text": ""}
+{"type": "str", "cls": "j.Kumd", "line": 538, "text": "n"}
+{"type": "str", "cls": "j.Kumd", "line": 551, "text": "d"}
+{"type": "info", "text": "j.Kumd: 4 of 5 calls ok"}
+{"type": "str", "cls": "j.kXeo", "line": 502, "text": ""}
+{"type": "str", "cls": "j.kXeo", "line": 509, "text": "n"}
+{"type": "str", "cls": "j.kXeo", "line": 516, "text": ""}
+{"type": "info", "text": "j.kXeo: 3 of 3 calls ok"}
+{"type": "str", "cls": "j.L7od", "line": 540, "text": "l"}
+{"type": "err", "cls": "j.L7od", "line": 547, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=4; regionStart=0; regionLength=48"}
+{"type": "str", "cls": "j.L7od", "line": 554, "text": "s"}
+{"type": "info", "text": "j.L7od: 2 of 3 calls ok"}
+{"type": "err", "cls": "j.LcB6", "line": 494, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=8; regionStart=0; regionLength=932240132"}
+{"type": "err", "cls": "j.LcB6", "line": 501, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=8; regionStart=0; regionLength=-1"}
+{"type": "err", "cls": "j.LcB6", "line": 525, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=8; regionStart=0; regionLength=-1"}
+{"type": "str", "cls": "j.LcB6", "line": 531, "text": "query InvestmentStakingAssets {\n  accountGroups {\n    "}
+{"type": "info", "text": "j.LcB6: 1 of 4 calls ok"}
+{"type": "str", "cls": "j.lkZF", "line": 525, "text": ""}
+{"type": "str", "cls": "j.lkZF", "line": 532, "text": ""}
+{"type": "str", "cls": "j.lkZF", "line": 539, "text": "e"}
+{"type": "str", "cls": "j.lkZF", "line": 546, "text": ""}
+{"type": "err", "cls": "j.lkZF", "line": 553, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=4; regionStart=0; regionLength=16"}
+{"type": "str", "cls": "j.lkZF", "line": 560, "text": ""}
+{"type": "info", "text": "j.lkZF: 5 of 6 calls ok"}
+{"type": "err", "cls": "j.lpXb", "line": 456, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=17; index=-1851256805"}
+{"type": "err", "cls": "j.lpXb", "line": 480, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=17; index=-1851256797"}
+{"type": "err", "cls": "j.lpXb", "line": 494, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=17; index=-62"}
+{"type": "info", "text": "j.lpXb: 0 of 3 calls ok"}
+{"type": "str", "cls": "j.M7ls", "line": 515, "text": ""}
+{"type": "str", "cls": "j.M7ls", "line": 548, "text": ""}
+{"type": "info", "text": "j.M7ls: 2 of 2 calls ok"}
+{"type": "err", "cls": "j.m8Zp", "line": 562, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=15; index=-127"}
+{"type": "err", "cls": "j.m8Zp", "line": 569, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=15; index=-122"}
+{"type": "err", "cls": "j.m8Zp", "line": 576, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=15; index=-1851256797"}
+{"type": "err", "cls": "j.m8Zp", "line": 583, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=15; index=-118"}
+{"type": "err", "cls": "j.m8Zp", "line": 589, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=15; index=-120"}
+{"type": "info", "text": "j.m8Zp: 0 of 5 calls ok"}
+{"type": "str", "cls": "j.MAko", "line": 523, "text": "open_api"}
+{"type": "str", "cls": "j.MAko", "line": 530, "text": "tokens"}
+{"type": "str", "cls": "j.MAko", "line": 537, "text": "pocket_uuid"}
+{"type": "info", "text": "j.MAko: 3 of 3 calls ok"}
+{"type": "str", "cls": "j.mtL3", "line": 490, "text": "investments"}
+{"type": "str", "cls": "j.mtL3", "line": 497, "text": "assets"}
+{"type": "str", "cls": "j.mtL3", "line": 504, "text": "nft"}
+{"type": "info", "text": "j.mtL3: 3 of 3 calls ok"}
+{"type": "str", "cls": "j.N0AQ", "line": 555, "text": "additional_request_two_factor"}
+{"type": "str", "cls": "j.N0AQ", "line": 565, "text": "rotcaf_owt_tseuqer_lanoitidda"}
+{"type": "str", "cls": "j.N0AQ", "line": 584, "text": "net_type"}
+{"type": "str", "cls": "j.N0AQ", "line": 591, "text": "address"}
+{"type": "str", "cls": "j.N0AQ", "line": 598, "text": "address_alias"}
+{"type": "str", "cls": "j.N0AQ", "line": 605, "text": "wallet_id"}
+{"type": "str", "cls": "j.N0AQ", "line": 612, "text": "two_factor_type"}
+{"type": "info", "text": "j.N0AQ: 7 of 7 calls ok"}
+{"type": "err", "cls": "j.nan", "line": 509, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=9; index=-127"}
+{"type": "err", "cls": "j.nan", "line": 516, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=9; index=-117"}
+{"type": "err", "cls": "j.nan", "line": 523, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=9; index=-1851256798"}
+{"type": "info", "text": "j.nan: 0 of 3 calls ok"}
+{"type": "err", "cls": "j.NepZ", "line": 526, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=22; index=-1341705172"}
+{"type": "info", "text": "j.NepZ: 0 of 1 calls ok"}
+{"type": "err", "cls": "j.Nn8F", "line": 590, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=8; regionStart=0; regionLength=48"}
+{"type": "str", "cls": "j.Nn8F", "line": 602, "text": ""}
+{"type": "str", "cls": "j.Nn8F", "line": 612, "text": ""}
+{"type": "info", "text": "j.Nn8F: 2 of 3 calls ok"}
+{"type": "err", "cls": "j.NSzQ", "line": 819, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=38; index=441643610"}
+{"type": "info", "text": "j.NSzQ: 0 of 1 calls ok"}
+{"type": "err", "cls": "j.Om7", "line": 520, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=56; index=1676083060"}
+{"type": "info", "text": "j.Om7: 0 of 1 calls ok"}
+{"type": "str", "cls": "j.oTtg", "line": 604, "text": "open_api"}
+{"type": "str", "cls": "j.oTtg", "line": 611, "text": "tokens"}
+{"type": "str", "cls": "j.oTtg", "line": 634, "text": "tx_id"}
+{"type": "str", "cls": "j.oTtg", "line": 641, "text": "access_keys"}
+{"type": "str", "cls": "j.oTtg", "line": 647, "text": "trusted_ip_list"}
+{"type": "str", "cls": "j.oTtg", "line": 656, "text": ","}
+{"type": "str", "cls": "j.oTtg", "line": 664, "text": "ip_validation_token"}
+{"type": "str", "cls": "j.oTtg", "line": 673, "text": "two_factor_type"}
+{"type": "info", "text": "j.oTtg: 8 of 8 calls ok"}
+{"type": "str", "cls": "j.OuUF", "line": 469, "text": "crix"}
+{"type": "str", "cls": "j.OuUF", "line": 476, "text": "recent"}
+{"type": "str", "cls": "j.OuUF", "line": 483, "text": "prices"}
+{"type": "str", "cls": "j.OuUF", "line": 490, "text": "baseCurrencyCode"}
+{"type": "info", "text": "j.OuUF: 4 of 4 calls ok"}
+{"type": "err", "cls": "j.OVzW", "line": 558, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=14; index=-127"}
+{"type": "str", "cls": "j.OVzW", "line": 565, "text": "hserl"}
+{"type": "info", "text": "j.OVzW: 1 of 2 calls ok"}
+{"type": "str", "cls": "j.Ow1I", "line": 526, "text": "workflows"}
+{"type": "str", "cls": "j.Ow1I", "line": 533, "text": "fund_password_and_totp"}
+{"type": "str", "cls": "j.Ow1I", "line": 539, "text": "verify"}
+{"type": "str", "cls": "j.Ow1I", "line": 561, "text": "workflow_txid"}
+{"type": "str", "cls": "j.Ow1I", "line": 568, "text": "fund_password"}
+{"type": "str", "cls": "j.Ow1I", "line": 575, "text": "security_token"}
+{"type": "info", "text": "j.Ow1I: 6 of 6 calls ok"}
+{"type": "err", "cls": "j.oXPE", "line": 973, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=35; index=-170257445"}
+{"type": "info", "text": "j.oXPE: 0 of 1 calls ok"}
+{"type": "str", "cls": "j.pB", "line": 585, "text": ""}
+{"type": "err", "cls": "j.pB", "line": 594, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=12; regionStart=0; regionLength=48"}
+{"type": "str", "cls": "j.pB", "line": 601, "text": ""}
+{"type": "info", "text": "j.pB: 2 of 3 calls ok"}
+{"type": "err", "cls": "j.pcRC", "line": 633, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=8; regionStart=0; regionLength=48"}
+{"type": "err", "cls": "j.pcRC", "line": 648, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=8; regionStart=0; regionLength=932240132"}
+{"type": "info", "text": "j.pcRC: 0 of 2 calls ok"}
+{"type": "err", "cls": "j.peIU", "line": 437, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=18; index=-127"}
+{"type": "err", "cls": "j.peIU", "line": 444, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=18; index=-124"}
+{"type": "err", "cls": "j.peIU", "line": 469, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=18; index=-114"}
+{"type": "err", "cls": "j.peIU", "line": 480, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=18; index=-124"}
+{"type": "info", "text": "j.peIU: 0 of 4 calls ok"}
+{"type": "info", "text": "j.PeL_1: Error: java.lang.ClassNotFoundException: Didn't find class \"j.PeL_1\" on path: DexPathList[[zip file \"/data/app/~~lL2qClPOc64yjsP3JCfpeA==/com.dunamu.exchange-9L"}
+{"type": "err", "cls": "j.pfsT", "line": 560, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=8; regionStart=0; regionLength=-1"}
+{"type": "str", "cls": "j.pfsT", "line": 567, "text": ""}
+{"type": "err", "cls": "j.pfsT", "line": 574, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=8; regionStart=0; regionLength=16"}
+{"type": "str", "cls": "j.pfsT", "line": 581, "text": ""}
+{"type": "info", "text": "j.pfsT: 2 of 4 calls ok"}
+{"type": "str", "cls": "j.PhDx", "line": 487, "text": "members"}
+{"type": "str", "cls": "j.PhDx", "line": 494, "text": "settings"}
+{"type": "str", "cls": "j.PhDx", "line": 530, "text": "application/json; charset=utf-8"}
+{"type": "info", "text": "j.PhDx: 3 of 3 calls ok"}
+{"type": "str", "cls": "j.Piiz", "line": 538, "text": "member_settings"}
+{"type": "str", "cls": "j.Piiz", "line": 545, "text": "cash_receipt"}
+{"type": "str", "cls": "j.Piiz", "line": 552, "text": "confirmation"}
+{"type": "str", "cls": "j.Piiz", "line": 558, "text": "true"}
+{"type": "info", "text": "j.Piiz: 4 of 4 calls ok"}
+{"type": "str", "cls": "j.pkiC", "line": 545, "text": "group-subscriptions"}
+{"type": "str", "cls": "j.pkiC", "line": 552, "text": "snoitpircsbus-puorg"}
+{"type": "str", "cls": "j.pkiC", "line": 573, "text": "group_name"}
+{"type": "str", "cls": "j.pkiC", "line": 580, "text": "content_name"}
+{"type": "str", "cls": "j.pkiC", "line": 594, "text": "content_options"}
+{"type": "str", "cls": "j.pkiC", "line": 601, "text": "content_options"}
+{"type": "info", "text": "j.pkiC: 6 of 6 calls ok"}
+{"type": "err", "cls": "j.pKP", "line": 421, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=16; index=-127"}
+{"type": "info", "text": "j.pKP: 0 of 1 calls ok"}
+{"type": "str", "cls": "j.PZe", "line": 538, "text": "categories"}
+{"type": "str", "cls": "j.PZe", "line": 545, "text": "category_type"}
+{"type": "str", "cls": "j.PZe", "line": 551, "text": "all"}
+{"type": "str", "cls": "j.PZe", "line": 558, "text": "seirogetac"}
+{"type": "str", "cls": "j.PZe", "line": 565, "text": "category_type"}
+{"type": "str", "cls": "j.PZe", "line": 571, "text": "lla"}
+{"type": "info", "text": "j.PZe: 6 of 6 calls ok"}
+{"type": "str", "cls": "j.q7QY", "line": 710, "text": "account"}
+{"type": "str", "cls": "j.q7QY", "line": 717, "text": "cms"}
+{"type": "str", "cls": "j.q7QY", "line": 724, "text": "ownership"}
+{"type": "str", "cls": "j.q7QY", "line": 772, "text": "otp"}
+{"type": "info", "text": "j.q7QY: 4 of 4 calls ok"}
+{"type": "err", "cls": "j.Qdz", "line": 441, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=16; index=-1851256805"}
+{"type": "err", "cls": "j.Qdz", "line": 448, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=16; index=-126"}
+{"type": "info", "text": "j.Qdz: 0 of 2 calls ok"}
+{"type": "err", "cls": "j.QKK", "line": 488, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=5; index=-127"}
+{"type": "err", "cls": "j.QKK", "line": 495, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=5; index=-1851256805"}
+{"type": "info", "text": "j.QKK: 0 of 2 calls ok"}
+{"type": "err", "cls": "j.qQzG", "line": 570, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=12; regionStart=0; regionLength=932240132"}
+{"type": "str", "cls": "j.qQzG", "line": 577, "text": ""}
+{"type": "str", "cls": "j.qQzG", "line": 608, "text": ""}
+{"type": "info", "text": "j.qQzG: 2 of 3 calls ok"}
+{"type": "err", "cls": "j.QXxC", "line": 512, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=15; index=-127"}
+{"type": "err", "cls": "j.QXxC", "line": 519, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=15; index=-122"}
+{"type": "err", "cls": "j.QXxC", "line": 526, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=15; index=-1851256794"}
+{"type": "err", "cls": "j.QXxC", "line": 533, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=15; index=-123"}
+{"type": "info", "text": "j.QXxC: 0 of 4 calls ok"}
+{"type": "err", "cls": "j.R9di", "line": 484, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-127"}
+{"type": "err", "cls": "j.R9di", "line": 508, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-118"}
+{"type": "err", "cls": "j.R9di", "line": 515, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-68"}
+{"type": "err", "cls": "j.R9di", "line": 522, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-122"}
+{"type": "err", "cls": "j.R9di", "line": 553, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-1851256791"}
+{"type": "info", "text": "j.R9di: 0 of 5 calls ok"}
+{"type": "err", "cls": "j.RjD", "line": 575, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=21; index=-127"}
+{"type": "err", "cls": "j.RjD", "line": 582, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=21; index=-117"}
+{"type": "err", "cls": "j.RjD", "line": 589, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=21; index=-127"}
+{"type": "err", "cls": "j.RjD", "line": 617, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=21; index=-64"}
+{"type": "err", "cls": "j.RjD", "line": 624, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=21; index=-120"}
+{"type": "err", "cls": "j.RjD", "line": 631, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=21; index=-121"}
+{"type": "err", "cls": "j.RjD", "line": 637, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=21; index=-124"}
+{"type": "info", "text": "j.RjD: 0 of 7 calls ok"}
+{"type": "str", "cls": "j.Rl6B", "line": 504, "text": "e"}
+{"type": "str", "cls": "j.Rl6B", "line": 511, "text": ""}
+{"type": "str", "cls": "j.Rl6B", "line": 518, "text": ""}
+{"type": "info", "text": "j.Rl6B: 3 of 3 calls ok"}
+{"type": "str", "cls": "j.RlLe", "line": 487, "text": "categories"}
+{"type": "str", "cls": "j.RlLe", "line": 494, "text": "os"}
+{"type": "info", "text": "j.RlLe: 2 of 2 calls ok"}
+{"type": "err", "cls": "j.rmv", "line": 516, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=15; index=-125"}
+{"type": "err", "cls": "j.rmv", "line": 525, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=15; index=-123"}
+{"type": "info", "text": "j.rmv: 0 of 2 calls ok"}
+{"type": "err", "cls": "j.RwnY", "line": 449, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=14; index=-126"}
+{"type": "err", "cls": "j.RwnY", "line": 456, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=14; index=-1851256798"}
+{"type": "err", "cls": "j.RwnY", "line": 463, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=14; index=-120"}
+{"type": "err", "cls": "j.RwnY", "line": 470, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=14; index=-119"}
+{"type": "info", "text": "j.RwnY: 0 of 4 calls ok"}
+{"type": "err", "cls": "j.sDRQ", "line": 508, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=16; index=-127"}
+{"type": "err", "cls": "j.sDRQ", "line": 543, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=16; index=-122"}
+{"type": "info", "text": "j.sDRQ: 0 of 2 calls ok"}
+{"type": "str", "cls": "j.sgtw", "line": 538, "text": "v1"}
+{"type": "str", "cls": "j.sgtw", "line": 545, "text": "notification-settings"}
+{"type": "str", "cls": "j.sgtw", "line": 552, "text": "do-not-disturb"}
+{"type": "info", "text": "j.sgtw: 3 of 3 calls ok"}
+{"type": "err", "cls": "j.sHO7", "line": 512, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=21; index=-125"}
+{"type": "err", "cls": "j.sHO7", "line": 519, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=21; index=-122"}
+{"type": "err", "cls": "j.sHO7", "line": 557, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=21; index=-1851256796"}
+{"type": "err", "cls": "j.sHO7", "line": 576, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=21; index=-122"}
+{"type": "err", "cls": "j.sHO7", "line": 588, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=21; index=-108"}
+{"type": "info", "text": "j.sHO7: 0 of 5 calls ok"}
+{"type": "err", "cls": "j.sK5c", "line": 508, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=21; index=-546257425"}
+{"type": "info", "text": "j.sK5c: 0 of 1 calls ok"}
+{"type": "str", "cls": "j.sL7", "line": 871, "text": "ownership"}
+{"type": "str", "cls": "j.sL7", "line": 878, "text": "request"}
+{"type": "str", "cls": "j.sL7", "line": 901, "text": "bank"}
+{"type": "str", "cls": "j.sL7", "line": 921, "text": "true"}
+{"type": "str", "cls": "j.sL7", "line": 928, "text": "async"}
+{"type": "str", "cls": "j.sL7", "line": 934, "text": "true"}
+{"type": "info", "text": "j.sL7: 6 of 6 calls ok"}
+{"type": "err", "cls": "j.sPo", "line": 804, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=20; index=-127"}
+{"type": "err", "cls": "j.sPo", "line": 811, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=20; index=-1851256798"}
+{"type": "info", "text": "j.sPo: 0 of 2 calls ok"}
+{"type": "str", "cls": "j.SPX7", "line": 498, "text": "n"}
+{"type": "info", "text": "j.SPX7: 1 of 1 calls ok"}
+{"type": "err", "cls": "j.Svi8", "line": 1086, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=4; regionStart=0; regionLength=69"}
+{"type": "str", "cls": "j.Svi8", "line": 1209, "text": ""}
+{"type": "err", "cls": "j.Svi8", "line": 1256, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=20; regionStart=0; regionLength=-16"}
+{"type": "str", "cls": "j.Svi8", "line": 1290, "text": "driver_license_b"}
+{"type": "str", "cls": "j.Svi8", "line": 1315, "text": ""}
+{"type": "str", "cls": "j.Svi8", "line": 1327, "text": "u"}
+{"type": "str", "cls": "j.Svi8", "line": 1343, "text": ""}
+{"type": "str", "cls": "j.Svi8", "line": 1407, "text": "i"}
+{"type": "str", "cls": "j.Svi8", "line": 1428, "text": "dr"}
+{"type": "info", "text": "j.Svi8: 7 of 9 calls ok"}
+{"type": "err", "cls": "j.Svi8", "line": 1093, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=22; index=-127"}
+{"type": "err", "cls": "j.Svi8", "line": 1100, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=22; index=-120"}
+{"type": "err", "cls": "j.Svi8", "line": 1138, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=22; index=-115"}
+{"type": "err", "cls": "j.Svi8", "line": 1146, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=22; index=-120"}
+{"type": "err", "cls": "j.Svi8", "line": 1154, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=22; index=-53"}
+{"type": "err", "cls": "j.Svi8", "line": 1167, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=22; index=-120"}
+{"type": "err", "cls": "j.Svi8", "line": 1199, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=22; index=-119"}
+{"type": "err", "cls": "j.Svi8", "line": 1220, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=22; index=-120"}
+{"type": "err", "cls": "j.Svi8", "line": 1354, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=22; index=-112"}
+{"type": "err", "cls": "j.Svi8", "line": 1365, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=22; index=-114"}
+{"type": "err", "cls": "j.Svi8", "line": 1386, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=22; index=-100"}
+{"type": "err", "cls": "j.Svi8", "line": 1449, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=22; index=944779282"}
+{"type": "err", "cls": "j.Svi8", "line": 1534, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=22; index=-123"}
+{"type": "info", "text": "j.Svi8: 0 of 13 calls ok"}
+{"type": "err", "cls": "j.SznA", "line": 499, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=10; index=-127"}
+{"type": "err", "cls": "j.SznA", "line": 506, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=10; index=-118"}
+{"type": "err", "cls": "j.SznA", "line": 513, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=10; index=-1851256803"}
+{"type": "info", "text": "j.SznA: 0 of 3 calls ok"}
+{"type": "str", "cls": "j.Tcd4", "line": 571, "text": ""}
+{"type": "err", "cls": "j.Tcd4", "line": 580, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=12; regionStart=0; regionLength=16"}
+{"type": "str", "cls": "j.Tcd4", "line": 587, "text": ""}
+{"type": "info", "text": "j.Tcd4: 2 of 3 calls ok"}
+{"type": "err", "cls": "j.tLoA", "line": 883, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=17; index=1208500621"}
+{"type": "info", "text": "j.tLoA: 0 of 1 calls ok"}
+{"type": "err", "cls": "j.tLoA", "line": 937, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=18; index=-117"}
+{"type": "err", "cls": "j.tLoA", "line": 944, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=18; index=-117"}
+{"type": "err", "cls": "j.tLoA", "line": 958, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=18; index=-123"}
+{"type": "err", "cls": "j.tLoA", "line": 965, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=18; index=-110"}
+{"type": "err", "cls": "j.tLoA", "line": 972, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=18; index=944779378"}
+{"type": "err", "cls": "j.tLoA", "line": 983, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=18; index=-126"}
+{"type": "err", "cls": "j.tLoA", "line": 994, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=18; index=-97"}
+{"type": "info", "text": "j.tLoA: 0 of 7 calls ok"}
+{"type": "err", "cls": "j.tq", "line": 507, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=10; index=-1851256805"}
+{"type": "err", "cls": "j.tq", "line": 514, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=10; index=-125"}
+{"type": "info", "text": "j.tq: 0 of 2 calls ok"}
+{"type": "err", "cls": "j.tV4n", "line": 448, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=15; index=-1851256799"}
+{"type": "info", "text": "j.tV4n: 0 of 1 calls ok"}
+{"type": "err", "cls": "j.TYNR", "line": 551, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=20; index=-17"}
+{"type": "err", "cls": "j.TYNR", "line": 563, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=20; index=-79"}
+{"type": "err", "cls": "j.TYNR", "line": 593, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=20; index=-112"}
+{"type": "err", "cls": "j.TYNR", "line": 605, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=20; index=-124"}
+{"type": "err", "cls": "j.TYNR", "line": 623, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=20; index=-1851256787"}
+{"type": "err", "cls": "j.TYNR", "line": 650, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=20; index=-112"}
+{"type": "err", "cls": "j.TYNR", "line": 662, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=20; index=-121"}
+{"type": "err", "cls": "j.TYNR", "line": 702, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=20; index=-118"}
+{"type": "info", "text": "j.TYNR: 0 of 8 calls ok"}
+{"type": "err", "cls": "j.U1QA", "line": 509, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=34; index=-1506821696"}
+{"type": "info", "text": "j.U1QA: 0 of 1 calls ok"}
+{"type": "err", "cls": "j.U2Q0", "line": 435, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=14; index=-127"}
+{"type": "info", "text": "j.U2Q0: 0 of 1 calls ok"}
+{"type": "err", "cls": "j.u51p", "line": 456, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-1851256805"}
+{"type": "err", "cls": "j.u51p", "line": 463, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-115"}
+{"type": "err", "cls": "j.u51p", "line": 485, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-1851256802"}
+{"type": "err", "cls": "j.u51p", "line": 492, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=19; index=-124"}
+{"type": "info", "text": "j.u51p: 0 of 4 calls ok"}
+{"type": "str", "cls": "j.ugRq", "line": 450, "text": "travelrule"}
+{"type": "str", "cls": "j.ugRq", "line": 457, "text": "vasps"}
+{"type": "str", "cls": "j.ugRq", "line": 464, "text": "rule_out"}
+{"type": "str", "cls": "j.ugRq", "line": 471, "text": "consent"}
+{"type": "str", "cls": "j.ugRq", "line": 496, "text": "vasp_id"}
+{"type": "info", "text": "j.ugRq: 5 of 5 calls ok"}
+{"type": "err", "cls": "j.UJNR", "line": 498, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=8; regionStart=0; regionLength=932240132"}
+{"type": "str", "cls": "j.UJNR", "line": 523, "text": ""}
+{"type": "err", "cls": "j.UJNR", "line": 538, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=4; regionStart=0; regionLength=932240132"}
+{"type": "info", "text": "j.UJNR: 1 of 3 calls ok"}
+{"type": "str", "cls": "j.V2wx", "line": 574, "text": ""}
+{"type": "str", "cls": "j.V2wx", "line": 581, "text": ""}
+{"type": "str", "cls": "j.V2wx", "line": 588, "text": "s"}
+{"type": "str", "cls": "j.V2wx", "line": 595, "text": "qu"}
+{"type": "str", "cls": "j.V2wx", "line": 609, "text": ""}
+{"type": "info", "text": "j.V2wx: 5 of 5 calls ok"}
+{"type": "err", "cls": "j.v6sm", "line": 556, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=10; index=-127"}
+{"type": "err", "cls": "j.v6sm", "line": 563, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=10; index=-125"}
+{"type": "info", "text": "j.v6sm: 0 of 2 calls ok"}
+{"type": "err", "cls": "j.V8RR", "line": 480, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=12; index=-1851256805"}
+{"type": "err", "cls": "j.V8RR", "line": 487, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=12; index=-119"}
+{"type": "err", "cls": "j.V8RR", "line": 497, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=12; index=-121"}
+{"type": "info", "text": "j.V8RR: 0 of 3 calls ok"}
+{"type": "str", "cls": "j.VbX9", "line": 562, "text": "wi"}
+{"type": "err", "cls": "j.VbX9", "line": 570, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=8; regionStart=0; regionLength=932240132"}
+{"type": "err", "cls": "j.VbX9", "line": 578, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=8; regionStart=0; regionLength=16"}
+{"type": "str", "cls": "j.VbX9", "line": 588, "text": "l"}
+{"type": "str", "cls": "j.VbX9", "line": 596, "text": "n"}
+{"type": "str", "cls": "j.VbX9", "line": 608, "text": ""}
+{"type": "info", "text": "j.VbX9: 4 of 6 calls ok"}
+{"type": "str", "cls": "j.vJvE", "line": 489, "text": "staking"}
+{"type": "str", "cls": "j.vJvE", "line": 496, "text": "currencies"}
+{"type": "str", "cls": "j.vJvE", "line": 503, "text": "currency"}
+{"type": "info", "text": "j.vJvE: 3 of 3 calls ok"}
+{"type": "str", "cls": "j.vn6Q", "line": 495, "text": "orders"}
+{"type": "str", "cls": "j.vn6Q", "line": 502, "text": "sredro"}
+{"type": "info", "text": "j.vn6Q: 2 of 2 calls ok"}
+{"type": "str", "cls": "j.vNQh", "line": 520, "text": "funds"}
+{"type": "str", "cls": "j.vNQh", "line": 527, "text": "fiat_sum"}
+{"type": "str", "cls": "j.vNQh", "line": 534, "text": "locked"}
+{"type": "info", "text": "j.vNQh: 3 of 3 calls ok"}
+{"type": "err", "cls": "j.vva1", "line": 509, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=28; index=-1851256805"}
+{"type": "err", "cls": "j.vva1", "line": 516, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=28; index=-123"}
+{"type": "err", "cls": "j.vva1", "line": 523, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=28; index=-122"}
+{"type": "err", "cls": "j.vva1", "line": 563, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=28; index=-223"}
+{"type": "info", "text": "j.vva1: 0 of 4 calls ok"}
+{"type": "err", "cls": "j.vZa1", "line": 653, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=4; regionStart=0; regionLength=16"}
+{"type": "str", "cls": "j.vZa1", "line": 660, "text": ""}
+{"type": "str", "cls": "j.vZa1", "line": 668, "text": "m"}
+{"type": "str", "cls": "j.vZa1", "line": 675, "text": ""}
+{"type": "info", "text": "j.vZa1: 3 of 4 calls ok"}
+{"type": "err", "cls": "j.w7lD", "line": 453, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=15; index=-120"}
+{"type": "info", "text": "j.w7lD: 0 of 1 calls ok"}
+{"type": "err", "cls": "j.WDgQ", "line": 544, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=13; index=-128"}
+{"type": "err", "cls": "j.WDgQ", "line": 551, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=13; index=-123"}
+{"type": "err", "cls": "j.WDgQ", "line": 558, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=13; index=-121"}
+{"type": "info", "text": "j.WDgQ: 0 of 3 calls ok"}
+{"type": "err", "cls": "j.WusT", "line": 419, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=12; index=-1851256805"}
+{"type": "err", "cls": "j.WusT", "line": 426, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=12; index=-124"}
+{"type": "err", "cls": "j.WusT", "line": 433, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=12; index=-120"}
+{"type": "info", "text": "j.WusT: 0 of 3 calls ok"}
+{"type": "str", "cls": "j.WXI8", "line": 478, "text": ""}
+{"type": "str", "cls": "j.WXI8", "line": 485, "text": ""}
+{"type": "info", "text": "j.WXI8: 2 of 2 calls ok"}
+{"type": "err", "cls": "j.Wz3f", "line": 489, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=14; index=-1851256805"}
+{"type": "err", "cls": "j.Wz3f", "line": 496, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=14; index=-117"}
+{"type": "info", "text": "j.Wz3f: 0 of 2 calls ok"}
+{"type": "err", "cls": "j.xE88", "line": 909, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=38; index=-1633476739"}
+{"type": "info", "text": "j.xE88: 0 of 1 calls ok"}
+{"type": "err", "cls": "j.Xg3j", "line": 573, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=8; regionStart=0; regionLength=48"}
+{"type": "str", "cls": "j.Xg3j", "line": 580, "text": "a"}
+{"type": "err", "cls": "j.Xg3j", "line": 603, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=8; regionStart=0; regionLength=48"}
+{"type": "info", "text": "j.Xg3j: 1 of 3 calls ok"}
+{"type": "err", "cls": "j.y1fo", "line": 1070, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=67; index=1138117565"}
+{"type": "err", "cls": "j.y1fo", "line": 1110, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=67; index=1138117565"}
+{"type": "info", "text": "j.y1fo: 0 of 2 calls ok"}
+{"type": "err", "cls": "j.y5Iy", "line": 504, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=18; index=-79"}
+{"type": "err", "cls": "j.y5Iy", "line": 511, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=18; index=-1851256805"}
+{"type": "err", "cls": "j.y5Iy", "line": 518, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=18; index=-127"}
+{"type": "info", "text": "j.y5Iy: 0 of 3 calls ok"}
+{"type": "str", "cls": "j.y5t", "line": 500, "text": ""}
+{"type": "str", "cls": "j.y5t", "line": 507, "text": ""}
+{"type": "err", "cls": "j.y5t", "line": 515, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=12; regionStart=0; regionLength=48"}
+{"type": "str", "cls": "j.y5t", "line": 522, "text": "u"}
+{"type": "info", "text": "j.y5t: 3 of 4 calls ok"}
+{"type": "str", "cls": "j.y6qW", "line": 483, "text": "members"}
+{"type": "str", "cls": "j.y6qW", "line": 490, "text": "terms_agreement"}
+{"type": "str", "cls": "j.y6qW", "line": 498, "text": "srebmem"}
+{"type": "str", "cls": "j.y6qW", "line": 505, "text": "tnemeerga_smret"}
+{"type": "str", "cls": "j.y6qW", "line": 529, "text": "term"}
+{"type": "str", "cls": "j.y6qW", "line": 536, "text": "agreed"}
+{"type": "str", "cls": "j.y6qW", "line": 543, "text": "token"}
+{"type": "info", "text": "j.y6qW: 7 of 7 calls ok"}
+{"type": "err", "cls": "j.Ybnc", "line": 599, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=4; regionStart=0; regionLength=16"}
+{"type": "err", "cls": "j.Ybnc", "line": 624, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=4; regionStart=0; regionLength=16"}
+{"type": "info", "text": "j.Ybnc: 0 of 2 calls ok"}
+{"type": "info", "text": "j.z2Qo_1: Error: java.lang.ClassNotFoundException: Didn't find class \"j.z2Qo_1\" on path: DexPathList[[zip file \"/data/app/~~lL2qClPOc64yjsP3JCfpeA==/com.dunamu.exchange-9"}
+{"type": "err", "cls": "j.Z8Ye", "line": 572, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=20; index=-127"}
+{"type": "err", "cls": "j.Z8Ye", "line": 579, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=20; index=-120"}
+{"type": "err", "cls": "j.Z8Ye", "line": 586, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=20; index=-1851256797"}
+{"type": "err", "cls": "j.Z8Ye", "line": 593, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=20; index=-116"}
+{"type": "err", "cls": "j.Z8Ye", "line": 616, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=20; index=-124"}
+{"type": "err", "cls": "j.Z8Ye", "line": 623, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=20; index=-124"}
+{"type": "info", "text": "j.Z8Ye: 0 of 6 calls ok"}
+{"type": "err", "cls": "j.Zd5", "line": 498, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=4; regionStart=0; regionLength=932240132"}
+{"type": "err", "cls": "j.Zd5", "line": 505, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=12; regionStart=0; regionLength=16"}
+{"type": "str", "cls": "j.Zd5", "line": 512, "text": ""}
+{"type": "str", "cls": "j.Zd5", "line": 519, "text": ""}
+{"type": "info", "text": "j.Zd5: 2 of 4 calls ok"}
+{"type": "err", "cls": "j.zJbR", "line": 566, "step": "invoke", "text": "Error: java.lang.StringIndexOutOfBoundsException: length=8; regionStart=0; regionLength=16"}
+{"type": "str", "cls": "j.zJbR", "line": 573, "text": "a"}
+{"type": "str", "cls": "j.zJbR", "line": 587, "text": ""}
+{"type": "str", "cls": "j.zJbR", "line": 594, "text": "t"}
+{"type": "info", "text": "j.zJbR: 3 of 4 calls ok"}
+{"type": "err", "cls": "j.zw5m", "line": 518, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=10; index=-127"}
+{"type": "err", "cls": "j.zw5m", "line": 525, "step": "invoke", "text": "Error: java.lang.ArrayIndexOutOfBoundsException: length=10; index=-127"}
+{"type": "info", "text": "j.zw5m: 0 of 2 calls ok"}
+{"type": "str", "cls": "j.ZWAv", "line": 490, "text": "uma"}
+{"type": "str", "cls": "j.ZWAv", "line": 497, "text": "kyc"}
+{"type": "str", "cls": "j.ZWAv", "line": 504, "text": "validation"}
+{"type": "str", "cls": "j.ZWAv", "line": 511, "text": "workplace"}
+{"type": "str", "cls": "j.ZWAv", "line": 518, "text": "name"}
+{"type": "info", "text": "j.ZWAv: 5 of 5 calls ok"}
+{"type": "str", "cls": "j.zyoZ", "line": 508, "text": "qna"}
+{"type": "str", "cls": "j.zyoZ", "line": 515, "text": "anq"}
+{"type": "info", "text": "j.zyoZ: 2 of 2 calls ok"}
+{"type": "info", "text": "done"}

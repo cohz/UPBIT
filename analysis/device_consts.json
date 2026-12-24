@@ -1,0 +1,20 @@
+{
+ "ViewConfiguration.getFadingEdgeLength": 12,
+ "ViewConfiguration.getEdgeSlop": 12,
+ "ViewConfiguration.getScrollBarSize": 4,
+ "ViewConfiguration.getTouchSlop": 8,
+ "ViewConfiguration.getWindowTouchSlop": 16,
+ "ViewConfiguration.getMaximumDrawingCacheSize": 1536000,
+ "ViewConfiguration.getDoubleTapSlop": 100,
+ "ViewConfiguration.getScrollDefaultDelay": 300,
+ "ViewConfiguration.getMaximumFlingVelocity": 8000,
+ "ViewConfiguration.getMinimumFlingVelocity": 50,
+ "ViewConfiguration.getLongPressTimeout": 400,
+ "ViewConfiguration.getKeyRepeatDelay": 50,
+ "ViewConfiguration.getTapTimeout": 100,
+ "ViewConfiguration.getDoubleTapTimeout": 300,
+ "ViewConfiguration.getJumpTapTimeout": 500,
+ "ViewConfiguration.getKeyRepeatTimeout": 400,
+ "ViewConfiguration.getDoubleTapMinTime": 40,
+ "ViewConfiguration.getAmbiguousGestureMultiplier": 2
+}

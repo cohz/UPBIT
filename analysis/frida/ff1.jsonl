@@ -1,0 +1,12 @@
+{"type": "info", "text": "ERR 520,166,525,true: Error: java.lang.ArrayIndexOutOfBoundsException: length=49; index=49"}
+{"type": "info", "text": "STACK Error: java.lang.ArrayIndexOutOfBoundsException: length=49; index=49\n    at <anonymous> (/script1.js:1)\n    at value (/script1.js:8)\n    at e (/script1.js:8)\n    at call (native)\n    at <anonymous> (/script1.js:40)\n    at <anonymous> (/script1.js:1)\n    at _performPendingVmOps (/script1.js:8)\n    at <anonymous> (/script1.js:8)\n    at <anonymous> (/script1.js:1)\n    at _performPendingVmOpsWhenReady (/script1.js:8)\n    at perform (/script1.js:8)\n    at <anonymous> (/script1.js:53)\n    at apply (na"}
+{"type": "info", "text": "ERR 520,166,525,false: Error: java.lang.ArrayIndexOutOfBoundsException: length=49; index=49"}
+{"type": "info", "text": "ERR 520,166,49,true: Error: java.lang.ArrayIndexOutOfBoundsException: src.length=49 srcPos=0 dst.length=49 dstPos=-471 length=520"}
+{"type": "info", "text": "ERR 520,166,50,true: Error: java.lang.ArrayIndexOutOfBoundsException: length=49; index=49"}
+{"type": "info", "text": "ERR 520,166,476,true: Error: java.lang.ArrayIndexOutOfBoundsException: length=49; index=49"}
+{"type": "info", "text": "ERR 520,166,526,true: Error: java.lang.ArrayIndexOutOfBoundsException: length=49; index=49"}
+{"type": "info", "text": "ERR 521,166,525,true: Error: java.lang.ArrayIndexOutOfBoundsException: length=49; index=49"}
+{"type": "info", "text": "ERR 519,166,525,true: Error: java.lang.ArrayIndexOutOfBoundsException: length=49; index=49"}
+{"type": "info", "text": "ERR 520,165,525,true: Error: java.lang.ArrayIndexOutOfBoundsException: length=49; index=49"}
+{"type": "info", "text": "ERR 520,167,525,true: Error: java.lang.ArrayIndexOutOfBoundsException: length=49; index=49"}
+{"type": "info", "text": "done"}

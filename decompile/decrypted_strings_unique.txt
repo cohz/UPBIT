@@ -1,0 +1,819 @@
+ 0
+ 5
+ 54$
+ accepted=
+ addresses=
+ arr
+ attemptId=
+ cipherSuite=
+ dnsServers=
+ durationMs=
+ error=
+ event=attempt_created elapsedRealtimeMs=
+ event=close_requested elapsedRealtimeMs=
+ event=command_write elapsedRealtimeMs=
+ event=dns_end elapsedRealtimeMs=
+ event=dns_failed elapsedRealtimeMs=
+ event=dns_mode elapsedRealtimeMs=
+ event=dns_start elapsedRealtimeMs=
+ event=first_data_parsed elapsedRealtimeMs=
+ event=first_websocket_frame elapsedRealtimeMs=
+ event=network_dns_state elapsedRealtimeMs=
+ event=network_dns_state_failed elapsedRealtimeMs=
+ event=new_websocket elapsedRealtimeMs=
+ event=restart_if_has_command elapsedRealtimeMs=
+ event=stop_requested elapsedRealtimeMs=
+ event=stop_skipped elapsedRealtimeMs=
+ event=stop_started elapsedRealtimeMs=
+ event=stream_create elapsedRealtimeMs=
+ event=stream_create_failed elapsedRealtimeMs=
+ event=tls_end elapsedRealtimeMs=
+ event=tls_start elapsedRealtimeMs=
+ event=upgrade_response elapsedRealtimeMs=
+ event=websocket_call_failed elapsedRealtimeMs=
+ event=websocket_call_start elapsedRealtimeMs=
+ event=websocket_closed elapsedRealtimeMs=
+ event=websocket_closing elapsedRealtimeMs=
+ event=websocket_failure elapsedRealtimeMs=
+ event=websocket_open elapsedRealtimeMs=
+ interface=
+ isOnSession=
+ lgo
+ message=
+ privateDnsActive=
+ privateDnsServerName=
+ protocol=
+ r
+ reason=
+ sinceCreateMs=
+ sinceDnsEndMs=
+ sinceTlsEndMs=
+ started=
+ state=
+ t
+ target=
+ totalMs=
+ transports=
+!lin
+#도
+$
+$X
+${theme}/app-popup/cryptocurrency_note.png
+%han
+'"1 
+): 
+,
+,'= 
+-10%
+-{{='
+-면
+.,'0
+./:
+.159
+/asset/pnl${theme}/pnl_guide_1.png
+/asset_transfer_policy.pdf
+/data/.cpuinfo
+/data/downloads/.dp/apps.xml
+/data/downloads/.xb/bstk
+/data/misc/profiles/cur/0/com.microvirt.memuime
+/dev/bst_gps
+/dev/bst_ime
+/dev/bst_time
+/dev/bstorie
+/dev/goldfish_address_s
+/dev/goldfish_address_space
+/dev/goldfish_sync
+/dev/socket/baseband_genyd
+/dev/socket/bstfolderd
+/dev/socket/genyd
+/etc/dg.prop
+/etc/init/init.cloudservice.rc
+/etc/media_codecs.xml
+/etc/mounts
+/etc/sim.prop
+/guide/chart_library_tutorial/${lang}
+/guide/ko${theme}
+/guide/ko${theme}/dw.png
+/guide/ko${theme}/pnl_guide_2.png
+/inheritance_policy.pdf
+/market_policy_close.pdf
+/market_policy_open.pdf
+/market_surveillance_policy.pdf
+/mnt/windows/BstSharedFolder
+/phishing_keeper_policy.pdf
+/proc/cpuinfo
+/proc/filesystems
+/proc/ioports
+/proc/modules
+/proc/self/maps
+/quick_compensation.pdf
+/sdcard/RFMoveData
+/sys/module/goldfish_battery
+/sys/qemu_trace
+/system/bin/nemuVM-nemu-con
+/system/bin/nemuVM-nemu-control
+/system/bin/nemuVM-prop
+/system/framework/windows-system_server.jar
+/system/lib/libbstfolder_jn
+/system/lib/libbstfolder_jni.so
+/system/lib/libc_malloc_debug_qemu.so
+/system/lib/libnb.so
+/system/lib/libnemuVMprop.so
+/system/lib64/cloud_aidl_interface-cpp.so
+/terms/aml/html${theme}
+/terms/aml/html${theme}/bank_cms.html
+/terms/aml/html${theme}/cross_trade_abroad.html
+/terms/aml/html${theme}/cross_trade_agree.html
+/terms/aml/html${theme}/daily_note_information_collection_and_usage_agreement.html
+/terms/aml/html${theme}/deposit_checklist.html
+/terms/aml/html${theme}/giwa_wallet_agreement.html
+/terms/aml/html${theme}/lending_terms.html
+/terms/aml/html${theme}/marketing_privacy.html
+/terms/aml/html${theme}/nft_terms.html
+/terms/aml/html${theme}/openapi_agreement.html
+/terms/aml/html${theme}/recurring_buy_terms.html
+/terms/aml/html${theme}/signup_privacy.html
+/terms/aml/html${theme}/staking_terms.html
+/terms/aml/html${theme}/terms_of_use.html
+/terms/aml/html${theme}/youth_policy.html
+/terms/android/open_source_license.html
+/terms/private_data.html
+/terms/travelrule/html${theme}/personalWallet.html
+/terms/travelrule/html${theme}/personalWalletNote.html
+/vendor/lib64/hw/audio.primary.windows.so
+/vendor/lib64/hw/hwcomposer.windows.so
+/vip/terms/html/portal_consent.html
+/vip/terms/html/portal_privacy.html
+0-,4
+040 
+08 9
+0=31' 
+1$'2
+1.3.6.1.4.1.11129.2.1.17
+170 
+1개월
+1주일
+1켤
+1회당 주문금액/수량
+3810
+3개월
+4' "
+6""2
+6099 94'
+6개월
+7 $'
+7v-3
+7중
+8 0
+86" 
+86'L
+87280
+8983
+8켓
+912:87-6
+92:"$1
+://outerLink?url=https://static.upbit.com/guide
+://outerLink?url=https://upbit-static.upbit-dev.com/guide
+:219
+:57$
+=,2-
+=6810'
+=uen
+ASK_BID_ORDER_AVAILABLE_SIZE_PERCENTAGE
+ASK_BID_ORDER_INPUT_AVAILABLE_TYPE
+ASK_BID_ORDER_SELECTOR_TYPE
+ASK_BID_ORDER_TOTAL_PRICE
+AZD`
+Amount: 
+Android SDK built for x86
+Android SDK built for x86_64
+Android-x86
+AndroidKeyStore
+App Runtime for Chrome
+BIOMETRIC_RECOMMEND_VIEWED_TODAY
+BLUESTACKS
+CHART_USING_TIMEZONE_UTC
+CLICK
+CLOSED_ADS_BANNER_KEYS
+COIN_INSTANT_ORDER_TOOLTIP_SHOWN
+CONVERSION_UNIT
+CREATOR
+ChartCancelAndNewOrderPreValidationResult: 
+Context
+ContextType: 
+CurrentPrice: 
+Dlog
+D채
+EMULATOR
+ENTIKOSK
+ETHERNET
+EVENT_DIALOG_TIMESTAMP
+EVENT_DIALOG_UUID
+EWEest
+EXCHANGE_MY_TAB_INFO_DIALOG_SHOWN
+GETeNCODED
+HOLDINGS_INFO_DIALOG_SHOWN
+HOLDING_HIDE_LOW_BALANCE
+HOLDING_SUMMARY_CHART_EXPANDED
+INVESTMENT_ASSETS_UNKNOWN_WHITE_LIST
+In60
+Invalid orderType
+Java
+J더
+KEYPAD_ORDERBOOK_TYPE
+KEY_CHART_ORDER_OPEN
+KEY_FIREBASE_TOPIC_MIGRATION
+KEY_KYC_WORKPLACE_LOCAL_DATE
+KEY_MAIN_DIALOG_LAST_SHOWN_DATE
+KEY_MAIN_POCKET_UUID
+KEY_NOTIFICATION_IS_COLLECTING
+KEY_NOTIFICATION_LAST_SEEN_DATE
+KEY_NOTIFICATION_TOOLTIP_SHOWN
+KEY_PUSH_RECEIVED
+K\\Ja
+K_REN[
+LAST_MASTER_NONCE
+MD5
+M균
+NEVER_SEE_AGAIN_BIOMETRIC_RECOMMEND
+NOTICE_TIMESTAMP
+NOTICE_UUID
+N를
+OMM{
+ORDERBOOK_COUNT
+ORDERTYPE_ASK
+ORDERTYPE_BID
+ORDER_ASK_TRANSACTION
+ORDER_BID_TRANSACTION
+Order
+OrderChance
+OrderPrice: 
+OrderSide
+OrderType: 
+OrderValidationResult: 
+OrderValidationResult: CARF 
+OrderValidationResult: KYC 
+OrderedTotal: 
+O회
+PIN_INCORRECT_COUNT
+PIN_INCORRECT_COUNT_LIMITED
+PIN_INCORRECT_MAX_THRESHOLD
+PRO`
+PUSH_TOKEN_TAG_KEY
+Phase
+Pq7;
+Price: 
+PriceInfo
+SHA-256
+SOCKET_DIAG
+S료
+TGHENS
+TODAY_QUOTATION_VOL_TYPE
+TRADING_POPUP_DATETIME
+TRANSACTION_INFO_IN_ORDER_TAB
+TWAP
+TWAP 시작하기
+TWAP 주문 가이드
+TWAP 주문가이드 노출
+TWAP_거래내역
+TWAP_거래내역_상세폧
+TWAP_내역_상세_확인
+TWAP_유의사항_노출
+TWAP_조건입력_에러안내_노출
+TWAP_주문
+TWAP_주문_가격_입력
+TWAP_주문_금액/수량_입력
+TWAP_주문_기간_입력
+TWAP_주문_에러안내_노출
+TWAP_주문_접수완료
+TWAP_주문_주기_입력
+TWAP_주문_총액/수량_입력
+TWAP_주문_확인팝업
+TWAP_주문가이드
+TWAP_주문취소_확인_팝업
+TWAP_필터_노출
+TWAP_필터기간직접입력_다음_클릭
+TWAP_필터기간직접입력_확인_클릭
+TWAP_필터자산검색_노출
+TWAP_필터자산검색_선택_클릭
+TWAP_필터초기화_클릭
+TWAP이란?
+TYPE
+Total: 
+TwapEventTracker
+UI_type
+UNAVAILABLE
+UNKNOWN
+Unexpected error fetching stack trace information: (
+VBOXGUEST
+ValidationResult
+ValidationStart
+WatchPrice: 
+W역
+W테
+X.509
+ZG\\`
+ZmJ[
+[Ljava.lang.Object;
+_ANA
+_PRA
+accounts.upbit.com
+action
+actionName
+ads.upbit-dev.com
+ads.upbit.com
+android.content.Context
+android.content.pm.PackageInfo
+android.content.pm.PackageManager
+android.content.pm.Signature
+android.graphics.Color
+android.graphics.ImageFormat
+android.graphics.drawable.Drawable
+android.os.SystemClock
+android.telephony.cdma.CdmaCellLocation
+android.util.TypedValue
+android.view.Gravity
+android.view.KeyEvent
+android.view.View
+android.view.View$MeasureSpec
+android.view.ViewConfiguration
+android.widget.ExpandableListView
+api-manager.upbit-dev.com
+api-manager.upbit.com
+apps.upbit-dev.com
+apps.upbit.com
+async
+attraction.upbit-dev.com
+attraction.upbit.com
+avgBuyPrice: 
+a선
+baseline_current_price
+baseline_high
+baseline_low
+baseline_open
+baseline_target_price
+bluestacks
+bottom_indicators
+bv{l,"
+byteCount=
+b민
+canD
+cancelResponseChecking=
+capacity
+ccx-public.upbit.com
+ccx.upbit.com
+ccx1.upbit-dev.com
+chart_cancel_and_new_order_status
+chart_type
+cms-disclosure-api.upbit-dev.com
+cms-disclosure-api.upbit.com
+cms-news-api.upbit-dev.com
+cms-news-api.upbit.com
+code=
+combineMeasuredStates
+complexToFloat
+connection=
+content_type
+contents-twitter.upbit-dev.com
+contents-twitter.upbit.com
+convertQuartSecToDecDegrees
+crix-api-beta.upbit-dev.com
+crix-api-cdn.upbit.com
+crix-api-sandbox.upbit-dev.com
+crix-beta-static.upbit-dev.com
+crix-sandbox-static.upbit-dev.com
+crix-static.upbit.com
+crix-ws-first-beta.upbit-dev.com/websocket
+crix-ws-first-sandbox.upbit-dev.com/websocket
+crix-ws-first.upbit.com/websocket
+crix-ws-second-beta.upbit-dev.com/websocket
+crix-ws-second-sandbox.upbit-dev.com/websocket
+crix-ws-second.upbit.com/websocket
+crosshair_chart_move
+cs-hc.upbit.com
+c}v[
+daily_report_banner_closed_time
+dataCount=
+datalab-static.dunamu-datahub-dev.com
+datalab-static.upbit.com
+detail
+digest
+domain=
+double_tap_page
+dragAndDrop
+d데
+eO`IPE
+elapsedRealtime
+elapsedRealtimeNanos
+emulator
+end_date
+entry_point
+error=
+eventDetail
+exchange_tabs
+e중
+fcm_token_upload_timestamp
+full
+full_x86
+g955
+gENYMOTION
+generateCertificate
+generic
+generic/google_sdk/generic
+generic/sdk/generic
+generic/vbox86p/vbox86p
+generic_x86
+generic_x86/sdk_x86/generic
+generic_x86/sdk_x86/generic_x86
+generic_x86_64
+get
+getAbsoluteGravity
+getBitsPerPixel
+getCause
+getCertificateChain
+getDefaultSize
+getDoubleTapTimeout
+getEncoded
+getExtensionValue
+getInstance
+getMaximumDrawingCacheSize
+getMaximumFlingVelocity
+getMessage
+getModifierMetaStateMask
+getModifiers
+getPackageInfo
+getPackedPositionType
+getParameterTypes
+getReturnType
+getScrollBarSize
+getScrollFriction
+getSize
+getTime
+getZoomControlsTimeout
+google/sdk_gphone_x86/generic_x86
+gralloc.goldfish.so
+hasCommand=
+host=
+https://
+https://amp-analytics.upbit-dev.com
+https://amp-analytics.upbit.com
+https://datalab-sandbox.upbit-dev.com
+https://datalab.upbit.com
+https://dunamu.com/news?category=esg
+https://kr-feature-ubw-2576-sandbox.upbit.tv/inapp/service_center/daily_reconciliation
+https://kr-feature14-sandbox.upbit.tv/learn_to_earn
+https://kr-feature5-sandbox.upbit.tv/ssr/recurring_buy
+https://kr-sandbox.upbit.tv/apps/preload
+https://kr-sandbox.upbit.tv/apps/vip
+https://kr-sandbox.upbit.tv/inapp/daily_report
+https://kr-sandbox.upbit.tv/inapp/event
+https://kr-sandbox.upbit.tv/inapp/exchange/coin_information
+https://kr-sandbox.upbit.tv/inapp/exchange/digital_asset
+https://kr-sandbox.upbit.tv/inapp/exchange/project
+https://kr-sandbox.upbit.tv/inapp/kyc/rewaiting_popup
+https://kr-sandbox.upbit.tv/inapp/kyc/unable_popup
+https://kr-sandbox.upbit.tv/inapp/lending
+https://kr-sandbox.upbit.tv/inapp/preload
+https://kr-sandbox.upbit.tv/inapp/soda
+https://kr-sandbox.upbit.tv/inapp/trends/bridge
+https://kr-sandbox.upbit.tv/inapp/trends/market
+https://kr-sandbox.upbit.tv/nft
+https://kr-sandbox.upbit.tv/staking
+https://kr-sandbox.upbit.tv/trading-league
+https://kr-sandbox.upbit.tv/web-static/growth/welcome${theme}
+https://kr-sandbox.upbit.tv/web-static/inapp/pocket/intro/
+https://listing.upbit-dev.com
+https://listing.upbit.com
+https://s.kbanknow.com
+https://static.upbit.com/guide/ko${theme}/hoga_notice.png
+https://static.upbit.com/guide/prj_info_disclosure.pdf
+https://static.upbit.com/logos/
+https://support.upbit.com/hc/ko/articles/4758752982169
+https://support.upbit.com/hc/ko/articles/4888205045785
+https://support.upbit.com/hc/ko/articles/900006143046-
+https://upbit.onelink.me/dH32
+https://upbit.onelink.me/dH32/2themoon
+https://upbit.onelink.me/dH32/wot7i90j
+https://upbitcs.zendesk.com/hc/ko
+https://upbitcs.zendesk.com/hc/ko/categories/360001953512
+https://upbitcs.zendesk.com/hc/ko/categories/900001355083-
+https://upbitcs.zendesk.com/hc/ko/sections/4606841550489
+https://web-static.upbit-dev.com/app-interface-test/index.html
+https://web-static.upbit-dev.com/investments/estimate-guide${theme}/index.html
+https://web-static.upbit-dev.com/post-code
+https://web-static.upbit-dev.com/recurring-buy${theme}/index.html
+https://web-static.upbit-dev.com/workspace-search/index.html
+https://web-static.upbit.com/investments/estimate-guide${theme}/index.html
+https://web-static.upbit.com/post-code
+https://web-static.upbit.com/recurring-buy${theme}/index.html
+https://web-static.upbit.com/workspace-search/index.html
+https://www.upbit.com/apps/preload
+https://www.upbit.com/apps/vip
+https://www.upbit.com/inapp/daily_report
+https://www.upbit.com/inapp/event
+https://www.upbit.com/inapp/exchange/coin_information
+https://www.upbit.com/inapp/exchange/digital_asset
+https://www.upbit.com/inapp/exchange/project
+https://www.upbit.com/inapp/kyc/rewaiting_popup
+https://www.upbit.com/inapp/kyc/unable_popup
+https://www.upbit.com/inapp/lending
+https://www.upbit.com/inapp/preload
+https://www.upbit.com/inapp/service_center/daily_reconciliation
+https://www.upbit.com/inapp/soda
+https://www.upbit.com/inapp/trends/bridge
+https://www.upbit.com/inapp/trends/market
+https://www.upbit.com/learn_to_earn
+https://www.upbit.com/nft
+https://www.upbit.com/ssr/recurring_buy
+https://www.upbit.com/staking
+https://www.upbit.com/trading-league
+https://www.upbit.com/upbit_user/corporate/signin
+https://www.upbit.com/web-static/growth/welcome${theme}
+https://www.upbit.com/web-static/inapp/pocket/intro/
+in
+init.svc.qemu-props
+intValue
+interval_separate
+invoke
+isChartCancelAndNewOrder: 
+isNative
+isRemainOnly: 
+isStopLimit: 
+is_checked_after
+is_checked_before
+i허
+java.lang.Integer
+java.lang.Long
+java.lang.Object
+java.lang.String
+java.lang.Throwable
+java.lang.reflect.AccessibleObject
+java.lang.reflect.Constructor
+java.lang.reflect.Method
+java.lang.reflect.Modifier
+java.nio.Buffer
+java.nio.ByteBuffer
+java.nio.IntBuffer
+java.security.KeyPairGenerator
+java.security.MessageDigest
+java.security.cert.Certificate
+java.security.cert.CertificateFactory
+java.security.cert.X509Certificate
+java.security.spec.ECGenParameterSpec
+java.util.Calendar
+java.util.Date
+key_wallet_main_filter_type
+keypad.upbit.com
+kr-druid-keypad.upbit-dev.com
+kr-druid-listing.upbit-dev.com
+kr-druid-listing.upbit.com
+kr-druid-ocr.upbit-dev.com
+kr-druid-ocr.upbit.com
+legend_hidden
+libGLES_bst.so
+load
+lockedValue: 
+l쌓
+magnet_mode
+market_code
+mask_all_balances
+melon_theme
+member_restrict_notice_seen_date
+members
+mode=doh resolver=cloudflare
+mode=system resolver=android
+more_service_red_dot_clicked_map
+n13."n(.1.352
+nease.net
+network=
+newInstance
+nx.upbit-dev.com
+nx.upbit.com
+oauth.upbit-dev.com
+order_side
+order_status
+order_type
+order_uuid
+orientation_separate
+original_price
+original_quantity
+original_total
+overlay_indicators
+pageView
+pages.upbit.com
+panda.upbit.com
+period
+persist.sys.bd.debug.gpu.fake_gpu_renderer
+persist.sys.bd.debug.gpu.fake_gpu_vendor
+persist.sys.bd.debug.ro
+persist.sys.bd.debug.ro.cqi
+persist.sys.bd.debug.ro.lac
+persist.sys.bd.debug.ro.mcc
+persist.sys.bd.debug.ro.mnc
+pocket_list_cache
+priceType: 
+printStackTrace
+privacyDetail
+pub-info.upbit-dev.com
+pub-info.upbit.com
+push-api.upbit-dev.com
+push-api.upbit.com
+qGC{
+qYZRP_E^
+qemu.hw.main
+qemu.hw.mainkeys
+qemu.sf.fake_camera
+qemu.sf.lcd_density
+quantity_display_status
+quick_reorder
+qy{B
+rESULT
+reason=not_started
+rec[BQ
+recent_searched_coin_list
+red
+resolveOpacity
+ro.boot.qemu.avd_name
+ro.boot.redroid_net_dns1
+ro.boot.redroid_net_dns2
+ro.bootimage.build.fingerprint
+ro.bootloader
+ro.build.display.id
+ro.build.fingerprint
+ro.build.host
+ro.build.pro
+ro.build.product
+ro.hardware
+ro.kernel.android.qemud
+ro.odm.build.fingerprint
+ro.product.b
+ro.product.brand
+ro.product.build.fingerprint
+ro.product.device
+ro.product.m
+ro.product.manufacturer
+ro.product.model
+ro.secure
+ro.system.build.fingerp
+ro.system.build.fingerprint
+ro.system_ext.build.fingerp
+ro.system_ext.build.fingerprint
+ro.vendor.build.fingerp
+ro.vendor.build.fingerprint
+ro.vendor_dlkm.build.fingerprint
+scroll_by_candle
+search.upbit-dev.com
+search.upbit.com
+selected_pocket_uuid
+service
+setAccessible
+setTime
+show_avg_buy_price
+show_order_quantity
+show_pending_order
+show_trade_history
+shuttle-public.upbit-dev.com
+single_tap_candle
+single_touch_zoom
+split
+split_separate
+start_date
+started=
+static.upbit.com
+status=
+strength_indicators
+sub_account_cleanup_seen_date
+symbol
+s차
+target_price
+test-
+timestamp_checksum
+timezone
+toByteArray
+toHexString
+totalMs=
+tton
+twap
+type=binary byteCount=
+ubt_trackDragAskBidLine_
+ufo-api-beta.upbit-dev.com
+ufo-api-sandbox.upbit-dev.com
+ufr.upbit-dev.com
+ufr.upbit.com
+uiView
+upbit-static.upbit-dev.com
+valueOf
+v휴
+wallet_phishing_bottom_sheet_key
+wallet_phishing_bottom_sheet_timestamp
+watchPriceType: 
+x$ $
+x트
+yAVe
+yyyy-MM-dd
+y등
+{"alarm_silent":false,"alarm_login":true,"alarm_trading":true,"alarm_watch_order":true,"alarm_staking":true,"alarm_deposit_and_withdrawal":true,"screen_lock_on":false,"screen_lock_show_asset":true,"screen_lock_show_coin_held":true,"screen_exchange_show_asset":true,"screen_exchange_show_coin_held":true,"app_lock_on":false,"email_acceptance":false,"margin_reservation":false,"thirdparty_confirmation":false,"ad_confirmation":false,"foreign_ip_blocking":false,"bittrex_thirdparty_confirmation":false,"withdraw_limit_confirmation":false,"first_krw_deposit_at":null,"first_fiat_deposit_at":null,"first_coin_deposit_at":null,"neo_hot_wallet_storage_confirmation":false,"open_api_confirmation":false,"trade_duty_confirmation":false,"third_party_agreement":false,"unit_currency_confirmation":false,"unit_currency":"KRW","use_whitelists":false,"locale":null,"cash_receipt_info":null,"cash_receipt_created_at":null,"order_receipt_confirmation":false,"ad_confirmation_disabled_at":null,"asset_alarm_disabled_at":"2024-03-09T23:32:43+00:00","staking_registered":false,"staking_v2_registered":false,"email_auth":true}
+{"uuid":"d2723cbf-6195-491d-a75d-cb3affe2f021","display_name":"upbit_guest","email":"guest@dunamu.com","type":"person","joined_at":"2022-11-16T18:20:14+09:00","profile_image":{"image_url":"https://nft-content.upbit.com/11260a36-08b3-4e54-8e73-466880ca4ffe","small_image_url":"https://nft-content.upbit.com/11260a36-08b3-4e54-8e73-466880ca4ffe?width=144\\u0026height=144","small_animated_image_url":"https://nft-content.upbit.com/11260a36-08b3-4e54-8e73-466880ca4ffe?width=144\\u0026height=144\\u0026fmt=webp","image_version":null,"resource_type":"default"},"security_level":0,"withdraw_level":0,"fee_level":"-","activated":true,"last_signin_at":"2025-09-18T20:37:13+09:00","wallet_locked":false,"withdraw_fiat_disabled":true,"state":"active","identity_auth_verified":false,"bank_account_verified":false,"two_factor_auth_verified":false,"use_upbit_login":false,"grade":"guest","grade_label":"
+{01"{6' 
+{01"{6' 5771
+{1 7{03z
+|?+9
+}082
+}?`DLT
+가격 입력
+가격_비율입력
+거래ID
+거래내역
+거래내역_상세_체결내역긻
+거래소
+거모
+거설트시
+경로
+공에
+과거순
+과세
+그룹/탭_클릭
+금액/수량 입력
+기간
+기리
+다종
+달안기
+료요
+림가
+마켓_변경
+매도
+매수
+문주들
+방일
+버튼_클릭
+보0
+보f
+비율
+상태
+성공
+수량
+수량_비율입력
+수량_입력완료
+수수료
+시작일
+시장가
+실패
+실패사유
+알단
+역W
+은회
+이전
+일반
+입진
+자주하는 질문
+전체
+종료
+주금
+주문 방법
+주문_완료
+주문_취소_클릭
+주문구분
+주문금액/수량
+주문기간 선택
+주문기간_선택
+주문대기
+주문방법
+주문방향_선택
+주문유형_선택
+주문주기_선택
+주문취소_실패끕
+주문취소_완료
+주문확인_팝업_노출
+지정가IOC
+직접입력
+진행중
+총 주문회차
+총액_비율입력
+최대_주문가능_금액_선택
+최대_주문가능_수량_선택
+최소_주문가능_금액_선택쎊콡
+최소_주문가능_수량_선택
+최신순
+코E
+택인
+투자내역
+투자내역_유의사항_노출놸
+투자내역_유의사항_클릭
+투자내역_필터_노출
+투자내역_필터_클릭
+투자내역_필터기간직접입력_노출
+투자내역_필터기간직접입력_확인_클릭
+투자내역_필터기간프리셋_클릭
+투자내역_필터자산검색_노출
+투자내역_필터자산검색_선택_클릭
+투자내역_필터적용_클릭
+투자내역_필터초기화_클릭
+팝업
+팝업 닫힘
+팝업_닫힘
+필터_적용
+해M
+행증
+화면진입_TWAP_거래내역
+화면진입_TWAP_주문땑
+후a

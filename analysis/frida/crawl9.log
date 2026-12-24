@@ -1,0 +1,17 @@
+not foreground (1)
+tap (959,567) 앱 정보
+tap (959,651) 앱 닫기
+not foreground (2)
+back at 5e6fefce (cands 0)
+not foreground (3)
+back at 5e6fefce (cands 0)
+not foreground (4)
+back at 5e6fefce (cands 0)
+not foreground (5)
+back at 5e6fefce (cands 0)
+back at 5e6fefce (cands 0)
+not foreground (6)
+back at 5e6fefce (cands 0)
+not foreground (7)
+back at 5e6fefce (cands 0)
+done: taps=2 relaunches=7 screens=1

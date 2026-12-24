@@ -1,0 +1,8 @@
+not foreground (1)
+tap (959,567) 앱 정보
+tap (959,651) 앱 닫기
+not foreground (2)
+not foreground (3)
+back at 0533bdbc (cands 2)
+back at 0533bdbc (cands 2)
+done: taps=2 relaunches=3 screens=1

@@ -1,0 +1,48 @@
+{"type": "info", "text": "okhttp hooks: 5"}
+{"type": "http", "url": "https://pulse.walletconnect.org/batch"}
+{"type": "info", "text": "decryptors hooked: 25, failed: 1"}
+{"type": "info", "text": "cache j.xKmt: TypeError: not a function"}
+{"type": "info", "text": "cache j.xKmt_1: Error: java.lang.ClassNotFoundException: Didn't find class \"j.xKmt_1\" on path: DexPathList[[zip file \"/data/app/~~lL2qClPOc64yjsP3JCfpeA==/com.dunamu.exchange-9Lj1-PSjIRH5crVb2lrUnQ==/base.apk\"],nativeLibraryDirectories=[/data/app/~~lL2qClPOc64yjsP3JCfpeA==/com.dunamu.exchange-9Lj1-PSjIRH5crVb2lrUnQ==/lib/arm, /data/app/~~lL2qClPOc64yjsP3JCfpeA==/com.dunamu.exchange-9Lj1-PSjIRH5crVb2lrUnQ==/base.apk!/lib/armeabi-v7a, /system/lib, /system/vendor/lib]]"}
+{"type": "info", "text": "cache j.catQ: Error: java.lang.ClassNotFoundException: Didn't find class \"j.catQ\" on path: DexPathList[[zip file \"/data/app/~~lL2qClPOc64yjsP3JCfpeA==/com.dunamu.exchange-9Lj1-PSjIRH5crVb2lrUnQ==/base.apk\"],nativeLibraryDirectories=[/data/app/~~lL2qClPOc64yjsP3JCfpeA==/com.dunamu.exchange-9Lj1-PSjIRH5crVb2lrUnQ==/lib/arm, /data/app/~~lL2qClPOc64yjsP3JCfpeA==/com.dunamu.exchange-9Lj1-PSjIRH5crVb2lrUnQ==/base.apk!/lib/armeabi-v7a, /system/lib, /system/vendor/lib]]"}
+{"type": "info", "text": "ready"}
+{"type": "http", "url": "https://pages.upbit.com/api/kr_status.json?nonce=1798081059576"}
+{"type": "http", "url": "https://pages.upbit.com/"}
+{"type": "http", "url": "https://pages.upbit.com/..."}
+{"type": "http", "url": "https://ctfv8e.cdn-settings.appsflyersdk.com/android/v2/a095b5363ff70373f69579f60d4cdfaec46ee7d3d812d49001e7363f5b5fdbd9/settings"}
+{"type": "http", "url": "https://pages.upbit.com/api/kr_status.json?nonce=1798081059576"}
+{"type": "http", "url": "https://crix-static.upbit.com/forexmaster"}
+{"type": "http", "url": "https://crix-api-cdn.upbit.com/v1/crix/trends/acc_trade_price_24h?includeNonactive=false&codeOnly=true&newListingMarketEmphasis=true&regionCode=kr&nonce=1798081060058"}
+{"type": "http", "url": "https://crix-static.upbit.com/"}
+{"type": "http", "url": "https://crix-static.upbit.com/v2/crix_master_timestamp?nonce=1798081060084"}
+{"type": "http", "url": "https://crix-static.upbit.com/forexmaster"}
+{"type": "http", "url": "https://crix-static.upbit.com/"}
+{"type": "http", "url": "https://crix-api-cdn.upbit.com/"}
+{"type": "http", "url": "https://datalab-static.upbit.com/platform/v1/index/master"}
+{"type": "http", "url": "https://crix-api-cdn.upbit.com/..."}
+{"type": "http", "url": "https://datalab-static.upbit.com/platform/v1/index/master"}
+{"type": "http", "url": "https://datalab-static.upbit.com/"}
+{"type": "http", "url": "https://crix-static.upbit.com/forexmaster"}
+{"type": "http", "url": "https://datalab-static.upbit.com/platform/v1/index/master"}
+{"type": "http", "url": "https://crix-static.upbit.com/v2/crix_master_timestamp?nonce=1798081060084"}
+{"type": "http", "url": "https://crix-static.upbit.com/v2/crix_master?nonce=1798080042918"}
+{"type": "http", "url": "https://crix-static.upbit.com/"}
+{"type": "http", "url": "https://datalab-static.upbit.com/platform/v1/index/master"}
+{"type": "http", "url": "https://crix-static.upbit.com/v2/crix_master?nonce=1798080042918"}
+{"type": "http", "url": "https://crix-static.upbit.com/v2/crix_master?nonce=1798080042918"}
+{"type": "http", "url": "https://crix-api-cdn.upbit.com/v1/crix/trends/acc_trade_price_24h?includeNonactive=false&codeOnly=true&newListingMarketEmphasis=true&regionCode=kr&nonce=1798081060058"}
+{"type": "http", "url": "https://api2.amplitude.com/2/httpapi"}
+{"type": "http", "url": "https://ctfv8e.cdn-settings.appsflyersdk.com/android/v2/a095b5363ff70373f69579f60d4cdfaec46ee7d3d812d49001e7363f5b5fdbd9/settings"}
+{"type": "http", "url": "https://ctfv8e.inapps.appsflyersdk.com/api/v6.18/androidevent?app_id=com.dunamu.exchange&buildnumber=6.18.1&isCachedRequest=true&timeincache=0"}
+{"type": "http", "url": "https://api-manager.upbit.com/api/v1/kv/hybrid_allow_hosts?nonce=1798081063704"}
+{"type": "http", "url": "https://api-manager.upbit.com/"}
+{"type": "http", "url": "https://api-manager.upbit.com/..."}
+{"type": "http", "url": "https://pages.upbit.com/api/kr_status.json?nonce=1798081063844"}
+{"type": "http", "url": "https://pages.upbit.com/"}
+{"type": "http", "url": "https://ctfv8e.cdn-settings.appsflyersdk.com/android/v2/a095b5363ff70373f69579f60d4cdfaec46ee7d3d812d49001e7363f5b5fdbd9/settings"}
+{"type": "http", "url": "https://pages.upbit.com/api/kr_status.json?nonce=1798081063844"}
+{"type": "http", "url": "https://ctfv8e.inapps.appsflyersdk.com/api/v6.18/androidevent?app_id=com.dunamu.exchange&buildnumber=6.18.1"}
+{"type": "http", "url": "https://ctfv8e.launches.appsflyersdk.com/api/v6.18/androidevent?app_id=com.dunamu.exchange&buildnumber=6.18.1"}
+{"type": "http", "url": "https://crix-api-cdn.upbit.com/v1/crix/trends/acc_trade_price_24h?includeNonactive=false&codeOnly=true&newListingMarketEmphasis=true&regionCode=kr&nonce=1798081064128"}
+{"type": "http", "url": "https://crix-api-cdn.upbit.com/"}
+{"type": "http", "url": "https://crix-api-cdn.upbit.com/v1/crix/trends/acc_trade_price_24h?includeNonactive=false&codeOnly=true&newListingMarketEmphasis=true&regionCode=kr&nonce=1798081064128"}
+{"type": "http", "url": "https://api-manager.upbit.com/api/v1/kv/hybrid_allow_hosts?nonce=1798081063704"}

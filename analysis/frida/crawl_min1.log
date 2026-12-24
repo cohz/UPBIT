@@ -1,0 +1,8 @@
+not foreground (1)
+tap (960,100) 
+not foreground (2)
+tap (162,272) 폴더: 시스템 앱
+not foreground (3)
+tap (428,272) LD 스토어
+tap (694,272) 게임 충전
+done: taps=4 relaunches=3 screens=1

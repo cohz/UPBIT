@@ -1,0 +1,1 @@
+{"type": "script_error", "message": "{'type': 'error', 'description': 'TypeError: not a function', 'stack': 'TypeError: not a function\\n    at <eval> (/script1.js:12)', 'fileName': '/script1.js', 'lineNumber': 12, 'columnNumber': 1}"}

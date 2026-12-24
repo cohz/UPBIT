@@ -1,0 +1,137 @@
+== package ==
+com.dunamu.exchange versionName=1.39.0 versionCode=3123
+compileSdk=36 minSdk=None targetSdk=None
+uses-sdk: min=28 target=36
+== application attributes ==
+  android:allowBackup = false
+  android:appComponentFactory = j.bvPv
+  android:dataExtractionRules = @xml/xml_7f170006
+  android:extractNativeLibs = false
+  android:fullBackupContent = false
+  android:hardwareAccelerated = true
+  android:icon = @mipmap/ic_launcher
+  android:label = @string/string_7f1400a1
+  android:largeHeap = true
+  android:name = .KoreaApp
+  android:resizeableActivity = false
+  android:roundIcon = @mipmap/ic_launcher
+  android:supportsRtl = false
+  android:theme = @style/style_7f150374
+== uses-permission (count: 30) ==
+  android.permission.INTERNET
+  android.permission.ACCESS_NETWORK_STATE
+  android.permission.ACCESS_WIFI_STATE
+  android.permission.READ_PHONE_STATE
+  android.permission.USE_BIOMETRIC
+  android.permission.WAKE_LOCK
+  android.permission.VIBRATE
+  android.permission.SYSTEM_ALERT_WINDOW
+  com.android.launcher.permission.INSTALL_SHORTCUT
+  android.permission.RECEIVE_BOOT_COMPLETED
+  com.google.android.providers.gsf.permisson.READ_GSERVICES
+  com.google.android.providers.gsf.permission.WRITE_GSERVICES
+  android.permission.CAMERA
+  android.permission.FOREGROUND_SERVICE
+  android.permission.FOREGROUND_SERVICE_DATA_SYNC
+  android.permission.REORDER_TASKS
+  android.permission.QUERY_ALL_PACKAGES
+  com.google.android.gms.permission.AD_ID
+  android.permission.FOREGROUND_SERVICE_SPECIAL_USE
+  android.permission.WRITE_EXTERNAL_STORAGE maxSdk=28
+  android.permission.POST_NOTIFICATIONS
+  com.google.android.providers.gsf.permission.READ_GSERVICES
+  com.google.android.c2dm.permission.RECEIVE
+  com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+  android.permission.USE_FINGERPRINT
+  com.samsung.android.mapsagent.permission.READ_APP_INFO
+  com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA
+  com.dunamu.exchange.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+  android.permission.ACCESS_ADSERVICES_ATTRIBUTION
+  android.permission.ACCESS_ADSERVICES_AD_ID
+== uses-permission-sdk-23 ==
+== custom permissions (permission / permission-group) ==
+  [permission] com.dunamu.exchange.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION protectionLevel=signature
+== exported components ==
+  [activity] .korea.ui.main.view.KoreaSplashActivity exported=true filters=True permission=None
+  [activity] .korea.ui.kakaolink.view.KakaoLinkActivity exported=true filters=True permission=None
+  [activity] com.kakao.sdk.auth.AuthCodeHandlerActivity exported=true filters=True permission=None
+  [activity] .ui.appscheme.view.UpbitSchemeMediatorActivity exported=true filters=True permission=None
+  [activity] .ui.applink.view.UpbitAppLinkBridgeActivity exported=true filters=True permission=None
+  [activity] .ui.event.view.TrackingMediatorActivity exported=true filters=True permission=None
+  [service] .service.FcmService exported=true filters=True permission=None
+  [service] androidx.work.impl.background.systemjob.SystemJobService exported=true filters=False permission='android.permission.BIND_JOB_SERVICE'
+  [receiver] .receiver.ConnectivityReceiver exported=true filters=True permission=None
+  [receiver] com.appsflyer.MultipleInstallBroadcastReceiver exported=true filters=True permission=None
+  [receiver] .receiver.LockscreenReceiver exported=true filters=True permission=None
+  [receiver] .receiver.TelephonyManagerReceiver exported=true filters=True permission=None
+  [receiver] com.google.firebase.iid.FirebaseInstanceIdReceiver exported=true filters=True permission='com.google.android.c2dm.permission.SEND'
+  [receiver] androidx.work.impl.diagnostics.DiagnosticsReceiver exported=true filters=True permission='android.permission.DUMP'
+  [receiver] androidx.profileinstaller.ProfileInstallReceiver exported=true filters=True permission='android.permission.DUMP'
+== components with intent filters (schemes / hosts) ==
+  [activity] .korea.ui.kakaolink.view.KakaoLinkActivity exported=true schemes=['@string/string_7f1407ed'] hosts=['kakaolink'] actions=['android.intent.action.VIEW']
+  [activity] com.kakao.sdk.auth.AuthCodeHandlerActivity exported=true schemes=['@string/string_7f1407ed'] hosts=['oauth'] actions=['android.intent.action.VIEW']
+  [activity] .ui.appscheme.view.UpbitSchemeMediatorActivity exported=true schemes=['@string/string_7f1400ab'] hosts=[] actions=['android.intent.action.VIEW']
+  [activity] .ui.applink.view.UpbitAppLinkBridgeActivity exported=true schemes=['https'] hosts=['www.upbit.com'] actions=['android.intent.action.VIEW']
+  [activity] .ui.event.view.TrackingMediatorActivity exported=true schemes=['https'] hosts=['upbit.onelink.me'] actions=['android.intent.action.VIEW']
+  [receiver] .receiver.LockscreenReceiver exported=true schemes=['package'] hosts=[] actions=['android.intent.action.PACKAGE_REPLACED']
+== all intent-filter actions (unique) ==
+  android.net.conn.CONNECTIVITY_CHANGE <- 1 component(s): ['.receiver.ConnectivityReceiver']
+  androidx.profileinstaller.action.BENCHMARK_OPERATION <- 1 component(s): ['androidx.profileinstaller.ProfileInstallReceiver']
+  androidx.profileinstaller.action.INSTALL_PROFILE <- 1 component(s): ['androidx.profileinstaller.ProfileInstallReceiver']
+  androidx.profileinstaller.action.SAVE_PROFILE <- 1 component(s): ['androidx.profileinstaller.ProfileInstallReceiver']
+  androidx.profileinstaller.action.SKIP_FILE <- 1 component(s): ['androidx.profileinstaller.ProfileInstallReceiver']
+  androidx.work.diagnostics.REQUEST_DIAGNOSTICS <- 1 component(s): ['androidx.work.impl.diagnostics.DiagnosticsReceiver']
+  com.google.android.c2dm.intent.RECEIVE <- 1 component(s): ['com.google.firebase.iid.FirebaseInstanceIdReceiver']
+  com.google.firebase.MESSAGING_EVENT <- 2 component(s): ['.service.FcmService', 'com.google.firebase.messaging.FirebaseMessagingService']
+== providers ==
+  androidx.core.content.FileProvider authorities=com.dunamu.exchange.authorities exported=false grantUriPermissions=true read=None write=None
+      child meta android.support.FILE_PROVIDER_PATHS = None
+  .event.LoggingHandlerInitProvider authorities=com.dunamu.exchange exported=false grantUriPermissions=None read=None write=None
+  androidx.startup.InitializationProvider authorities=com.dunamu.exchange.androidx-startup exported=false grantUriPermissions=None read=None write=None
+      child meta com.dunamu.exchange.init.ModuleInitializer = androidx.startup
+      child meta com.dunamu.exchange.korea.init.KakaoSdkInitializer = androidx.startup
+      child meta com.dunamu.exchange.korea.init.KoreaAppLockInitializer = androidx.startup
+      child meta com.dunamu.exchange.korea.init.KoreaModuleInitializer = androidx.startup
+      child meta com.dunamu.exchange.korea.init.KoreaAdsInitializer = androidx.startup
+      child meta com.dunamu.exchange.korea.init.NotificationOffColdStartInitializer = androidx.startup
+      child meta com.dunamu.exchange.init.AccountBalanceStoreInitializer = androidx.startup
+      child meta com.dunamu.exchange.init.AppLockInitializer = androidx.startup
+      child meta com.dunamu.exchange.init.AppScopeEventBusInitializer = androidx.startup
+      child meta com.dunamu.exchange.init.BroadcastInitializer = androidx.startup
+      child meta com.dunamu.exchange.init.ChartInitializer = androidx.startup
+      child meta com.dunamu.exchange.init.FcmRegisteredCheckInitializer = androidx.startup
+      child meta com.dunamu.exchange.init.LocaleChangedInitializer = androidx.startup
+      child meta com.dunamu.exchange.init.RedirectLaunchInitializer = androidx.startup
+      child meta com.dunamu.exchange.init.RealtimeForegroundTraceInitializer = androidx.startup
+      child meta com.dunamu.exchange.init.MigrationInitializer = androidx.startup
+      child meta com.dunamu.exchange.init.OkHttpInterceptorInitializer = androidx.startup
+      child meta com.dunamu.exchange.init.LogoCacheMonitorInitializer = androidx.startup
+      child meta com.dunamu.exchange.init.PocketListCacheInitializer = androidx.startup
+      child meta com.dunamu.exchange.init.RxInitializer = androidx.startup
+      child meta com.dunamu.exchange.init.ThemeInitializer = androidx.startup
+      child meta com.dunamu.exchange.init.UserAccountStateInitializer = androidx.startup
+      child meta com.dunamu.exchange.init.LabInitializer = androidx.startup
+      child meta androidx.work.WorkManagerInitializer = androidx.startup
+      child meta androidx.emoji2.text.EmojiCompatInitializer = androidx.startup
+      child meta androidx.lifecycle.ProcessLifecycleInitializer = androidx.startup
+      child meta androidx.profileinstaller.ProfileInstallerInitializer = androidx.startup
+      child meta okhttp3.internal.platform.PlatformInitializer = androidx.startup
+  com.google.mlkit.common.internal.MlKitInitProvider authorities=com.dunamu.exchange.mlkitinitprovider exported=false grantUriPermissions=None read=None write=None
+  com.canhub.cropper.CropFileProvider authorities=com.dunamu.exchange.cropper.fileprovider exported=false grantUriPermissions=true read=None write=None
+      child meta android.support.FILE_PROVIDER_PATHS = None
+  com.google.firebase.provider.FirebaseInitProvider authorities=com.dunamu.exchange.firebaseinitprovider exported=false grantUriPermissions=None read=None write=None
+== meta-data ==
+    app android.max_aspect = '3.0'
+    app android.supports_size_changes = 'true'
+    app com.google.firebase.messaging.default_notification_icon = '@mipmap/mipmap_7f100001'
+    app com.google.firebase.messaging.default_notification_color = '@color/color_7f060078'
+    app com.google.firebase.messaging.default_notification_channel_id = 'com.dunamu.exchange.ANDROID'
+    app firebase_performance_logcat_enabled = 'true'
+    app com.google.android.gms.version = '12451000'
+    app com.bumptech.glide.integration.webp.WebpGlideModule = 'GlideModule'
+== meta-data (signing / keys of interest) ==
+  android.max_aspect = 3.0
+  android.supports_size_changes = true
+  com.google.firebase.messaging.default_notification_channel_id = com.dunamu.exchange.ANDROID
+  com.google.android.gms.version = 12451000
+  com.bumptech.glide.integration.webp.WebpGlideModule = GlideModule

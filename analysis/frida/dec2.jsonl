@@ -1,0 +1,6 @@
+{"type": "info", "text": "okhttp hooks: 5"}
+{"type": "info", "text": "decryptors hooked: 25, failed: 1"}
+{"type": "info", "text": "cache j.xKmt: TypeError: not a function"}
+{"type": "info", "text": "cache j.xKmt_1: Error: java.lang.ClassNotFoundException: Didn't find class \"j.xKmt_1\" on path: DexPathList[[zip file \"/data/app/~~lL2qClPOc64yjsP3JCfpeA==/com.dunamu.exchange-9Lj1-PSjIRH5crVb2lrUnQ==/base.apk\"],nativeLibraryDirectories=[/data/app/~~lL2qClPOc64yjsP3JCfpeA==/com.dunamu.exchange-9Lj1-PSjIRH5crVb2lrUnQ==/lib/arm, /data/app/~~lL2qClPOc64yjsP3JCfpeA==/com.dunamu.exchange-9Lj1-PSjIRH5crVb2lrUnQ==/base.apk!/lib/armeabi-v7a, /system/lib, /system/vendor/lib]]"}
+{"type": "info", "text": "cache j.catQ: Error: java.lang.ClassNotFoundException: Didn't find class \"j.catQ\" on path: DexPathList[[zip file \"/data/app/~~lL2qClPOc64yjsP3JCfpeA==/com.dunamu.exchange-9Lj1-PSjIRH5crVb2lrUnQ==/base.apk\"],nativeLibraryDirectories=[/data/app/~~lL2qClPOc64yjsP3JCfpeA==/com.dunamu.exchange-9Lj1-PSjIRH5crVb2lrUnQ==/lib/arm, /data/app/~~lL2qClPOc64yjsP3JCfpeA==/com.dunamu.exchange-9Lj1-PSjIRH5crVb2lrUnQ==/base.apk!/lib/armeabi-v7a, /system/lib, /system/vendor/lib]]"}
+{"type": "info", "text": "ready"}

@@ -1,0 +1,23 @@
+java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Constructor.newInstance0(Native Method)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+	at DumpUrls.main(DumpUrls.java:15)
+	at com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)
+	at com.android.internal.os.RuntimeInit.main(RuntimeInit.java:362)
+Caused by: java.lang.RuntimeException: java.io.IOException: E06 (/tmp)
+	at j.xKmt.<clinit>(Unknown Source:313)
+	at com.dunamu.exchange.common.korea.network.urls.KrUrls.a(:86)
+	at com.dunamu.exchange.common.korea.network.urls.KrUrls.<init>(:21)
+	... 5 more
+Caused by: java.io.IOException: E06 (/tmp)
+	at java.lang.reflect.Constructor.newInstance0(Native Method)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+	at j.xKmt.<clinit>(Unknown Source:4385)
+	... 7 more
+java.lang.Exception: call killProcess callstack! pid=4469
+	at android.os.Process.killProcess(Process.java:1318)
+	at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:177)
+	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1071)
+	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1066)
+	at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+Killed 

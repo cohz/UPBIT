@@ -1,0 +1,6 @@
+{"type": "info", "text": "1 direct Array.get(out,0) ERR Error: get(): argument types do not match any of:\n\t.overload('java.lang.Object', 'int')"}
+{"type": "info", "text": "2 overload call ERR Error: expected a pointer"}
+{"type": "info", "text": "3 out[0]: null"}
+{"type": "info", "text": "4 Arrays.toString: [https]"}
+{"type": "info", "text": "5 Array.getLength ERR Error: expected a pointer"}
+{"type": "done"}

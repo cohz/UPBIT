@@ -1,0 +1,232 @@
+// crix/common/FrontModelInfo.proto (from BaseProto.java)
+package com.dunamu.crix.front.protobuf.common;
+import "crix/common/Enum.proto";
+message FrontModelInfo {
+  string code = 1;
+  common.StreamType streamType = 2;
+  int64 timestamp = 3;
+}
+message PrivateFrontModelInfo {
+  common.FrontModelInfo frontModelInfo = 1;
+  repeated string accessKeys = 2;
+}
+
+// crix/CrixAsset.proto (from CrixAssetProto.java)
+package com.dunamu.crix.front.protobuf;
+import "crix/common/FrontModelInfo.proto";
+message CrixAsset {
+  common.PrivateFrontModelInfo frontModelInfo = 1;
+  string assetUuid = 2;
+  repeated AssetInfo assets = 3;
+}
+message AssetInfo {
+  string currency = 1;
+  string balance = 2;
+  string locked = 3;
+  string pocketUuid = 4;
+}
+
+// crix/CrixEvent.proto (from CrixEventProto.java)
+package com.dunamu.crix.front.protobuf;
+import "crix/common/FrontModelInfo.proto";
+import "crix/common/Enum.proto";
+message CrixEvent {
+  common.FrontModelInfo frontModelInfo = 1;
+  repeated RecentMarketEvent marketEvents = 2;
+}
+message RecentMarketEvent {
+  common.MarketEventType eventType = 1;
+  string message = 2;
+  string link = 3;
+  repeated MarketEventDetail details = 8;
+  uint64 timestamp = 9;
+  uint32 warningLevel = 10;
+}
+message MarketEventDetail {
+  string name = 1;
+  string value = 2;
+}
+
+// crix/CrixOrder.proto (from CrixOrderProto.java)
+package com.dunamu.crix.front.protobuf;
+import "crix/common/FrontModelInfo.proto";
+import "crix/common/Enum.proto";
+message CrixOrder {
+  common.PrivateFrontModelInfo frontModelInfo = 1;
+  common.AskBid askBid = 2;
+  double price = 3;
+  double volume = 4;
+  string uuid = 5;
+  string orderType = 6;
+  common.CrixOrderState state = 7;
+  uint64 orderTimestamp = 8;
+  string tradeUuid = 9;
+  uint64 tradeTimestamp = 10;
+  string pocketUuid = 11;
+}
+
+// crix/CrixOrderbook.proto (from CrixOrderbookProto.java)
+package com.dunamu.crix.front.protobuf;
+import "crix/common/FrontModelInfo.proto";
+import "google/protobuf/wrappers.proto";
+message CrixOrderbook {
+  common.FrontModelInfo frontModelInfo = 1;
+  double totalAskSize = 2;
+  double totalBidSize = 3;
+  repeated CrixOrderbookUnit orderbookUnits = 4;
+  double totalAskPrice = 5;
+  double totalBidPrice = 6;
+  double level = 7;
+}
+message CrixOrderbookUnit {
+  google.protobuf.DoubleValue askPrice = 1;
+  google.protobuf.DoubleValue bidPrice = 2;
+  google.protobuf.DoubleValue askSize = 3;
+  google.protobuf.DoubleValue bidSize = 4;
+}
+
+// crix/CrixTrade.proto (from CrixTradeProto.java)
+package com.dunamu.crix.front.protobuf;
+import "crix/common/FrontModelInfo.proto";
+import "crix/common/Enum.proto";
+message CrixTrade {
+  common.FrontModelInfo frontModelInfo = 1;
+  uint32 tradeDate = 2;
+  uint32 tradeTime = 3;
+  uint64 tradeTimestamp = 4;
+  double tradePrice = 5;
+  double tradeVolume = 6;
+  common.AskBid askBid = 7;
+  double prevClosingPrice = 8;
+  common.Change change = 9;
+  double changePrice = 10;
+  uint64 sequentialId = 11;
+}
+
+// crix/common/Enum.proto (from EnumProto.java)
+package com.dunamu.crix.front.protobuf.common;
+enum AskBid {
+  ASKUNKNOWN = 0;
+  ASK = 1;
+  BID = 2;
+}
+enum Change {
+  CHANGEUNKNOWN = 0;
+  UPPER_LIMIT = 1;
+  RISE = 2;
+  EVEN = 3;
+  LOWER_LIMIT = 4;
+  FALL = 5;
+}
+enum CrixMarketState {
+  PREVIEW = 0;
+  ACTIVE = 1;
+  UNAVAILABLE = 2;
+  PREDELISTING = 3;
+  DELISTED = 4;
+}
+enum CrixOrderState {
+  WAIT = 0;
+  CANCEL = 1;
+  DONE = 2;
+  TRADE = 3;
+  WATCH = 4;
+  PREVENTED = 5;
+}
+enum StreamType {
+  SNAPSHOT = 0;
+  REALTIME = 1;
+}
+enum MarketEventType {
+  MARKET_WARNING = 0;
+  TRADING_SUSPENDED = 1;
+  PRICE_FLUCTUATIONS = 2;
+  TRADING_VOLUME_SOARING = 3;
+  DEPOSIT_AMOUNT_SOARING = 4;
+  GLOBAL_PRICE_DIFFERENCES = 5;
+  CONCENTRATION_OF_SMALL_ACCOUNTS = 6;
+  TRADE_FEE_STATE = 7;
+  MEME = 8;
+  MARKET_STATE = 9;
+}
+
+// crix/Forex.proto (from ForexProto.java)
+package com.dunamu.crix.front.protobuf;
+import "crix/common/FrontModelInfo.proto";
+import "crix/common/Enum.proto";
+message Forex {
+  common.FrontModelInfo frontModelInfo = 1;
+  uint32 date = 2;
+  uint32 time = 3;
+  int32 recurrenceCount = 4;
+  double basePrice = 5;
+  double openingPrice = 6;
+  double highPrice = 7;
+  double lowPrice = 8;
+  common.Change change = 9;
+  double changePrice = 10;
+  double high52wPrice = 11;
+  uint32 high52wDate = 12;
+  double low52wPrice = 13;
+  uint32 low52wDate = 14;
+  double usDollarRate = 15;
+}
+
+// crix/common/PingMessage.proto (from PingProto.java)
+package com.dunamu.crix.front.protobuf;
+message PingMessage {
+  string status = 1;
+}
+
+// crix/RecentCrix.proto (from RecentCrixProto.java)
+package com.dunamu.crix.front.protobuf;
+import "crix/common/FrontModelInfo.proto";
+import "crix/common/Enum.proto";
+message RecentCrix {
+  common.FrontModelInfo frontModelInfo = 1;
+  double tradePrice = 2;
+  double openingPrice = 3;
+  double highPrice = 4;
+  double lowPrice = 5;
+  double accTradeVolume = 6;
+  double accTradeVolume24h = 7;
+  double accTradePrice = 8;
+  double accTradePrice24h = 9;
+  uint32 tradeDate = 10;
+  uint32 tradeTime = 11;
+  common.AskBid askBid = 12;
+  common.Change change = 13;
+  double tradeVolume = 14;
+  int64 tradeTimestamp = 15;
+  double prevClosingPrice = 16;
+  float changeRate = 17;
+  double changePrice = 18;
+  float signedChangeRate = 19;
+  double signedChangePrice = 20;
+  double accAskVolume = 22;
+  double accBidVolume = 23;
+  double highest52WeekPrice = 24;
+  uint32 highest52WeekDate = 25;
+  double lowest52WeekPrice = 26;
+  uint32 lowest52WeekDate = 27;
+  common.CrixMarketState marketState = 28;
+  common.CrixMarketState marketStateForIOS = 29;
+  uint32 delistingDate = 30;
+  string delistingDateTime = 32;
+}
+
+// crix/ShortRecentCrix.proto (from ShortRecentCrixProto.java)
+package com.dunamu.crix.front.protobuf;
+import "crix/common/FrontModelInfo.proto";
+import "crix/common/Enum.proto";
+message ShortRecentCrix {
+  common.FrontModelInfo frontModelInfo = 1;
+  double tradePrice = 2;
+  double openingPrice = 3;
+  double highPrice = 4;
+  double lowPrice = 5;
+  double prevClosingPrice = 6;
+  double accTradePrice24h = 7;
+  common.CrixMarketState marketState = 9;
+  common.AskBid askBid = 11;
+}

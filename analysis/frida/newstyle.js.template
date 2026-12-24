@@ -1,0 +1,158 @@
+// Calls the string decryptors of the classes with the new decryptor layout
+// with the arguments their call sites use, and reports the returned strings.
+// No hooks are installed: only the decryptors are invoked.
+//
+// Frida 17 does not bundle the Java bridge; the host prepends it as `bridge`.
+var Java = (typeof bridge !== 'undefined') ? (bridge.default || bridge.Java || bridge) : undefined;
+
+var DATA = __DATA__;
+
+var JVM = { 'byte[]': '[B', 'short[]': '[S', 'int[]': '[I', 'char[]': '[C', 'boolean[]': '[Z', 'long[]': '[J' };
+var FRI = { '[B': 'byte[]', '[S': 'short[]', '[I': 'int[]', '[C': 'char[]', '[Z': 'boolean[]', '[J': 'long[]' };
+
+function log(text) {
+    send({ type: 'info', text: String(text) });
+}
+
+function jvmName(t) {
+    return JVM[t] || t;
+}
+
+// Finds the declared method with the wanted parameter types (the last one is Object[]).
+function findWrapper(Klass, name, types) {
+    var methods = Klass.class.getDeclaredMethods();
+    for (var pass = 0; pass < 2; pass++) {
+    for (var i = 0; i < methods.length; i++) {
+        if (pass === 0 && String(methods[i].getName()) !== name) {
+            continue;
+        }
+        var ps = methods[i].getParameterTypes();
+        if (ps.length !== types.length + 1) {
+            continue;
+        }
+        var ok = true;
+        for (var j = 0; j < types.length; j++) {
+            if (String(ps[j].getName()) !== jvmName(types[j])) {
+                ok = false;
+                break;
+            }
+        }
+        if (!ok || String(ps[types.length].getName()) !== '[Ljava.lang.Object;') {
+            continue;
+        }
+        var name = String(methods[i].getName());
+        var friTypes = [];
+        for (var k = 0; k < types.length; k++) {
+            friTypes.push(jvmName(types[k]));
+        }
+        friTypes.push('[Ljava.lang.Object;');
+        return Klass[String(methods[i].getName())].overload.apply(Klass[String(methods[i].getName())], friTypes);
+    }
+    }
+    return null;
+}
+
+function box(t, v, Integer, Short, Byte, Boolean, Character) {
+    if (t === 'int' || t === 'short' || t === 'byte' || t === 'char') {
+        return v;
+    }
+    if (t === 'boolean') {
+        return v ? true : false;
+    }
+    if (t === 'int[]') {
+        return v === null ? null : Java.array('int', v);
+    }
+    if (t === 'short[]') {
+        return v === null ? null : Java.array('short', v);
+    }
+    if (t === 'char[]') {
+        if (v === null) {
+            return null;
+        }
+        var JString = Java.use('java.lang.String');
+        return JString.$new(String.fromCharCode.apply(null, v)).toCharArray();
+    }
+    if (t === 'byte[]') {
+        return v === null ? null : Java.array('byte', v);
+    }
+    throw new Error('unsupported type ' + t);
+}
+
+setTimeout(function () {
+    Java.perform(function () {
+        var Class = Java.use('java.lang.Class');
+        var JArray = Java.use('java.lang.reflect.Array');
+        var Arrays = Java.use('java.util.Arrays');
+        var Integer = Java.use('java.lang.Integer');
+        var Short = Java.use('java.lang.Short');
+        var Byte = Java.use('java.lang.Byte');
+        var Boolean = Java.use('java.lang.Boolean');
+        var Character = Java.use('java.lang.Character');
+        var loader = Java.classFactory.loader;
+        if (loader === null) {
+            loader = Java.use('java.lang.ClassLoader').getSystemClassLoader();
+        }
+        for (var e = 0; e < DATA.length; e++) {
+            var entry = DATA[e];
+            try {
+                var Klass = Java.use(entry.cls);
+                try {
+                    Class.forName.overload('java.lang.String', 'boolean', 'java.lang.ClassLoader')
+                            .call(Class, entry.cls, true, loader);
+                } catch (initErr) {
+                    log(entry.cls + ' init: ' + String(initErr).slice(0, 120));
+                }
+                var wrapper = findWrapper(Klass, entry.method, entry.types);
+                if (wrapper === null) {
+                    var dm = Klass.class.getDeclaredMethods();
+                    var seen = [];
+                    for (var q = 0; q < dm.length; q++) {
+                        var dq = dm[q].getParameterTypes();
+                        if (dq.length === 4 && String(dq[3].getName()) === '[Ljava.lang.Object;') {
+                            seen.push(String(dm[q].getName()) + '(' + String(dq[0].getName()) + ',' + String(dq[1].getName()) + ',' + String(dq[2].getName()) + ')');
+                        }
+                        if (seen.length === 0 && dq.length === 4) {
+                            seen.push('other:' + String(dm[q].getName()) + '(' + String(dq[0].getName()) + ',' + String(dq[1].getName()) + ',' + String(dq[2].getName()) + ',' + String(dq[3].getName()) + ')');
+                        }
+                    }
+                    log(entry.cls + ': decryptor not found; candidates: ' + seen.join(' | '));
+                    continue;
+                }
+                var ok = 0;
+                for (var c = 0; c < entry.calls.length; c++) {
+                    var call = entry.calls[c];
+                    var step = 'box';
+                    try {
+                        var boxed = [];
+                        for (var j = 0; j < entry.types.length; j++) {
+                            boxed.push(box(entry.types[j], call[j + 1], Integer, Short, Byte, Boolean, Character));
+                        }
+                        step = 'out';
+                        var out = Java.array('java.lang.Object', [null]);
+                        boxed.push(out);
+                        step = 'invoke';
+                        wrapper.call.apply(wrapper, [Klass].concat(boxed));
+                        step = 'read';
+                        var v = out[0];
+                        if (v === null || v === undefined) {
+                            step = 'read2';
+                            var s = Arrays.toString.overload('[Ljava.lang.Object;').call(Arrays, out);
+                            v = (s === null) ? null : String(s);
+                            if (v !== null && v.length >= 2 && v.charAt(0) === '[' && v.charAt(v.length - 1) === ']') {
+                                v = v.substring(1, v.length - 1);
+                            }
+                        }
+                        send({ type: 'str', cls: entry.cls, line: call[0], text: v === null ? null : String(v) });
+                        ok++;
+                    } catch (callErr) {
+                        send({ type: 'err', cls: entry.cls, line: call[0], step: step, text: String(callErr).slice(0, 160) });
+                    }
+                }
+                log(entry.cls + ': ' + ok + ' of ' + entry.calls.length + ' calls ok');
+            } catch (classErr) {
+                log(entry.cls + ': ' + String(classErr).slice(0, 160));
+            }
+        }
+        log('done');
+    });
+}, 1000);

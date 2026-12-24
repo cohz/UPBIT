@@ -1,0 +1,12 @@
+not foreground (1)
+tap (960,100) 
+tap (162,272) 폴더: 시스템 앱
+not foreground (2)
+not foreground (3)
+tap (960,100) 
+not foreground (4)
+tap (162,272) 폴더: 시스템 앱
+not foreground (5)
+tap (428,272) LD 스토어
+not foreground (6)
+done: taps=5 relaunches=6 screens=2

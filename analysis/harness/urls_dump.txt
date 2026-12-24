@@ -1,0 +1,18 @@
+URLTABLE-ERROR java.lang.reflect.InvocationTargetException
+java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Constructor.newInstance0(Native Method)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+	at DumpUrls.dumpUrlTable(DumpUrls.java:40)
+	at DumpUrls.main(DumpUrls.java:92)
+	at com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)
+	at com.android.internal.os.RuntimeInit.main(RuntimeInit.java:362)
+Caused by: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/local/tmp/upbitlib/libh555.so" is for EM_AARCH64 (183) instead of EM_X86_64 (62)
+	at java.lang.Runtime.loadLibrary0(Runtime.java:1097)
+	at java.lang.Runtime.loadLibrary0(Runtime.java:1003)
+	at java.lang.System.loadLibrary(System.java:1661)
+	at j.catQ.<clinit>(Unknown Source:2)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at j.xKmt.<clinit>(Unknown Source:280)
+	at com.dunamu.exchange.common.korea.network.urls.KrUrls.a(:86)
+	at com.dunamu.exchange.common.korea.network.urls.KrUrls.<init>(:21)
+	... 6 more

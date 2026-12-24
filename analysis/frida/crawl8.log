@@ -1,0 +1,18 @@
+not foreground (1)
+tap (960,100) 
+not foreground (2)
+tap (162,272) 폴더: 시스템 앱
+not foreground (3)
+tap (428,272) LD 스토어
+not foreground (4)
+tap (694,272) 게임 충전
+not foreground (5)
+tap (960,272) Instagram
+not foreground (6)
+tap (1226,272) HTTP Toolkit
+tap (1492,272) 당근
+not foreground (7)
+tap (1758,272) 피클
+tap (959,567) 앱 정보
+not foreground (8)
+done: taps=9 relaunches=8 screens=2

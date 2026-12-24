@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "C:\Users\user\.zcode\workspace\draft-bf832e45-8e35-4b05-9678-c4df287d4247\analysis\frida\run_frida.py", line 67, in <module>
+    session = device.attach(int(target) if target.isdigit() else target)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages\frida\core.py", line 94, in wrapper
+    return f(*args, **kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages\frida\core.py", line 1088, in attach
+    return Session(self._impl.attach(self._pid_of(target), **kwargs))  # type: ignore
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+frida.ProcessNotFoundError: unable to find process with pid 6393

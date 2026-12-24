@@ -1,0 +1,170 @@
+{"seen_kst": "03:54:50.734", "kind": "info", "text": "monitor started: 8 tasks"}
+{"seen_kst": "03:54:50.786", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (52 ms)"}
+{"seen_kst": "03:54:50.859", "kind": "info", "text": "master loaded: 1234 markets (ACTIVE 932, DELISTED 292, PREDELISTING 10)"}
+{"seen_kst": "03:54:50.912", "kind": "news", "text": "NEWS 2026-12-25T03:35:24.000+09:00 | [뉴욕 코인시황/마감] 미·이란 긴장 완화에 유가 하락…비트코인 5만달러 근접 (seen 1167 s later)"}
+{"seen_kst": "03:54:50.912", "kind": "news", "text": "NEWS 2026-12-25T03:10:49.000+09:00 | [뉴욕증시 마감] 미·중 무역휴전 연장에 다우 433포인트↑…산타 랠리 기대 (seen 2642 s later)"}
+{"seen_kst": "03:54:50.912", "kind": "news", "text": "NEWS 2026-12-25T02:55:00.000+09:00 | 비트코인 4만9800달러 회복 주목…미·중 무역 휴전은 6개월 연장 (seen 3591 s later)"}
+{"seen_kst": "03:54:50.912", "kind": "news", "text": "NEWS 2026-12-25T02:31:01.000+09:00 | 앤트로픽, 스페이스X 제치고 시총 6위…신고가 경신 (seen 5030 s later)"}
+{"seen_kst": "03:54:50.912", "kind": "news", "text": "NEWS 2026-12-25T02:13:20.000+09:00 | 러시아 최대 은행 스베르방크, 비트코인·이더리움 거래 개시…지갑 개설 신청 4만건 돌파 (seen 6091 s later)"}
+{"seen_kst": "03:54:50.912", "kind": "news", "text": "NEWS 2026-12-25T02:11:59.000+09:00 | UAE, 내년부터 가상자산 세무·거래정보 수집 의무화…2028년부터 국제 공유 (seen 6172 s later)"}
+{"seen_kst": "03:54:50.912", "kind": "news", "text": "NEWS 2026-12-25T01:43:59.000+09:00 | 비인크립토 트레이더스 초이스 어워드 2026 우승자 공개 (seen 7852 s later)"}
+{"seen_kst": "03:54:50.912", "kind": "news", "text": "NEWS 2026-12-25T01:22:49.000+09:00 | 영국, 가상자산 세무정보 미제출 시 거래·출금 제한 가능…31일 마감 (seen 9122 s later)"}
+{"seen_kst": "03:54:50.912", "kind": "news", "text": "NEWS 2026-12-25T01:12:32.000+09:00 | 비트코인, 크리스마스이브 가격 2년 만에 반토막…전년 대비 44.6%↓ (seen 9739 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-25T01:06:21.000+09:00 | 양자 위협보다 시급한 AI 해킹…암호화폐 보안 전환은 2027년 추진 (seen 10110 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-25T00:49:25.000+09:00 | 뉴욕증시, 미·중 무역 휴전 연장에 강세…나스닥 0.79%↑ (seen 11126 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-25T00:43:54.000+09:00 | 오닉스, 60억XCN 규모 공격 시도…99.85% 유출 차단·피해 전액 보전 (seen 11457 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-25T00:20:09.000+09:00 | 비트코인, 5만달러 재도전…대형 투자자 8만BTC 매집에도 ETF 수요 부진 (seen 12882 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-25T00:12:28.000+09:00 | AI 데이터센터 수요에 메모리 업황 낙관…과거 침체 반복에는 의문 (seen 13343 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-25T00:10:30.000+09:00 | 비트코인 채굴 난이도 5.54% 하락 전망…동일 전력으로 채굴량 6% 증가 (seen 13461 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-25T00:06:13.000+09:00 | 엔비디아 AI칩 334조원어치 구매 전망에…스페이스X 주가 '들썩' (seen 13718 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-25T00:04:32.000+09:00 | AI 생태계 키운다…하이닉스, 13조 출자 (seen 13819 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-25T00:03:07.000+09:00 | [자정 시세브리핑] 암호화폐 시장 상승세… 비트코인 49,028달러, 이더리움 1,573달러 (seen 13904 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-25T00:01:19.000+09:00 | 커지는 산타랠리 기대감…비트코인 4만9000달러 돌파 (seen 14012 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-25T00:01:00.000+09:00 | 반토막 난 비트코인, 어쩌다 이 지경까지…2026년 덮친 4대 악재 (seen 14031 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-24T23:41:46.000+09:00 | 비트코인 고래 매수 재개…월가 따라올까? (seen 15185 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-24T23:27:48.000+09:00 | 美 하원, 금융·암호화폐 단체 48곳에 서한…\"양자내성 전환해야\" 촉구 (seen 16023 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-24T23:03:41.000+09:00 | 국민연금, 국내주식 한도 낮춘다 (seen 17470 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-24T23:01:51.000+09:00 | 건질라게임즈, 해킹에 전 서비스 일시중단…건즈 블록체인도 멈춰 (seen 17580 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-24T22:55:03.000+09:00 | 러시아 최대 은행 스베르방크, 비트코인·이더리움 거래 개시 (seen 17988 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-24T22:38:46.000+09:00 | \"테더 차익거래 단속 강화하라\"…러 중앙은행, 은행권에 공문 (seen 18965 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-24T22:37:52.000+09:00 | 비트코인 4만8000달러 회복…미중 휴전 연장·양자 우려 완화 (seen 19019 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-24T22:27:07.000+09:00 | 美 하이퍼스케일데이터, 500만弗 규모 자사주 매입 추진 (seen 19664 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-24T22:10:49.000+09:00 | 미래에셋컨설팅, 디지털엑스에 305억 출자 백지화 (seen 20642 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-24T21:49:11.000+09:00 | 포켓몬 카드 도난, 미국·일본서 증가 (seen 21940 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-24T21:46:57.000+09:00 | 스타크웨어 \"스타크넷, 내년 해시 기반 암호로 전면 전환\" (seen 22074 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-24T21:41:57.000+09:00 | 버터네트워크 해킹, 트론으로 확산…피해액 320만弗로 불어 (seen 22374 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-24T21:19:10.000+09:00 | 서클, 파생상품 플랫폼 배리에이셔널에 3억 달러 투입...아크 생태계 확장 (seen 23741 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-24T21:13:41.000+09:00 | 온도 파이낸스, 미즈호 계열 운용사와 일본 ETF 토큰화 검토 (seen 24070 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-24T21:11:52.000+09:00 | 21셰어즈·프로셰어즈, 내달 美 암호화폐 ETF 8종 운용 종료 (seen 24179 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-24T21:07:19.000+09:00 | 블록웍스 공동설립자 \"비트코인, 내년 말 8.5만弗 도달할 것\" (seen 24452 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-24T20:41:14.000+09:00 | 미래에셋, 디지털엑스 증자 철회⋯박현주의 디지털자산 야심에 변화 생겼나 (seen 26017 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-24T20:32:36.000+09:00 | 외국인 3조 넘게 팔면 어김없이?…코스피에 무슨 일이 (seen 26535 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-24T20:30:08.000+09:00 | 美 재무부, 스테이블코인 주정부 감독 기준 확정…기존 발행사에 특례 (seen 26683 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-24T20:20:15.000+09:00 | 李대통령, 한은 이전 반발에 \"독립성, 소재지로 결정 안돼\" (seen 27276 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-24T20:18:08.000+09:00 | 비트코인, 성탄절 90억달러 옵션 만기⋯시장 긴장 (seen 27403 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-24T20:01:08.000+09:00 | 암호화폐 시장, 24시간 동안 레버리지 포지션 1억6710만달러 청산 (seen 28423 s later)"}
+{"seen_kst": "03:54:50.913", "kind": "news", "text": "NEWS 2026-12-24T19:44:56.000+09:00 | 美·中 무역휴전 연장에 '반등' 비트코인…연말 산타랠리 이어갈까 [강민승의 트레이드나우] (seen 29395 s later)"}
+{"seen_kst": "03:54:50.914", "kind": "news", "text": "NEWS 2026-12-24T19:42:25.000+09:00 | 비트코인 채굴 수익 지표, 4년 만의 최저치… “과거엔 한 달 뒤 반등” (seen 29546 s later)"}
+{"seen_kst": "03:54:50.914", "kind": "news", "text": "NEWS 2026-12-24T19:22:12.000+09:00 | 이더리움 1만 개 숏, 평가이익서 손실 전환 (seen 30759 s later)"}
+{"seen_kst": "03:54:50.914", "kind": "news", "text": "NEWS 2026-12-24T19:18:17.000+09:00 | 스웰, 체인 종료 뒤 남은 swBTC 청구 개시 (seen 30994 s later)"}
+{"seen_kst": "03:54:50.914", "kind": "news", "text": "NEWS 2026-12-24T19:03:47.000+09:00 | 페페, 0.000004달러 아래 마감…청산액 73%는 롱 (seen 31864 s later)"}
+{"seen_kst": "03:54:50.914", "kind": "news", "text": "NEWS 2026-12-24T19:03:42.000+09:00 | 게이트, CFD ‘제로 수수료’ 모드 도입 (seen 31869 s later)"}
+{"seen_kst": "03:54:50.914", "kind": "news", "text": "NEWS 2026-12-24T19:01:59.000+09:00 | SK하이닉스, 강남 호텔 부지 샀다 (seen 31972 s later)"}
+{"seen_kst": "03:54:50.975", "kind": "ALERT", "text": "DISCLOSURE 2026-11-27T15:11:36.000+09:00 | [매도 결과 공시] 디지털엑스 주식회사 보유 가상자산 매도 결과"}
+{"seen_kst": "03:54:50.975", "kind": "ALERT", "text": "DISCLOSURE 2026-11-23T13:40:23.000+09:00 | [재산상 이익 제공 사전 공시] 치유 및 환경보전 사업"}
+{"seen_kst": "03:54:50.975", "kind": "ALERT", "text": "DISCLOSURE 2026-10-14T10:45:52.000+09:00 | [재산상 이익 제공 사전 공시] API Maker 거래 수수료 무료 이벤트"}
+{"seen_kst": "03:54:50.975", "kind": "ALERT", "text": "DISCLOSURE 2026-10-12T19:40:07.000+09:00 | [재산상 이익 제공 사전 공시] 스테이블 코인 그룹 페어 대상 수수료 프로모션"}
+{"seen_kst": "03:54:50.975", "kind": "ALERT", "text": "DISCLOSURE 2026-10-12T19:15:02.000+09:00 | [매도 계획 공시] 디지털엑스 주식회사 보유 가상자산 매도"}
+{"seen_kst": "03:54:50.975", "kind": "ALERT", "text": "DISCLOSURE 2026-09-28T10:15:22.000+09:00 | [재산상 이익 제공 사전 공시] 취약계층 신용회복 지원 사업"}
+{"seen_kst": "03:54:50.975", "kind": "ALERT", "text": "DISCLOSURE 2026-09-09T16:30:21.000+09:00 | [재산상 이익 제공 사전 공시] BTC 마켓 및 USDT 마켓 거래 수수료 인하 이벤트(기간 연장)"}
+{"seen_kst": "03:54:50.975", "kind": "ALERT", "text": "DISCLOSURE 2026-07-26T08:30:49.000+09:00 | [재산상 이익 제공 사전 공시] 스테이블 코인 그룹 페어 대상 수수료 무료 이벤트(기간 연장)"}
+{"seen_kst": "03:54:50.975", "kind": "ALERT", "text": "DISCLOSURE 2026-07-16T18:00:01.000+09:00 | [매도 결과 공시] (주)코빗 보유 가상자산 매도 결과"}
+{"seen_kst": "03:54:51.070", "kind": "info", "text": "coin_master loaded: 1272 codes"}
+{"seen_kst": "03:54:51.883", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (18 ms)"}
+{"seen_kst": "03:54:52.977", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (92 ms)"}
+{"seen_kst": "03:54:54.107", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (23 ms)"}
+{"seen_kst": "03:54:55.198", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (89 ms)"}
+{"seen_kst": "03:54:56.320", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (90 ms)"}
+{"seen_kst": "03:54:57.420", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (98 ms)"}
+{"seen_kst": "03:54:58.615", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (96 ms)"}
+{"seen_kst": "03:54:59.707", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (90 ms)"}
+{"seen_kst": "03:55:00.908", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (103 ms)"}
+{"seen_kst": "03:55:00.950", "kind": "poll", "text": "master 1234 markets (37 ms)"}
+{"seen_kst": "03:55:02.070", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (100 ms)"}
+{"seen_kst": "03:55:03.165", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (93 ms)"}
+{"seen_kst": "03:55:04.362", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (96 ms)"}
+{"seen_kst": "03:55:05.456", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (92 ms)"}
+{"seen_kst": "03:55:06.579", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (92 ms)"}
+{"seen_kst": "03:55:07.673", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (93 ms)"}
+{"seen_kst": "03:55:08.877", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (102 ms)"}
+{"seen_kst": "03:55:09.974", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (95 ms)"}
+{"seen_kst": "03:55:11.099", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (96 ms)"}
+{"seen_kst": "03:55:11.156", "kind": "poll", "text": "master 1234 markets (51 ms)"}
+{"seen_kst": "03:55:12.261", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (103 ms)"}
+{"seen_kst": "03:55:13.198", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (27 ms)"}
+{"seen_kst": "03:55:14.288", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (88 ms)"}
+{"seen_kst": "03:55:15.477", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (92 ms)"}
+{"seen_kst": "03:55:16.583", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (104 ms)"}
+{"seen_kst": "03:55:17.509", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (22 ms)"}
+{"seen_kst": "03:55:18.528", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (17 ms)"}
+{"seen_kst": "03:55:19.589", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (41 ms)"}
+{"seen_kst": "03:55:20.694", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (103 ms)"}
+{"seen_kst": "03:55:21.290", "kind": "poll", "text": "master 1234 markets (47 ms)"}
+{"seen_kst": "03:55:21.791", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (100 ms)"}
+{"seen_kst": "03:55:22.883", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (90 ms)"}
+{"seen_kst": "03:55:23.995", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (90 ms)"}
+{"seen_kst": "03:55:25.084", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (87 ms)"}
+{"seen_kst": "03:55:26.279", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (95 ms)"}
+{"seen_kst": "03:55:27.372", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (91 ms)"}
+{"seen_kst": "03:55:28.496", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (94 ms)"}
+{"seen_kst": "03:55:29.593", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (95 ms)"}
+{"seen_kst": "03:55:30.790", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (97 ms)"}
+{"seen_kst": "03:55:31.439", "kind": "poll", "text": "master 1234 markets (43 ms)"}
+{"seen_kst": "03:55:31.989", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (89 ms)"}
+{"seen_kst": "03:55:33.096", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (105 ms)"}
+{"seen_kst": "03:55:34.025", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (18 ms)"}
+{"seen_kst": "03:55:35.119", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (93 ms)"}
+{"seen_kst": "03:55:36.233", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (92 ms)"}
+{"seen_kst": "03:55:37.328", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (93 ms)"}
+{"seen_kst": "03:55:38.263", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (20 ms)"}
+{"seen_kst": "03:55:39.296", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (32 ms)"}
+{"seen_kst": "03:55:40.505", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (103 ms)"}
+{"seen_kst": "03:55:41.595", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (88 ms)"}
+{"seen_kst": "03:55:41.648", "kind": "poll", "text": "master 1234 markets (47 ms)"}
+{"seen_kst": "03:55:42.660", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (99 ms)"}
+{"seen_kst": "03:55:43.752", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (90 ms)"}
+{"seen_kst": "03:55:44.952", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (100 ms)"}
+{"seen_kst": "03:55:46.050", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (96 ms)"}
+{"seen_kst": "03:55:47.168", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (96 ms)"}
+{"seen_kst": "03:55:48.261", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (92 ms)"}
+{"seen_kst": "03:55:49.374", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (94 ms)"}
+{"seen_kst": "03:55:50.475", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (98 ms)"}
+{"seen_kst": "03:55:51.594", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (106 ms)"}
+{"seen_kst": "03:55:51.837", "kind": "poll", "text": "master 1234 markets (38 ms)"}
+{"seen_kst": "03:55:52.732", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (92 ms)"}
+{"seen_kst": "03:55:53.851", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (100 ms)"}
+{"seen_kst": "03:55:54.946", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (92 ms)"}
+{"seen_kst": "03:55:55.877", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (20 ms)"}
+{"seen_kst": "03:55:56.907", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (29 ms)"}
+{"seen_kst": "03:55:58.023", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (93 ms)"}
+{"seen_kst": "03:55:59.119", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (95 ms)"}
+{"seen_kst": "03:56:00.229", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (89 ms)"}
+{"seen_kst": "03:56:01.326", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (96 ms)"}
+{"seen_kst": "03:56:01.869", "kind": "poll", "text": "master 1234 markets (36 ms)"}
+{"seen_kst": "03:56:02.293", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (22 ms)"}
+{"seen_kst": "03:56:03.313", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (18 ms)"}
+{"seen_kst": "03:56:04.424", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (92 ms)"}
+{"seen_kst": "03:56:05.525", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (99 ms)"}
+{"seen_kst": "03:56:05.745", "kind": "info", "text": "monitor stopped (announcements/latest x69, announcements/news/latest x36, crix_master x8, cms news x3, cms disclosure x2, coin_master x1, ads x1, kv x1)"}
+{"seen_kst": "03:56:25.943", "kind": "info", "text": "monitor started: 8 tasks"}
+{"seen_kst": "03:56:26.066", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (123 ms)"}
+{"seen_kst": "03:56:26.213", "kind": "info", "text": "master loaded: 1234 markets (ACTIVE 932, DELISTED 292, PREDELISTING 10)"}
+{"seen_kst": "03:56:26.258", "kind": "info", "text": "news loaded: 50, newest 2026-12-25T03:50:03.000+09:00"}
+{"seen_kst": "03:56:26.312", "kind": "info", "text": "disclosures loaded: 10, newest 2026-11-16T17:23:24.000+09:00"}
+{"seen_kst": "03:56:26.635", "kind": "info", "text": "coin_master loaded: 1272 codes"}
+{"seen_kst": "03:56:27.022", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (32 ms)"}
+{"seen_kst": "03:56:28.045", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (21 ms)"}
+{"seen_kst": "03:56:29.084", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (20 ms)"}
+{"seen_kst": "03:56:30.175", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (89 ms)"}
+{"seen_kst": "03:56:31.300", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (95 ms)"}
+{"seen_kst": "03:56:32.407", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (104 ms)"}
+{"seen_kst": "03:56:33.338", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (18 ms)"}
+{"seen_kst": "03:56:34.426", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (87 ms)"}
+{"seen_kst": "03:56:35.539", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (90 ms)"}
+{"seen_kst": "03:56:36.402", "kind": "poll", "text": "master 1234 markets (57 ms)"}
+{"seen_kst": "03:56:36.697", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (95 ms)"}
+{"seen_kst": "03:56:37.798", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (81 ms)"}
+{"seen_kst": "03:56:38.905", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (104 ms)"}
+{"seen_kst": "03:56:39.831", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (24 ms)"}
+{"seen_kst": "03:56:40.853", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (20 ms)"}
+{"seen_kst": "03:56:41.964", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (91 ms)"}
+{"seen_kst": "03:56:43.058", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (92 ms)"}
+{"seen_kst": "03:56:44.177", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (94 ms)"}
+{"seen_kst": "03:56:45.275", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (97 ms)"}
+{"seen_kst": "03:56:46.199", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (20 ms)"}
+{"seen_kst": "03:56:46.457", "kind": "poll", "text": "master 1234 markets (53 ms)"}
+{"seen_kst": "03:56:47.282", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (22 ms)"}
+{"seen_kst": "03:56:48.321", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (19 ms)"}
+{"seen_kst": "03:56:49.419", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (96 ms)"}
+{"seen_kst": "03:56:50.344", "kind": "poll", "text": "announcements/latest 2026-12-24T22:55:02+09:00 (21 ms)"}
+{"seen_kst": "03:56:50.945", "kind": "info", "text": "monitor stopped (announcements/latest x24, announcements/news/latest x12, crix_master x3, cms news x1, cms disclosure x1, coin_master x1, ads x1, kv x1)"}

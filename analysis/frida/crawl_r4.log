@@ -1,0 +1,8 @@
+not foreground (1)
+not foreground (2)
+tap (959,567) 앱 정보
+tap (960,100) 
+not foreground (3)
+not foreground (4)
+tap (959,567) 앱 정보
+done: taps=3 relaunches=4 screens=3

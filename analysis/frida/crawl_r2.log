@@ -1,0 +1,8 @@
+tap (959,567) 앱 정보
+not foreground (1)
+tap (959,651) 앱 닫기
+tap (960,100) 
+not foreground (2)
+not foreground (3)
+tap (162,272) 폴더: 시스템 앱
+done: taps=4 relaunches=3 screens=2

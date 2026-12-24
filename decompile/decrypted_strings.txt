@@ -1,0 +1,2772 @@
+Upbit 1.39.0 (3123) - decrypted strings of all encrypted classes
+plain[k] = table[off + k] ^ 0x2D02 ^ key ^ ((k * g) mod 2^16), g = low16(seed ^ 0xDA61B83FC6B02D02)
+TwapEventTracker: mixed ASCII/Korean strings; new-style classes: results of runtime decryptor calls (line = call site)
+
+### com\bumptech\glide\integration\compose\GlidePainter$launchRequest$1.java (102 strings)
+  /dev/goldfish_address_space
+  912:87-6
+  bv{l,"
+  TGHENS
+  ro.product.brand
+  ro.secure
+  ro.build.product
+  full_x86
+  ro.build.fingerprint
+  /etc/sim.prop
+  generic/sdk/generic
+  generic_x86/sdk_x86/generic_x86
+  generic/google_sdk/generic
+  generic/vbox86p/vbox86p
+  google/sdk_gphone_x86/generic_x86
+  /sdcard/RFMoveData
+  ro.bootloader
+  ro.bootimage.build.fingerprint
+  Android-x86
+  ro.build.display.id
+  test-
+  init.svc.qemu-props
+  qemu.hw.mainkeys
+  qemu.sf.fake_camera
+  qemu.sf.lcd_density
+  ro.kernel.android.qemud
+  /data/.cpuinfo
+  ro.boot.qemu.avd_name
+  ro.odm.build.fingerprint
+  ro.product.build.fingerprint
+  ro.system.build.fingerprint
+  ro.system_ext.build.fingerprint
+  ro.vendor.build.fingerprint
+  ro.boot.redroid_net_dns1
+  ro.vendor_dlkm.build.fingerprint
+  /dev/socket/baseband_genyd
+  /dev/socket/genyd
+  /sys/qemu_trace
+  /system/lib/libc_malloc_debug_qemu.so
+  /dev/bst_gps
+  /dev/bst_time
+  /dev/socket/bstfolderd
+  /system/lib/libbstfolder_jni.so
+  ro.boot.redroid_net_dns2
+  {01"{6' 5771
+  /dev/bstorie
+  /dev/bst_ime
+  /data/downloads/.xb/bstk
+  /mnt/windows/BstSharedFolder
+  /proc/ioports
+  -{{='
+  /proc/self/maps
+  gralloc.goldfish.so
+  libGLES_bst.so
+  /etc/media_codecs.xml
+  /system/lib/libnb.so
+  bluestacks
+  /etc/mounts
+  /data/downloads/.dp/apps.xml
+  /proc/cpuinfo
+  qYZRP_E^
+  /data/misc/profiles/cur/0/com.microvirt.memuime
+  =6810'
+  /system/bin/nemuVM-nemu-control
+  /system/bin/nemuVM-prop
+  /system/lib/libnemuVMprop.so
+  ro.build.host
+  nease.net
+  /proc/filesystems
+  92:"$1
+  ro.product.manufacturer
+  .,'0
+  persist.sys.bd.debug.gpu.fake_gpu_renderer
+  persist.sys.bd.debug.gpu.fake_gpu_vendor
+  persist.sys.bd.debug.ro.cqi
+  persist.sys.bd.debug.ro.lac
+  /dev/goldfish_sync
+  persist.sys.bd.debug.ro.mcc
+  persist.sys.bd.debug.ro.mnc
+  K_REN[
+  /proc/modules
+  VBOXGUEST
+  /system/framework/windows-system_server.jar
+  /vendor/lib64/hw/audio.primary.windows.so
+  /sys/module/goldfish_battery
+  /vendor/lib64/hw/hwcomposer.windows.so
+  /system/lib64/cloud_aidl_interface-cpp.so
+  /etc/init/init.cloudservice.rc
+  gENYMOTION
+  UNKNOWN
+  ENTIKOSK
+  ro.product.device
+  generic
+  generic_x86
+  generic_x86_64
+  ro.product.model
+  emulator
+  App Runtime for Chrome
+  Android SDK built for x86
+  Android SDK built for x86_64
+  /etc/dg.prop
+  ro.hardware
+
+### com\dunamu\exchange\common\korea\network\urls\KrUrls.java (170 strings)
+  ccx.upbit.com
+  /terms/aml/html${theme}/nft_terms.html
+  crix-ws-first-sandbox.upbit-dev.com/websocket
+  /terms/private_data.html
+  https://dunamu.com/news?category=esg
+  /terms/aml/html${theme}/youth_policy.html
+  /terms/android/open_source_license.html
+  /guide/ko${theme}/dw.png
+  /terms/aml/html${theme}/bank_cms.html
+  https://web-static.upbit.com/investments/estimate-guide${theme}/index.html
+  ccx1.upbit-dev.com
+  https://web-static.upbit-dev.com/investments/estimate-guide${theme}/index.html
+  ://outerLink?url=https://static.upbit.com/guide
+  ://outerLink?url=https://upbit-static.upbit-dev.com/guide
+  crix-ws-second.upbit.com/websocket
+  /market_policy_open.pdf
+  https://listing.upbit.com
+  https://listing.upbit-dev.com
+  /market_policy_close.pdf
+  /phishing_keeper_policy.pdf
+  /asset_transfer_policy.pdf
+  /inheritance_policy.pdf
+  /quick_compensation.pdf
+  /market_surveillance_policy.pdf
+  https://upbitcs.zendesk.com/hc/ko
+  https://upbitcs.zendesk.com/hc/ko/categories/360001953512
+  https://upbitcs.zendesk.com/hc/ko/categories/900001355083-
+  crix-ws-second-beta.upbit-dev.com/websocket
+  https://support.upbit.com/hc/ko/articles/900006143046-
+  https://support.upbit.com/hc/ko/articles/4888205045785
+  https://support.upbit.com/hc/ko/articles/4758752982169
+  /guide/ko${theme}
+  ${theme}/app-popup/cryptocurrency_note.png
+  /guide/chart_library_tutorial/${lang}
+  /asset/pnl${theme}/pnl_guide_1.png
+  /guide/ko${theme}/pnl_guide_2.png
+  https://static.upbit.com/guide/ko${theme}/hoga_notice.png
+  crix-ws-second-sandbox.upbit-dev.com/websocket
+  https://datalab.upbit.com
+  https://datalab-sandbox.upbit-dev.com
+  pages.upbit.com
+  https://upbit.onelink.me/dH32
+  https://upbit.onelink.me/dH32/2themoon
+  https://upbit.onelink.me/dH32/wot7i90j
+  panda.upbit.com
+  https://web-static.upbit.com/post-code
+  https://web-static.upbit-dev.com/post-code
+  https://web-static.upbit.com/workspace-search/index.html
+  https://web-static.upbit-dev.com/workspace-search/index.html
+  kr-druid-ocr.upbit.com
+  kr-druid-ocr.upbit-dev.com
+  crix-api-cdn.upbit.com
+  keypad.upbit.com
+  kr-druid-keypad.upbit-dev.com
+  /terms/aml/html${theme}
+  /terms/aml/html${theme}/deposit_checklist.html
+  nx.upbit.com
+  nx.upbit-dev.com
+  https://upbitcs.zendesk.com/hc/ko/sections/4606841550489
+  /terms/travelrule/html${theme}/personalWalletNote.html
+  crix-api-beta.upbit-dev.com
+  /terms/travelrule/html${theme}/personalWallet.html
+  accounts.upbit.com
+  oauth.upbit-dev.com
+  https://www.upbit.com/staking
+  crix-ws-first.upbit.com/websocket
+  https://kr-sandbox.upbit.tv/staking
+  https://www.upbit.com/nft
+  https://kr-sandbox.upbit.tv/nft
+  attraction.upbit.com
+  attraction.upbit-dev.com
+  crix-api-sandbox.upbit-dev.com
+  kr-druid-listing.upbit.com
+  kr-druid-listing.upbit-dev.com
+  https://www.upbit.com/learn_to_earn
+  https://kr-feature14-sandbox.upbit.tv/learn_to_earn
+  https://www.upbit.com/upbit_user/corporate/signin
+  https://www.upbit.com/trading-league
+  https://kr-sandbox.upbit.tv/trading-league
+  https://web-static.upbit.com/recurring-buy${theme}/index.html
+  crix-static.upbit.com
+  https://web-static.upbit-dev.com/recurring-buy${theme}/index.html
+  https://www.upbit.com/inapp/event
+  https://kr-sandbox.upbit.tv/inapp/event
+  https://s.kbanknow.com
+  https://www.upbit.com/inapp/soda
+  crix-beta-static.upbit-dev.com
+  https://kr-sandbox.upbit.tv/inapp/soda
+  https://web-static.upbit-dev.com/app-interface-test/index.html
+  https://www.upbit.com/inapp/exchange/coin_information
+  https://kr-sandbox.upbit.tv/inapp/exchange/coin_information
+  https://www.upbit.com/inapp/exchange/project
+  https://kr-sandbox.upbit.tv/inapp/exchange/project
+  crix-sandbox-static.upbit-dev.com
+  https://www.upbit.com/inapp/exchange/digital_asset
+  https://kr-sandbox.upbit.tv/inapp/exchange/digital_asset
+  https://www.upbit.com/inapp/trends/market
+  https://kr-sandbox.upbit.tv/inapp/trends/market
+  https://www.upbit.com/inapp/trends/bridge
+  https://kr-sandbox.upbit.tv/inapp/trends/bridge
+  ufr.upbit.com
+  api-manager.upbit.com
+  ufr.upbit-dev.com
+  https://www.upbit.com/ssr/recurring_buy
+  https://kr-feature5-sandbox.upbit.tv/ssr/recurring_buy
+  datalab-static.upbit.com
+  datalab-static.dunamu-datahub-dev.com
+  /terms/aml/html${theme}/cross_trade_agree.html
+  api-manager.upbit-dev.com
+  /terms/aml/html${theme}/cross_trade_abroad.html
+  cms-news-api.upbit.com
+  cms-news-api.upbit-dev.com
+  contents-twitter.upbit.com
+  contents-twitter.upbit-dev.com
+  https://www.upbit.com/inapp/lending
+  https://kr-sandbox.upbit.tv/inapp/lending
+  /vip/terms/html/portal_consent.html
+  pub-info.upbit.com
+  /vip/terms/html/portal_privacy.html
+  https://www.upbit.com/apps/vip
+  https://kr-sandbox.upbit.tv/apps/vip
+  cms-disclosure-api.upbit.com
+  cms-disclosure-api.upbit-dev.com
+  pub-info.upbit-dev.com
+  search.upbit.com
+  search.upbit-dev.com
+  https://www.upbit.com/inapp/kyc/rewaiting_popup
+  https://kr-sandbox.upbit.tv/inapp/kyc/rewaiting_popup
+  https://www.upbit.com/inapp/kyc/unable_popup
+  https://kr-sandbox.upbit.tv/inapp/kyc/unable_popup
+  push-api.upbit.com
+  https://www.upbit.com/web-static/growth/welcome${theme}
+  https://kr-sandbox.upbit.tv/web-static/growth/welcome${theme}
+  https://www.upbit.com/web-static/inapp/pocket/intro/
+  push-api.upbit-dev.com
+  https://kr-sandbox.upbit.tv/web-static/inapp/pocket/intro/
+  ccx-public.upbit.com
+  shuttle-public.upbit-dev.com
+  ads.upbit.com
+  ads.upbit-dev.com
+  apps.upbit.com
+  apps.upbit-dev.com
+  https://www.upbit.com/inapp/daily_report
+  https://kr-sandbox.upbit.tv/inapp/daily_report
+  cs-hc.upbit.com
+  /terms/aml/html${theme}/daily_note_information_collection_and_usage_agreement.html
+  /terms/aml/html${theme}/openapi_agreement.html
+  ufo-api-beta.upbit-dev.com
+  https://www.upbit.com/inapp/preload
+  https://kr-sandbox.upbit.tv/inapp/preload
+  https://www.upbit.com/apps/preload
+  https://kr-sandbox.upbit.tv/apps/preload
+  https://amp-analytics.upbit.com
+  https://amp-analytics.upbit-dev.com
+  /terms/aml/html${theme}/giwa_wallet_agreement.html
+  ufo-api-sandbox.upbit-dev.com
+  https://www.upbit.com/inapp/service_center/daily_reconciliation
+  https://kr-feature-ubw-2576-sandbox.upbit.tv/inapp/service_center/daily_reconciliation
+  static.upbit.com
+  crix-ws-first-beta.upbit-dev.com/websocket
+  upbit-static.upbit-dev.com
+  https://
+  https://static.upbit.com/logos/
+  https://static.upbit.com/guide/prj_info_disclosure.pdf
+  /terms/aml/html${theme}/signup_privacy.html
+  /terms/aml/html${theme}/marketing_privacy.html
+  /terms/aml/html${theme}/terms_of_use.html
+  /terms/aml/html${theme}/staking_terms.html
+  /terms/aml/html${theme}/recurring_buy_terms.html
+  /terms/aml/html${theme}/lending_terms.html
+
+### com\dunamu\exchange\data\logic\order\validation\ValidationEventTracker.java (58 strings)
+  Total: 
+  OrderType: 
+  OrderType: 
+  ChartCancelAndNewOrderPreValidationResult: 
+  ChartCancelAndNewOrderPreValidationResult: 
+  ChartCancelAndNewOrderPreValidationResult: 
+  ChartCancelAndNewOrderPreValidationResult: 
+  ChartCancelAndNewOrderPreValidationResult: 
+  OrderValidationResult: 
+  ChartCancelAndNewOrderPreValidationResult: 
+  ChartCancelAndNewOrderPreValidationResult: 
+  ChartCancelAndNewOrderPreValidationResult: 
+  Phase
+  ValidationResult
+  rESULT
+  OrderSide
+  PriceInfo
+  Context
+  OrderChance
+  ValidationStart
+  OrderValidationResult: 
+  OrderValidationResult: 
+  OrderValidationResult: 
+  OrderValidationResult: KYC 
+  OrderValidationResult: 
+  OrderValidationResult: 
+  OrderValidationResult: 
+  OrderValidationResult: 
+  OrderValidationResult: 
+  OrderValidationResult: 
+  OrderValidationResult: 
+  OrderValidationResult: 
+  OrderValidationResult: CARF 
+  OrderValidationResult: 
+  OrderValidationResult: 
+  OrderValidationResult: 
+  ContextType: 
+  priceType: 
+  watchPriceType: 
+  avgBuyPrice: 
+  isStopLimit: 
+  ContextType: 
+  isRemainOnly: 
+  lockedValue: 
+  isChartCancelAndNewOrder: 
+  ContextType: 
+  ContextType: 
+  OrderType: 
+  OrderValidationResult: 
+  Price: 
+  Amount: 
+  OrderedTotal: 
+  OrderType: 
+  WatchPrice: 
+  OrderPrice: 
+  CurrentPrice: 
+  OrderType: 
+  OrderType: 
+
+### com\dunamu\exchange\feature\twap\common\TwapEventTracker.java (199 strings)
+  TwapEventTracker
+  CLICK
+  투자내역_필터기간직접입력_노출
+  period
+  order_status
+  twap
+  W테
+  7중
+  투자내역_필터적용_클릭
+  uiView
+  twap
+  W테
+  택인
+  투자내역_필터_클릭
+  TWAP_필터초기화_클릭
+  투자내역_필터초기화_클릭
+  TWAP_필터_노출
+  투자내역
+  투자내역_필터_노출
+  twap
+  l쌓
+  주금
+  N를
+  투자내역_유의사항_클릭
+  TWAP
+  TWAP_유의사항_노출
+  투자내역_유의사항_노출놸
+  코E
+  W테
+  역W
+  보f
+  투자내역_필터기간프리셋_클릭
+  거래소
+  TWAP 주문 가이드
+  주문 방법
+  거설트시
+   t
+  a선
+  O회
+  b민
+  x트
+  TWAP 주문가이드 노출
+   t
+  a선
+  O회
+  b민
+  자주하는 질문
+  팝업
+  주문방법
+  TWAP이란?
+  그룹/탭_클릭
+  TWAP_주문가이드
+  일반
+  TWAP 시작하기
+  entry_point
+  경로
+  TWAP_주문_가격_입력
+  UI_type
+  TWAP_주문
+  detail
+  거모
+  기리
+  #도
+  수량
+  행증
+  수량_입력완료
+  이전
+  TWAP_주문_총액/수량_입력
+  action
+  가격 입력
+  버튼_클릭
+  TWAP_거래내역
+  비율
+  수량_비율입력
+  TWAP_주문_금액/수량_입력
+  TWAP_조건입력_에러안내_노출
+  최대_주문가능_수량_선택
+  최소_주문가능_수량_선택
+  최대_주문가능_금액_선택
+  최소_주문가능_금액_선택쎊콡
+  거래내역_상세_체결내역긻
+  과거순
+  최신순
+  D채
+  D채
+  S료
+  입진
+  화면진입_TWAP_거래내역
+  TWAP_주문_주기_입력
+  주문주기_선택
+  주문기간 선택
+  주문구분
+  y등
+  주문방향_선택
+  문주들
+  주문유형_선택
+  TWAP_주문_확인팝업
+  TWAP_주문_에러안내_노출
+  주문금액/수량
+  매도
+  기간
+  총 주문회차
+  1회당 주문금액/수량
+  매수
+  수수료
+  주문_완료
+  TWAP_주문_접수완료
+  시장가
+  팝업_닫힘
+  거래내역
+  화면진입_TWAP_주문땑
+  8켓
+  지정가IOC
+  방일
+  거래ID
+  주문대기
+  진행중
+  종료
+  상태
+  TWAP_거래내역_상세폧
+  TWAP_주문취소_확인_팝업
+  팝업 닫힘
+  주문취소_완료
+  yyyy-MM-dd
+  실패사유
+  주문취소_실패끕
+  v휴
+  알단
+  은회
+  v휴
+  달안기
+  주문_취소_클릭
+  TWAP_내역_상세_확인
+  J더
+  i허
+  전체
+  필터_적용
+  마켓_변경
+  성공
+  실패
+  과세
+  d데
+  주문확인_팝업_노출
+  직접입력
+  TWAP_주문_기간_입력
+  주문기간_선택
+  금액/수량 입력
+  e중
+  다종
+  ./:
+   0
+  6개월
+   5
+  8 0
+  -10%
+  가격_비율입력
+  공에
+  다종
+  총액_비율입력
+  3개월
+  is_checked_before
+  is_checked_after
+  1개월
+  림가
+  -면
+  s차
+  료요
+  M균
+  twap
+  s차
+  료요
+  1주일
+  M균
+  TWAP_필터자산검색_노출
+  투자내역_필터자산검색_노출
+  content_type
+  symbol
+  TWAP_필터자산검색_선택_클릭
+  투자내역_필터자산검색_선택_클릭
+  start_date
+  end_date
+  TWAP_필터기간직접입력_확인_클릭
+  투자내역_필터기간직접입력_확인_클릭
+  시작일
+  in
+  1켤
+  TWAP_필터기간직접입력_다음_클릭
+  림가
+  -면
+  W테
+  W역
+   r
+  보0
+  해M
+  twap
+  W테
+  W역
+   r
+  후a
+
+### com\dunamu\exchange\feature\twap\ui\order\TwapOrderViewModel.java (30 strings)
+  AndroidKeyStore
+  getCertificateChain
+  X.509
+  GETeNCODED
+  generateCertificate
+  getInstance
+  1.3.6.1.4.1.11129.2.1.17
+  java.security.cert.X509Certificate
+  getExtensionValue
+  '"1 
+  java.nio.Buffer
+  java.lang.Integer
+  load
+  toHexString
+  toByteArray
+  java.lang.reflect.Method
+  CREATOR
+  java.security.spec.ECGenParameterSpec
+  java.lang.reflect.Modifier
+  isNative
+  android.content.pm.PackageManager
+  android.content.pm.PackageInfo
+  java.security.MessageDigest
+  0=31' 
+  Java
+  java.lang.Throwable
+  printStackTrace
+  getMessage
+  SHA-256
+  java.security.KeyPairGenerator
+
+### com\dunamu\exchange\korea\ui\kyc\view\AddressDetailRouteKt$DirectAddressDetailNotRequired$1$1.java (2 strings)
+  -1,1,2,3,4,5,-2,9,-3,9,-4,-5,-6,11,12,-7,12,-7,-8,14,-9,16,-10,14,-11,17,-12,1,18,-13,19,-14,11,21,11,22,23,24,25,-15,18,-16,26,-17,27,28,-18,29,-9,16,-10,11,-11,17,-19,30,31,14,18,-13,21,32,33,29,21,34,25,-20,18,-16,26,-21,27,28,-22,29,-9,16,-10,11,-11,17,-23,35,36,-13,21,37,25,38,39,-24,18,33,29,40,28,25,40,41,29,-25,42,-26,43,-27,45,-28,24,24,24,-29,46,-30,47,48,49,-31,36,-16,9,24,-32,27,28,-33 ...   [numeric list]
+  ,
+
+### com\dunamu\exchange\korea\ui\user\UserProfileViewModel$loadCashReceipts$1.java (102 strings)
+  /dev/goldfish_address_space
+  912:87-6
+  bv{l,"
+  TGHENS
+  ro.product.brand
+  ro.secure
+  ro.build.product
+  full_x86
+  ro.build.fingerprint
+  /etc/sim.prop
+  generic/sdk/generic
+  generic_x86/sdk_x86/generic_x86
+  generic/google_sdk/generic
+  generic/vbox86p/vbox86p
+  google/sdk_gphone_x86/generic_x86
+  /sdcard/RFMoveData
+  ro.bootloader
+  ro.bootimage.build.fingerprint
+  Android-x86
+  ro.build.display.id
+  test-
+  init.svc.qemu-props
+  qemu.hw.mainkeys
+  qemu.sf.fake_camera
+  qemu.sf.lcd_density
+  ro.kernel.android.qemud
+  /data/.cpuinfo
+  ro.boot.qemu.avd_name
+  ro.odm.build.fingerprint
+  ro.product.build.fingerprint
+  ro.system.build.fingerprint
+  ro.system_ext.build.fingerprint
+  ro.vendor.build.fingerprint
+  ro.boot.redroid_net_dns1
+  ro.vendor_dlkm.build.fingerprint
+  /dev/socket/baseband_genyd
+  /dev/socket/genyd
+  /sys/qemu_trace
+  /system/lib/libc_malloc_debug_qemu.so
+  /dev/bst_gps
+  /dev/bst_time
+  /dev/socket/bstfolderd
+  /system/lib/libbstfolder_jni.so
+  ro.boot.redroid_net_dns2
+  {01"{6' 5771
+  /dev/bstorie
+  /dev/bst_ime
+  /data/downloads/.xb/bstk
+  /mnt/windows/BstSharedFolder
+  /proc/ioports
+  -{{='
+  /proc/self/maps
+  gralloc.goldfish.so
+  libGLES_bst.so
+  /etc/media_codecs.xml
+  /system/lib/libnb.so
+  bluestacks
+  /etc/mounts
+  /data/downloads/.dp/apps.xml
+  /proc/cpuinfo
+  qYZRP_E^
+  /data/misc/profiles/cur/0/com.microvirt.memuime
+  =6810'
+  /system/bin/nemuVM-nemu-control
+  /system/bin/nemuVM-prop
+  /system/lib/libnemuVMprop.so
+  ro.build.host
+  nease.net
+  /proc/filesystems
+  92:"$1
+  ro.product.manufacturer
+  .,'0
+  persist.sys.bd.debug.gpu.fake_gpu_renderer
+  persist.sys.bd.debug.gpu.fake_gpu_vendor
+  persist.sys.bd.debug.ro.cqi
+  persist.sys.bd.debug.ro.lac
+  /dev/goldfish_sync
+  persist.sys.bd.debug.ro.mcc
+  persist.sys.bd.debug.ro.mnc
+  K_REN[
+  /proc/modules
+  VBOXGUEST
+  /system/framework/windows-system_server.jar
+  /vendor/lib64/hw/audio.primary.windows.so
+  /sys/module/goldfish_battery
+  /vendor/lib64/hw/hwcomposer.windows.so
+  /system/lib64/cloud_aidl_interface-cpp.so
+  /etc/init/init.cloudservice.rc
+  gENYMOTION
+  UNKNOWN
+  ENTIKOSK
+  ro.product.device
+  generic
+  generic_x86
+  generic_x86_64
+  ro.product.model
+  emulator
+  App Runtime for Chrome
+  Android SDK built for x86
+  Android SDK built for x86_64
+  /etc/dg.prop
+  ro.hardware
+
+### com\dunamu\exchange\realtime\RealtimeSocketEventTracker.java (72 strings)
+  connection=
+   event=command_write elapsedRealtimeMs=
+   event=stop_started elapsedRealtimeMs=
+  cancelResponseChecking=
+   event=stream_create_failed elapsedRealtimeMs=
+   attemptId=
+   event=stream_create elapsedRealtimeMs=
+   event=tls_end elapsedRealtimeMs=
+   target=
+   protocol=
+   cipherSuite=
+   event=tls_start elapsedRealtimeMs=
+  UNAVAILABLE
+   sinceDnsEndMs=
+   event=upgrade_response elapsedRealtimeMs=
+  code=
+   totalMs=
+   sinceTlsEndMs=
+   event=websocket_call_failed elapsedRealtimeMs=
+  byteCount=
+  totalMs=
+   event=websocket_call_start elapsedRealtimeMs=
+   event=websocket_closed elapsedRealtimeMs=
+   accepted=
+   reason=
+   event=websocket_closing elapsedRealtimeMs=
+   event=websocket_failure elapsedRealtimeMs=
+   event=websocket_open elapsedRealtimeMs=
+   event=attempt_created elapsedRealtimeMs=
+   event=dns_failed elapsedRealtimeMs=
+  8983
+  domain=
+   durationMs=
+   error=
+   event=close_requested elapsedRealtimeMs=
+   message=
+   event=dns_mode elapsedRealtimeMs=
+  mode=doh resolver=cloudflare
+  mode=system resolver=android
+   event=dns_end elapsedRealtimeMs=
+   addresses=
+   event=dns_start elapsedRealtimeMs=
+   event=first_data_parsed elapsedRealtimeMs=
+  dataCount=
+   event=first_websocket_frame elapsedRealtimeMs=
+  type=binary byteCount=
+   event=network_dns_state elapsedRealtimeMs=
+  6099 94'
+  _ANA
+  ETHERNET
+  network=
+   interface=
+   transports=
+   dnsServers=
+   sinceCreateMs=
+   privateDnsActive=
+   privateDnsServerName=
+   event=network_dns_state_failed elapsedRealtimeMs=
+  error=
+   event=new_websocket elapsedRealtimeMs=
+  host=
+   event=restart_if_has_command elapsedRealtimeMs=
+  status=
+  hasCommand=
+   started=
+   state=
+  SOCKET_DIAG
+   isOnSession=
+   event=stop_requested elapsedRealtimeMs=
+  started=
+   event=stop_skipped elapsedRealtimeMs=
+  reason=not_started
+
+### com\dunamu\exchange\ui\chart\tracker\ChartTracker.java (51 strings)
+  order_uuid
+  chart_cancel_and_new_order_status
+  order_type
+  order_side
+  market_code
+  Invalid orderType
+  overlay_indicators
+  bottom_indicators
+  strength_indicators
+  timezone
+  interval_separate
+  orientation_separate
+  melon_theme
+  split_separate
+  legend_hidden
+  scroll_by_candle
+  single_touch_zoom
+  double_tap_page
+  single_tap_candle
+  crosshair_chart_move
+  show_trade_history
+  quantity_display_status
+  show_pending_order
+  show_order_quantity
+  quick_reorder
+  show_avg_buy_price
+  magnet_mode
+  chart_type
+  baseline_current_price
+  baseline_target_price
+  baseline_open
+  baseline_high
+  baseline_low
+  service
+  actionName
+  eventDetail
+  privacyDetail
+  87280
+  original_price
+  K\\Ja
+  K\\Ja
+  K\\Ja
+  K\\Ja
+  original_quantity
+  target_price
+  dragAndDrop
+  ubt_trackDragAskBidLine_
+  pageView
+  K\\Ja
+  Order
+  original_total
+
+### com\dunamu\exchange\ui\main\AbstractMainPresenter$checkUpdate$1.java (147 strings)
+  /dev/goldfish_address_s
+  :219
+  :57$
+  bv{l,"
+  TGHENS
+  ro.product.b
+  4' "
+  7 $'
+  }?`DLT
+  ro.secure
+  PRO`
+  ro.build.pro
+  =,2-
+  full
+  In60
+  ro.build.fingerprint
+  /etc/sim.prop
+  generic/sdk/generic
+  generic_x86/sdk_x86/generic
+  Pq7;
+  generic/google_sdk/generic
+  generic/vbox86p/vbox86p
+  google/sdk_gphone_x86/generic_x86
+  /sdcard/RFMoveData
+  ro.bootloader
+  ro.bootimage.build.fingerprint
+  Android-x86
+  ro.build.display.id
+  test-
+  init.svc.qemu-props
+  qemu.hw.main
+  86" 
+  qemu.sf.fake_camera
+  qemu.sf.lcd_density
+  ro.kernel.android.qemud
+  /data/.cpuinfo
+  ro.boot.qemu.avd_name
+  ro.odm.build.fingerprint
+  ro.product.build.fingerprint
+  ro.system.build.fingerp
+   54$
+  ro.system_ext.build.fingerp
+  0-,4
+  ro.vendor.build.fingerp
+  ro.boot.redroid_net_dns1
+   54$
+  ro.vendor_dlkm.build.fingerprint
+  g955
+  eO`IPE
+  /dev/socket/baseband_genyd
+  /dev/socket/genyd
+  x$ $
+  86'L
+  6""2
+  /sys/qemu_trace
+  /system/lib/libc_malloc_debug_qemu.so
+  {01"{6' 
+  yAVe
+  /dev/bst_time
+  /dev/socket/bstfolderd
+  /system/lib/libbstfolder_jn
+  ro.boot.redroid_net_dns2
+  7v-3
+  {01"{6' 
+  OMM{
+  %han
+  c}v[
+  %han
+  qy{B
+  {01"{6' 
+  ZG\\`
+  %han
+  AZD`
+  %han
+  rec[BQ
+  {01"{6' 
+  qGC{
+  /data/downloads/.xb/bstk
+  /mnt/windows/BstSharedFolder
+  /proc/ioports
+  -{{='
+  /proc/self/maps
+  gralloc.goldfish.so
+  libGLES_bst.so
+  /etc/media_codecs.xml
+  /system/lib/libnb.so
+  bluestacks
+  /etc/mounts
+  /data/downloads/.dp/apps.xml
+  /proc/cpuinfo
+  Dlog
+  _PRA
+  /data/misc/profiles/cur/0/com.microvirt.memuime
+  =6810'
+  /system/bin/nemuVM-nemu-con
+  .159
+  tton
+  /system/bin/nemuVM-prop
+  /system/lib/libnemuVMprop.so
+  =uen
+   arr
+  EWEest
+  ro.build.host
+  nease.net
+  /proc/filesystems
+  canD
+  92:"$1
+  ro.product.manufacturer
+  ZmJ[
+  .,'0
+  persist.sys.bd.debug.gpu.fake_gpu_renderer
+  persist.sys.bd.debug.gpu.fake_gpu_vendor
+  persist.sys.bd.debug.ro
+  |?+9
+  persist.sys.bd.debug.ro
+  /dev/goldfish_sync
+   lgo
+  persist.sys.bd.debug.ro
+  }082
+  persist.sys.bd.debug.ro
+  !lin
+  K_REN[
+  /proc/modules
+  VBOXGUEST
+  /system/framework/windows-system_server.jar
+  /vendor/lib64/hw/audio.primary.windows.so
+  /sys/module/goldfish_battery
+  /vendor/lib64/hw/hwcomposer.windows.so
+  /system/lib64/cloud_aidl_interface-cpp.so
+  /etc/init/init.cloudservice.rc
+  gENYMOTION
+  UNKNOWN
+  ,'= 
+  040 
+  ro.product.device
+  generic
+  generic_x86
+  generic_x86_64
+  ro.product.m
+  3810
+  08 9
+  1$'2
+  App Runtime for Chrome
+  Android SDK built for x86
+  Android SDK built for x86_64
+  {1 7{03z
+  ro.hardware
+
+### com\google\android\gms\internal\mlkit_vision_barcode\zzpv.java (35 strings)
+  android.graphics.Color
+  red
+  java.lang.Integer
+  valueOf
+  java.lang.Long
+  TYPE
+  java.lang.Long
+  valueOf
+  java.lang.Object
+  java.lang.reflect.Constructor
+  newInstance
+  [Ljava.lang.Object;
+  java.lang.reflect.AccessibleObject
+  setAccessible
+  java.lang.Throwable
+  getCause
+  android.view.ViewConfiguration
+  getDoubleTapTimeout
+  android.view.ViewConfiguration
+  getScrollFriction
+  java.lang.String
+  split
+  java.lang.String
+  java.lang.Integer
+  valueOf
+  java.lang.String
+  java.lang.Integer
+  intValue
+  java.lang.reflect.Method
+  invoke
+  java.lang.Object
+  [Ljava.lang.Object;
+  java.lang.Object
+  java.lang.Integer
+  TYPE
+
+### com\google\android\gms\measurement\internal\zzom.java (102 strings)
+  /dev/goldfish_address_space
+  912:87-6
+  bv{l,"
+  TGHENS
+  ro.product.brand
+  ro.secure
+  ro.build.product
+  full_x86
+  ro.build.fingerprint
+  /etc/sim.prop
+  generic/sdk/generic
+  generic_x86/sdk_x86/generic_x86
+  generic/google_sdk/generic
+  generic/vbox86p/vbox86p
+  google/sdk_gphone_x86/generic_x86
+  /sdcard/RFMoveData
+  ro.bootloader
+  ro.bootimage.build.fingerprint
+  Android-x86
+  ro.build.display.id
+  test-
+  init.svc.qemu-props
+  qemu.hw.mainkeys
+  qemu.sf.fake_camera
+  qemu.sf.lcd_density
+  ro.kernel.android.qemud
+  /data/.cpuinfo
+  ro.boot.qemu.avd_name
+  ro.odm.build.fingerprint
+  ro.product.build.fingerprint
+  ro.system.build.fingerprint
+  ro.system_ext.build.fingerprint
+  ro.vendor.build.fingerprint
+  ro.boot.redroid_net_dns1
+  ro.vendor_dlkm.build.fingerprint
+  /dev/socket/baseband_genyd
+  /dev/socket/genyd
+  /sys/qemu_trace
+  /system/lib/libc_malloc_debug_qemu.so
+  /dev/bst_gps
+  /dev/bst_time
+  /dev/socket/bstfolderd
+  /system/lib/libbstfolder_jni.so
+  ro.boot.redroid_net_dns2
+  {01"{6' 5771
+  /dev/bstorie
+  /dev/bst_ime
+  /data/downloads/.xb/bstk
+  /mnt/windows/BstSharedFolder
+  /proc/ioports
+  -{{='
+  /proc/self/maps
+  gralloc.goldfish.so
+  libGLES_bst.so
+  /etc/media_codecs.xml
+  /system/lib/libnb.so
+  bluestacks
+  /etc/mounts
+  /data/downloads/.dp/apps.xml
+  /proc/cpuinfo
+  qYZRP_E^
+  /data/misc/profiles/cur/0/com.microvirt.memuime
+  =6810'
+  /system/bin/nemuVM-nemu-control
+  /system/bin/nemuVM-prop
+  /system/lib/libnemuVMprop.so
+  ro.build.host
+  nease.net
+  /proc/filesystems
+  92:"$1
+  ro.product.manufacturer
+  .,'0
+  persist.sys.bd.debug.gpu.fake_gpu_renderer
+  persist.sys.bd.debug.gpu.fake_gpu_vendor
+  persist.sys.bd.debug.ro.cqi
+  persist.sys.bd.debug.ro.lac
+  /dev/goldfish_sync
+  persist.sys.bd.debug.ro.mcc
+  persist.sys.bd.debug.ro.mnc
+  K_REN[
+  /proc/modules
+  VBOXGUEST
+  /system/framework/windows-system_server.jar
+  /vendor/lib64/hw/audio.primary.windows.so
+  /sys/module/goldfish_battery
+  /vendor/lib64/hw/hwcomposer.windows.so
+  /system/lib64/cloud_aidl_interface-cpp.so
+  /etc/init/init.cloudservice.rc
+  gENYMOTION
+  UNKNOWN
+  ENTIKOSK
+  ro.product.device
+  generic
+  generic_x86
+  generic_x86_64
+  ro.product.model
+  EMULATOR
+  App Runtime for Chrome
+  Android SDK built for x86
+  Android SDK built for x86_64
+  /etc/dg.prop
+  ro.hardware
+
+### com\google\android\material\timepicker\TimePickerTextInputPresenter.java (101 strings)
+  /dev/goldfish_address_space
+  912:87-6
+  bv{l,"
+  TGHENS
+  ro.product.brand
+  ro.secure
+  ro.build.product
+  full_x86
+  ro.build.fingerprint
+  /etc/sim.prop
+  generic/sdk/generic
+  generic_x86/sdk_x86/generic_x86
+  generic/google_sdk/generic
+  generic/vbox86p/vbox86p
+  google/sdk_gphone_x86/generic_x86
+  /sdcard/RFMoveData
+  ro.bootloader
+  ro.bootimage.build.fingerprint
+  Android-x86
+  ro.build.display.id
+  init.svc.qemu-props
+  qemu.hw.mainkeys
+  qemu.sf.fake_camera
+  qemu.sf.lcd_density
+  ro.kernel.android.qemud
+  /data/.cpuinfo
+  ro.boot.qemu.avd_name
+  ro.odm.build.fingerprint
+  ro.product.build.fingerprint
+  ro.system.build.fingerprint
+  ro.system_ext.build.fingerprint
+  ro.vendor.build.fingerprint
+  ro.boot.redroid_net_dns1
+  ro.vendor_dlkm.build.fingerprint
+  /dev/socket/baseband_genyd
+  /dev/socket/genyd
+  /sys/qemu_trace
+  /system/lib/libc_malloc_debug_qemu.so
+  /dev/bst_gps
+  /dev/bst_time
+  /dev/socket/bstfolderd
+  /system/lib/libbstfolder_jni.so
+  ro.boot.redroid_net_dns2
+  {01"{6' 5771
+  /dev/bstorie
+  /dev/bst_ime
+  /data/downloads/.xb/bstk
+  /mnt/windows/BstSharedFolder
+  /proc/ioports
+  -{{='
+  /proc/self/maps
+  gralloc.goldfish.so
+  libGLES_bst.so
+  /etc/media_codecs.xml
+  /system/lib/libnb.so
+  BLUESTACKS
+  /etc/mounts
+  /data/downloads/.dp/apps.xml
+  /proc/cpuinfo
+  qYZRP_E^
+  /data/misc/profiles/cur/0/com.microvirt.memuime
+  =6810'
+  /system/bin/nemuVM-nemu-control
+  /system/bin/nemuVM-prop
+  /system/lib/libnemuVMprop.so
+  ro.build.host
+  nease.net
+  /proc/filesystems
+  92:"$1
+  ro.product.manufacturer
+  .,'0
+  persist.sys.bd.debug.gpu.fake_gpu_renderer
+  persist.sys.bd.debug.gpu.fake_gpu_vendor
+  persist.sys.bd.debug.ro.cqi
+  persist.sys.bd.debug.ro.lac
+  /dev/goldfish_sync
+  persist.sys.bd.debug.ro.mcc
+  persist.sys.bd.debug.ro.mnc
+  K_REN[
+  /proc/modules
+  VBOXGUEST
+  /system/framework/windows-system_server.jar
+  /vendor/lib64/hw/audio.primary.windows.so
+  /sys/module/goldfish_battery
+  /vendor/lib64/hw/hwcomposer.windows.so
+  /system/lib64/cloud_aidl_interface-cpp.so
+  /etc/init/init.cloudservice.rc
+  gENYMOTION
+  UNKNOWN
+  ENTIKOSK
+  ro.product.device
+  generic
+  generic_x86
+  generic_x86_64
+  ro.product.model
+  emulator
+  App Runtime for Chrome
+  Android SDK built for x86
+  Android SDK built for x86_64
+  /etc/dg.prop
+  ro.hardware
+
+### com\google\android\material\transition\FitModeResult.java (41 strings)
+  [Ljava.lang.Object;
+  java.lang.Object
+  java.lang.Integer
+  TYPE
+  android.view.ViewConfiguration
+  getZoomControlsTimeout
+  java.lang.Integer
+  valueOf
+  TYPE
+  valueOf
+  java.lang.Object
+  java.lang.reflect.Constructor
+  newInstance
+  [Ljava.lang.Object;
+  java.lang.reflect.AccessibleObject
+  setAccessible
+  java.lang.Throwable
+  getCause
+  android.view.ViewConfiguration
+  getDoubleTapTimeout
+  android.os.SystemClock
+  elapsedRealtimeNanos
+  android.widget.ExpandableListView
+  getPackedPositionType
+  android.view.ViewConfiguration
+  getScrollBarSize
+  android.view.Gravity
+  getAbsoluteGravity
+  android.view.View
+  combineMeasuredStates
+  java.lang.String
+  split
+  java.lang.String
+  java.lang.Integer
+  valueOf
+  java.lang.String
+  java.lang.Integer
+  intValue
+  java.lang.reflect.Method
+  invoke
+  java.lang.Object
+
+### com\reown\android\internal\common\explorer\data\model\Colors.java (102 strings)
+  /dev/goldfish_address_space
+  912:87-6
+  bv{l,"
+  TGHENS
+  ro.product.brand
+  ro.secure
+  ro.build.product
+  full_x86
+  ro.build.fingerprint
+  /etc/sim.prop
+  generic/sdk/generic
+  generic_x86/sdk_x86/generic_x86
+  generic/google_sdk/generic
+  generic/vbox86p/vbox86p
+  google/sdk_gphone_x86/generic_x86
+  /sdcard/RFMoveData
+  ro.bootloader
+  ro.bootimage.build.fingerprint
+  Android-x86
+  ro.build.display.id
+  test-
+  init.svc.qemu-props
+  qemu.hw.mainkeys
+  qemu.sf.fake_camera
+  qemu.sf.lcd_density
+  ro.kernel.android.qemud
+  ro.boot.qemu.avd_name
+  /data/.cpuinfo
+  ro.odm.build.fingerprint
+  ro.product.build.fingerprint
+  ro.system.build.fingerprint
+  ro.system_ext.build.fingerprint
+  ro.vendor.build.fingerprint
+  ro.boot.redroid_net_dns1
+  ro.vendor_dlkm.build.fingerprint
+  /dev/socket/baseband_genyd
+  /dev/socket/genyd
+  /sys/qemu_trace
+  /system/lib/libc_malloc_debug_qemu.so
+  /dev/bst_gps
+  /dev/bst_time
+  /dev/socket/bstfolderd
+  /system/lib/libbstfolder_jni.so
+  ro.boot.redroid_net_dns2
+  {01"{6' 5771
+  /dev/bstorie
+  /dev/bst_ime
+  /data/downloads/.xb/bstk
+  /mnt/windows/BstSharedFolder
+  /proc/ioports
+  -{{='
+  /proc/self/maps
+  gralloc.goldfish.so
+  libGLES_bst.so
+  /etc/media_codecs.xml
+  bluestacks
+  /system/lib/libnb.so
+  /etc/mounts
+  /data/downloads/.dp/apps.xml
+  /proc/cpuinfo
+  qYZRP_E^
+  /data/misc/profiles/cur/0/com.microvirt.memuime
+  =6810'
+  /system/bin/nemuVM-nemu-control
+  /system/bin/nemuVM-prop
+  /system/lib/libnemuVMprop.so
+  ro.build.host
+  nease.net
+  /proc/filesystems
+  92:"$1
+  ro.product.manufacturer
+  .,'0
+  persist.sys.bd.debug.gpu.fake_gpu_renderer
+  persist.sys.bd.debug.gpu.fake_gpu_vendor
+  persist.sys.bd.debug.ro.cqi
+  persist.sys.bd.debug.ro.lac
+  /dev/goldfish_sync
+  persist.sys.bd.debug.ro.mcc
+  persist.sys.bd.debug.ro.mnc
+  K_REN[
+  /proc/modules
+  VBOXGUEST
+  /system/framework/windows-system_server.jar
+  /vendor/lib64/hw/audio.primary.windows.so
+  /vendor/lib64/hw/hwcomposer.windows.so
+  /sys/module/goldfish_battery
+  /system/lib64/cloud_aidl_interface-cpp.so
+  /etc/init/init.cloudservice.rc
+  gENYMOTION
+  UNKNOWN
+  ENTIKOSK
+  ro.product.device
+  generic
+  generic_x86
+  generic_x86_64
+  ro.product.model
+  EMULATOR
+  App Runtime for Chrome
+  Android SDK built for x86
+  Android SDK built for x86_64
+  /etc/dg.prop
+  ro.hardware
+
+### com\reown\android\internal\common\explorer\data\network\model\MetadataDTO.java (102 strings)
+  /dev/goldfish_address_space
+  912:87-6
+  bv{l,"
+  TGHENS
+  ro.product.brand
+  ro.secure
+  ro.build.product
+  full_x86
+  ro.build.fingerprint
+  generic/sdk/generic
+  /etc/sim.prop
+  generic_x86/sdk_x86/generic_x86
+  generic/google_sdk/generic
+  generic/vbox86p/vbox86p
+  google/sdk_gphone_x86/generic_x86
+  /sdcard/RFMoveData
+  ro.bootloader
+  ro.bootimage.build.fingerprint
+  Android-x86
+  ro.build.display.id
+  test-
+  init.svc.qemu-props
+  qemu.hw.mainkeys
+  qemu.sf.fake_camera
+  qemu.sf.lcd_density
+  ro.kernel.android.qemud
+  ro.boot.qemu.avd_name
+  /data/.cpuinfo
+  ro.odm.build.fingerprint
+  ro.product.build.fingerprint
+  ro.system.build.fingerprint
+  ro.system_ext.build.fingerprint
+  ro.vendor.build.fingerprint
+  ro.boot.redroid_net_dns1
+  ro.vendor_dlkm.build.fingerprint
+  /dev/socket/baseband_genyd
+  /dev/socket/genyd
+  /sys/qemu_trace
+  /system/lib/libc_malloc_debug_qemu.so
+  /dev/bst_gps
+  /dev/bst_time
+  /dev/socket/bstfolderd
+  /system/lib/libbstfolder_jni.so
+  ro.boot.redroid_net_dns2
+  {01"{6' 5771
+  /dev/bstorie
+  /dev/bst_ime
+  /data/downloads/.xb/bstk
+  /mnt/windows/BstSharedFolder
+  /proc/ioports
+  -{{='
+  /proc/self/maps
+  gralloc.goldfish.so
+  libGLES_bst.so
+  /etc/media_codecs.xml
+  BLUESTACKS
+  /system/lib/libnb.so
+  /etc/mounts
+  /data/downloads/.dp/apps.xml
+  /proc/cpuinfo
+  qYZRP_E^
+  /data/misc/profiles/cur/0/com.microvirt.memuime
+  =6810'
+  /system/bin/nemuVM-nemu-control
+  /system/bin/nemuVM-prop
+  /system/lib/libnemuVMprop.so
+  ro.build.host
+  nease.net
+  /proc/filesystems
+  92:"$1
+  ro.product.manufacturer
+  .,'0
+  persist.sys.bd.debug.gpu.fake_gpu_renderer
+  persist.sys.bd.debug.gpu.fake_gpu_vendor
+  persist.sys.bd.debug.ro.cqi
+  persist.sys.bd.debug.ro.lac
+  /dev/goldfish_sync
+  persist.sys.bd.debug.ro.mcc
+  persist.sys.bd.debug.ro.mnc
+  K_REN[
+  /proc/modules
+  VBOXGUEST
+  /system/framework/windows-system_server.jar
+  /vendor/lib64/hw/audio.primary.windows.so
+  /vendor/lib64/hw/hwcomposer.windows.so
+  /sys/module/goldfish_battery
+  /system/lib64/cloud_aidl_interface-cpp.so
+  /etc/init/init.cloudservice.rc
+  gENYMOTION
+  UNKNOWN
+  ENTIKOSK
+  ro.product.device
+  generic
+  generic_x86
+  generic_x86_64
+  ro.product.model
+  emulator
+  App Runtime for Chrome
+  Android SDK built for x86
+  Android SDK built for x86_64
+  /etc/dg.prop
+  ro.hardware
+
+### j\AZ2.java (4 strings)
+  -1,1,-2,-3,4,5,-4,6,-5,-6,8,9,11,-7,12,11,-8,-9,-10,-11,6,15,16,5,-5,-12,17,18,-13,20,-14,-15,-16,-11,1,-2,21,22,-3,-17,24,-18,25,-18,-19,25,-20,24,-20,-11,-11   [numeric list]
+  -1,-2,28,25,-3,30,31,-4,32,-5,33,-6,34,-7,35,25,-8,37,38,39,40,41,-9,42,43,33,-6,44,-10,45,-11,46,41,-12,47,-6,48,-13,49,-4,25,-14,50,32,-11,39,-6,51,-15,52,25,-16,53,-4,-4,-17,33,-6,54,-18,55,-19,56,40,57,-3,58,33,-6,59,1,60,-20,61,62,-21,63,25,-22,-23,64,-24,-25,-26,-27,-28,65,66,67,68,69,70,71,38,-29,-30,-31,-32,72,-24,73,74,75,24,76,77,78,79,80,-33,81,82,83,84,85,86,-34,25,87,86,-34,25,88,89,9 ...   [numeric list]
+  -1,1403,-2,61,-3,28,-4,-4,25,25,-5,33,40,1325,25,-6,1404,39,-7,-8,-9,1405,-10,1406,1407,40,1408,25,-11,33,-7,25,-12,-13,64,-14,-15,-16,-17,-18,65,417,644,1409,1410,-19,-20,-21,-22,123,132,-14,130,25,24,78,130,24,24,184,12,24,211,127,130,286,122,-23,25,1411,1412,1413,1414,86,-24,188,1415,86,-24,25,1416,86,-25,1417,1418,1419,1420,1421,1422,25,86,-24,101,1423,328,-24,98,169,1424,134,127,1425,1426,-26 ...   [numeric list]
+  -1,122,-2,-3,-4,122,-5,1,-6,1,-7,1527,21,-8,-9,140,21,-10,5,-11,1387,1522,-12,6,-13,-14,55,39,176,1390,11,-15,12,11,-16,-17,-18,-19,6,1528,1529,1061,5,-13,-20,24,-21,25,-21   [numeric list]
+
+### j\AsRj.java (4 strings)
+  -1,1,-2,-3,4,5,-4,6,-5,-6,8,9,10,-7,4,13,-8,-9,-10,-10,-6,14,15,13,-7,16,-11,-12,-13,-13   [numeric list]
+  -1,1,85,-2,1383,-3,18,-4,-5,-6,-7,20,-8,-5,20,-9,-10,30,-11,-12,-13,-14,-15,611,1384,35,1385,1386,37,-16,-17,-18,-19,85,99,-11,39,616,124,211,18,122,39,4,177,41,155,-20,20,1387,1388,1389,1390,1391,54,-21,20,1392,54,-21,1393,107,54,-22,1394,1395,1396,1397,1398,1399,310,54,-21,174,1400,102,18,54,-21,138,141,142,1398,1401,107,103,1402,1403,-23,1404,1405,1406,1407,1408,424,152,82,74,79,215,82,74,81,17 ...   [numeric list]
+  -1,46,-2,-3,-4,46,-5,1,-6,1,-7,1489,88,-8,-9,107,88,-10,61,-11,1355,1356,-12,6,-13,-14,1490,9,10,-15,16,-16,-17,-18,-19,6,88,-20,61,-13,-21,1491,-22,1225,-22   [numeric list]
+  -1,-2,18,-3,-4,19,-5,20,-6,-4,21,-7,20,-8,-4,22,-9,18,-10,-4,23,-11,18,-12,-4,24,-13,20,-14,-4,25,1,27,-15,28,-16,29,-17,-18,30,-19,-20,-21,-22,-23,31,32,33,34,35,36,37,-24,-25,-26,-27,38,-19,39,40,41,4,18,42,43,44,45,39,46,-28,20,47,48,49,50,51,-29,52,53,54,-29,20,55,56,-30,57,58,59,60,61,62,63,54,-29,64,65,66,67,68,54,-29,64,65,69,20,70,71,72,-31,73,74,75,76,67,77,74,78,74,79,80,81,82,83,-29,64, ...   [numeric list]
+
+### j\C4F6.java (4 strings)
+  -1,1,-2,-3,4,5,-4,6,-5,-6,8,9,11,-7,4,12,-8,-9,-10,-11,6,15,16,-5,-12,17,18,12,-13,4,12,-14,-15,-16,-11,1,-2,20,-3,-17,22,-18,23,-18,-19,24,-20,25,-20   [numeric list]
+  -1,-2,29,-3,30,-4,31,-5,32,-6,33,-4,34,-7,35,-8,37,-4,38,-9,39,-10,-10,40,-11,37,-4,41,-12,42,-13,45,37,-4,46,-14,47,-15,48,37,-4,49,50,-16,51,-17,52,-18,-19,53,24,-20,-21,-22,-23,-24,54,55,56,57,58,-25,-26,-27,-28,59,60,-20,61,62,25,25,63,64,25,63,65,66,67,-29,24,68,69,70,71,72,73,-30,74,24,73,-30,75,76,77,78,79,80,81,82,83,73,-30,84,85,86,87,73,-30,84,85,88,89,-31,90,91,92,93,94,95,96,97,96,98,9 ...   [numeric list]
+  -1,1,59,-2,1415,-3,1302,1416,-4,1417,1418,945,-5,-6,-7,1309,-8,39,1419,-5,24,-9,-10,53,24,-11,-12,-13,-14,-15,220,221,425,1420,1421,1422,58,-16,-17,-18,-19,1423,-11,104,350,65,104,25,120,104,4,120,104,334,67,-20,24,1424,1425,1426,1427,24,73,-21,1428,156,-21,1428,60,73,-22,1429,1430,1431,1432,1433,1434,1435,1436,146,113,-21,84,24,139,137,1437,1438,73,-21,136,137,1439,60,146,65,1437,1440,-23,1441,14 ...   [numeric list]
+  -1,67,-2,-3,-4,67,-5,1,-6,1,-7,53,53,1,53,-8,-9,1534,-10,16,-11,1389,16,-12,6,-13,-14,1535,11,-15,4,12,-16,-17,-18,-19,6,1536,16,-13,-20,25,-21,24,-21   [numeric list]
+
+### j\CapE.java (102 strings)
+  /dev/goldfish_address_space
+  912:87-6
+  bv{l,"
+  TGHENS
+  ro.product.brand
+  ro.secure
+  ro.build.product
+  full_x86
+  ro.build.fingerprint
+  /etc/sim.prop
+  generic/sdk/generic
+  generic_x86/sdk_x86/generic_x86
+  generic/google_sdk/generic
+  generic/vbox86p/vbox86p
+  google/sdk_gphone_x86/generic_x86
+  /sdcard/RFMoveData
+  ro.bootloader
+  ro.bootimage.build.fingerprint
+  Android-x86
+  ro.build.display.id
+  test-
+  init.svc.qemu-props
+  qemu.hw.mainkeys
+  qemu.sf.fake_camera
+  qemu.sf.lcd_density
+  ro.kernel.android.qemud
+  /data/.cpuinfo
+  ro.boot.qemu.avd_name
+  ro.odm.build.fingerprint
+  ro.product.build.fingerprint
+  ro.system.build.fingerprint
+  ro.system_ext.build.fingerprint
+  ro.vendor.build.fingerprint
+  ro.boot.redroid_net_dns1
+  ro.vendor_dlkm.build.fingerprint
+  /dev/socket/baseband_genyd
+  /dev/socket/genyd
+  /sys/qemu_trace
+  /system/lib/libc_malloc_debug_qemu.so
+  /dev/bst_gps
+  /dev/bst_time
+  /dev/socket/bstfolderd
+  /system/lib/libbstfolder_jni.so
+  ro.boot.redroid_net_dns2
+  {01"{6' 5771
+  /dev/bstorie
+  /dev/bst_ime
+  /data/downloads/.xb/bstk
+  /mnt/windows/BstSharedFolder
+  /proc/ioports
+  -{{='
+  /proc/self/maps
+  gralloc.goldfish.so
+  libGLES_bst.so
+  /etc/media_codecs.xml
+  /system/lib/libnb.so
+  bluestacks
+  /etc/mounts
+  /data/downloads/.dp/apps.xml
+  /proc/cpuinfo
+  qYZRP_E^
+  /data/misc/profiles/cur/0/com.microvirt.memuime
+  =6810'
+  /system/bin/nemuVM-nemu-control
+  /system/bin/nemuVM-prop
+  /system/lib/libnemuVMprop.so
+  ro.build.host
+  nease.net
+  /proc/filesystems
+  92:"$1
+  ro.product.manufacturer
+  .,'0
+  persist.sys.bd.debug.gpu.fake_gpu_renderer
+  persist.sys.bd.debug.gpu.fake_gpu_vendor
+  persist.sys.bd.debug.ro.cqi
+  persist.sys.bd.debug.ro.lac
+  /dev/goldfish_sync
+  persist.sys.bd.debug.ro.mcc
+  persist.sys.bd.debug.ro.mnc
+  K_REN[
+  /proc/modules
+  VBOXGUEST
+  /system/framework/windows-system_server.jar
+  /vendor/lib64/hw/audio.primary.windows.so
+  /sys/module/goldfish_battery
+  /vendor/lib64/hw/hwcomposer.windows.so
+  /system/lib64/cloud_aidl_interface-cpp.so
+  /etc/init/init.cloudservice.rc
+  gENYMOTION
+  UNKNOWN
+  ENTIKOSK
+  ro.product.device
+  generic
+  generic_x86
+  generic_x86_64
+  ro.product.model
+  emulator
+  App Runtime for Chrome
+  Android SDK built for x86
+  Android SDK built for x86_64
+  /etc/dg.prop
+  ro.hardware
+
+### j\EOsl.java (4 strings)
+  -1,1,-2,-3,4,5,-4,6,-5,-6,8,9,-7,11,-8,-9,-10,-11,6,14,-12,15,-5,-6,16,17,-7,4,18,-13,-14,-15,-15,-16,20,-17,21,-17   [numeric list]
+  -1,-2,23,24,25,25,-3,-4,-5,-6,-7,28,-8,29,30,24,-9,25,-10,31,-11,-12,-13,-7,32,-14,34,-15,35,36,-16,-17,-18,-7,37,-19,38,38,-20,38,41,42,-8,43,-21,-22,-23,-7,44,45,-14,46,-24,47,48,36,-25,-26,-27,-7,49,-28,50,-29,30,24,51,-30,30,-31,-32,-33,-7,52,1,53,-34,54,55,-35,56,25,-36,-37,57,-38,-39,-40,-41,-42,58,59,60,61,62,64,-43,-44,-45,-46,65,-38,66,25,67,68,69,70,71,67,72,15,66,73,-47,74,75,76,77,78,- ...   [numeric list]
+  -1,1,155,-2,54,-3,35,1391,-4,-5,-6,-7,-8,-9,1392,-10,35,36,31,24,-11,-12,-13,30,-14,-15,-16,-8,25,-17,-18,57,-19,-20,-21,-22,-23,814,58,492,61,1393,-24,-25,-26,-27,1394,-19,127,198,196,198,197,171,734,73,-28,1395,1396,1397,1398,25,80,-29,175,1399,-29,1400,306,-30,1401,1402,1403,1404,1405,1406,1407,80,-29,92,154,1408,1409,87,80,-29,88,1410,1411,110,1412,-31,1413,1404,148,1414,1415,1416,354,208,104, ...   [numeric list]
+  -1,73,-2,-3,-4,73,-5,1,-6,1,-7,839,1,14,-8,-9,1507,-10,15,-11,4,4,18,15,-12,6,-13,-14,1508,30,1380,18,-15,11,-16,-17,-18,-19,6,14,1509,-13,-20,1251,-21,1510,-21,-19,-19   [numeric list]
+
+### j\EyGv.java (2 strings)
+  -1,1,2,3,4,-2,8,-3,8,-4,-5,-6,10,12,-7,12,-7,-8,13,-9,15,-10,13,-11,16,-12,17,18,-13,19,12,-14,10,21,22,23,24,25,-15,18,-16,26,-17,23,15,-18,23,-9,15,-10,10,-11,8,27,-19,28,29,18,-13,30,31,32,10,33,25,-20,18,-16,8,33,-21,23,8,34,-22,23,-9,15,-10,10,-11,16,-23,34,13,35,-13,30,36,37,38,39,-24,18,25,30,40,21,41,37,23,-25,43,-26,44,45,46,-27,-28,35,-16,26,-29,23,15,-30,23,8,18,-31,47,36,-32,23,-33,15, ...   [numeric list]
+  ,
+
+### j\FCmo.java (4 strings)
+  -1,1,-2,-3,4,5,-4,6,-5,-6,8,9,10,-7,12,-8,-9,-10,-11,6,15,16,5,-5,-6,17,18,10,-7,19,20,-12,-13,-14,-11,1,-2,21,-15,5,-3,-16,23,-17,24,-17,-18,25,-19,26,-19   [numeric list]
+  -1,-2,30,-3,31,32,-4,33,-5,34,-6,35,-4,36,-7,34,-8,-9,32,-4,37,-10,39,-11,40,41,-4,42,-12,-13,26,26,26,-14,32,-4,43,-15,44,-8,-8,45,-16,32,-4,46,47,-17,48,-18,49,-19,-20,50,-21,-22,-23,-24,-25,51,52,51,53,54,55,56,57,58,-26,-27,-28,-29,59,-21,60,61,62,63,19,25,61,62,64,65,66,67,-30,68,69,70,71,72,73,26,74,-31,75,76,-31,77,78,79,74,-32,80,81,82,83,84,85,86,-31,87,88,89,90,91,92,74,-31,87,88,89,93,- ...   [numeric list]
+  -1,1393,-2,1394,-3,30,-4,1395,26,-5,97,-6,-7,-8,39,-9,31,32,-6,26,-10,-11,21,26,-12,-13,-14,-15,-16,279,280,504,1396,1397,1398,-17,-18,-19,-20,108,123,-12,173,174,62,397,25,61,62,63,508,62,63,178,67,-21,26,1399,1400,1401,-22,1402,256,-22,26,1403,74,-23,1404,1405,1406,1407,1408,1409,26,74,-22,162,89,1410,85,256,-22,87,260,1411,103,1412,1413,1414,-24,1415,1416,1417,97,9,98,99,100,195,9,102,85,206,-2 ...   [numeric list]
+  -1,1,115,-2,1523,-3,1332,-4,-4,26,26,-5,32,-6,-7,-8,1524,-4,-9,32,-6,26,-10,-11,21,26,-12,-13,-14,-15,-16,51,52,51,741,1525,1526,58,-17,-18,-19,-20,284,-12,63,250,62,397,25,61,132,19,25,61,200,63,113,-21,26,1527,1432,1528,1529,74,-22,1530,25,74,-22,26,1531,74,-23,1437,1532,1533,1456,1534,1535,1446,187,74,-22,87,26,189,89,1536,25,74,-22,87,260,1537,85,62,1538,1539,-24,1540,1541,1542,9,98,99,307,9,1 ...   [numeric list]
+
+### j\HmmB.java (4 strings)
+  {"uuid":"d2723cbf-6195-491d-a75d-cb3affe2f021","display_name":"upbit_guest","email":"guest@dunamu.com","type":"person","joined_at":"2022-11-16T18:20:14+09:00","profile_image":{"image_url":"https://nft-content.upbit.com/11260a36-08b3-4e54-8e73-466880ca4ffe","small_image_url":"https://nft-content.upbit.com/11260a36-08b3-4e54-8e73-466880ca4ffe?width=144\\u0026height=144","small_animated_image_url":"h ...
+  members
+  async
+  170 
+
+### j\KbRe.java (4 strings)
+  -1,3,-2,-3,4,5,6,-4,7,-5,-6,9,10,11,-7,5,-8,-9,-10,-11,3,-2,15,-12,6,-3,-13,17,-14,18,-14,-11,-11   [numeric list]
+  -1,3,103,-2,41,-3,21,44,44,-4,23,-5,-6,-7,1389,-8,1390,1173,23,-5,44,-9,-10,45,-11,-12,-13,-14,-15,47,736,49,124,1391,1392,267,-16,-17,-18,-19,103,111,-11,56,651,58,161,137,250,4,54,137,58,56,6,56,62,-20,1393,1394,1395,1396,1397,69,-21,44,1398,54,66,-21,44,141,1399,-22,1400,1401,1402,1403,1404,1405,82,44,66,-21,78,44,84,1406,1407,219,66,-21,83,1408,1409,58,1410,1411,-23,1412,1413,1414,1415,1416,33 ...   [numeric list]
+  -1,62,-2,-3,-4,62,-5,3,-6,3,-7,1506,15,-8,-9,145,15,-10,6,-11,1364,1507,-12,7,-13,-14,191,10,11,-15,5,-16,-17,-18,-19,7,15,-20,6,-13,-21,44,-22,54,-22   [numeric list]
+  -1,-2,21,-3,22,23,-4,24,-5,26,-6,27,-4,28,-7,29,-8,23,-4,30,-9,31,-10,32,33,-4,34,-11,-12,-13,35,36,-4,37,-14,-15,-16,-17,33,-4,38,40,-18,41,42,-19,43,44,-20,-21,45,-22,-23,-24,-25,-26,46,47,48,49,50,51,-27,-28,-29,-30,52,-22,53,54,55,56,4,57,58,59,60,61,62,-31,44,63,64,65,66,-32,44,67,66,-32,68,69,-33,70,71,72,73,74,75,76,77,66,-32,78,79,80,81,82,54,66,-32,83,84,76,85,86,76,87,88,-34,89,73,90,91, ...   [numeric list]
+
+### j\LN3c.java (4 strings)
+  -1,3,-2,-3,4,5,-4,6,-5,-6,8,9,10,-7,12,-8,-9,-10,-11,3,-2,15,16,-3,-12,18,-13,19,-13   [numeric list]
+  -1,3,78,-2,1409,1410,-3,1411,52,-4,-4,19,19,-5,44,1412,-6,1413,22,-7,-4,39,19,-8,22,-9,39,-10,22,-11,-12,32,-13,65,1414,-14,44,45,-15,1413,22,-16,-17,1189,1190,22,-18,-4,-19,29,-11,19,-20,-21,71,-22,-23,-24,-25,-26,72,73,72,284,285,75,1415,1416,-27,-28,-29,-30,78,79,-22,442,194,18,18,144,84,289,18,81,277,86,-31,1417,1418,1419,1420,1421,91,-32,19,139,1422,-32,199,1423,121,91,-33,1424,1425,1426,1427 ...   [numeric list]
+  -1,86,-2,-3,-4,86,-5,3,-6,3,-7,610,1530,-8,-9,1531,-10,16,-11,4,4,1385,-12,6,-13,-14,1532,22,119,9,10,-15,4,10,-16,-17,-18,-19,6,270,1533,16,-13,-20,19,-21,18,-21,-19,-19   [numeric list]
+  -1,21,19,-2,22,24,-3,25,-4,26,27,-5,28,28,-6,29,-7,-8,-9,22,-10,31,32,28,-11,33,34,-8,-12,35,36,28,-13,38,-14,19,-15,29,-16,-8,39,19,19,-17,29,-10,41,-18,42,43,-19,44,45,-20,46,47,-21,-18,48,29,-22,28,-23,22,-10,49,-24,50,51,22,52,-8,19,-25,44,36,-8,-26,22,-21,-27,53,-28,-29,54,29,-10,55,56,-8,57,-30,33,19,19,-31,44,58,-32,50,51,22,-5,-8,-8,-33,22,-34,50,50,-35,60,-10,61,62,19,63,-36,50,64,-37,65, ...   [numeric list]
+
+### j\N8Nb.java (4 strings)
+  -1,3,-2,-3,4,5,-4,6,-5,-6,8,9,10,12,-7,4,12,-8,-9,-10,-11,6,15,16,-5,-6,17,18,12,-7,4,12,-12,-13,-14,-11,3,-2,15,-15,19,-3,-16,21,-17,22,-17,-18,21,-19,22,-19   [numeric list]
+  -1,22,-2,25,26,27,29,-3,30,31,32,33,34,-4,35,32,-5,21,-6,26,-7,-8,36,37,32,-9,39,21,21,21,-10,40,-11,41,21,-12,32,42,-3,30,31,26,-13,21,21,-14,32,-15,-16,43,-9,44,-17,45,46,47,-11,-11,48,-18,49,50,-19,32,-20,21,-21,32,-22,21,-23,26,-9,52,-24,53,54,-11,-25,55,56,-11,57,-26,26,-27,-28,58,26,-29,-30,35,26,-9,59,-8,36,37,60,-31,61,62,-32,45,37,26,-33,-11,-25,26,-34,41,-35,32,-9,63,-36,45,46,64,-37,30, ...   [numeric list]
+  -1,3,82,-2,1414,-3,1415,-4,1416,1417,-5,45,1418,1419,-3,57,-6,32,-7,-8,43,-9,-10,1420,-11,-12,22,21,21,-13,1421,27,1422,21,-14,26,1423,-15,45,1418,-16,-17,1424,-18,-19,30,31,26,-11,21,-20,-21,15,21,-22,-23,-24,-25,-26,74,575,77,78,79,80,81,-27,-28,-29,-30,1425,-22,166,85,213,191,151,22,88,389,92,-31,21,1426,1427,1428,1429,21,99,-32,1430,22,99,-32,160,1431,102,99,-33,1432,1433,1434,1435,1436,1437,3 ...   [numeric list]
+  -1,92,-2,-3,-4,92,-5,3,-6,3,-7,15,15,3,15,-8,-9,1544,-10,19,-11,1387,12,19,-12,6,-13,-14,1545,9,1546,-15,4,12,-16,-17,-18,-18   [numeric list]
+
+### j\Nec6.java (1 strings)
+  {"alarm_silent":false,"alarm_login":true,"alarm_trading":true,"alarm_watch_order":true,"alarm_staking":true,"alarm_deposit_and_withdrawal":true,"screen_lock_on":false,"screen_lock_show_asset":true,"screen_lock_show_coin_held":true,"screen_exchange_show_asset":true,"screen_exchange_show_coin_held":true,"app_lock_on":false,"email_acceptance":false,"margin_reservation":false,"thirdparty_confirmation" ...
+
+### j\Svnj.java (35 strings)
+  android.telephony.cdma.CdmaCellLocation
+  convertQuartSecToDecDegrees
+  java.lang.Integer
+  valueOf
+  java.lang.Long
+  TYPE
+  java.lang.Long
+  valueOf
+  java.lang.Object
+  java.lang.reflect.Constructor
+  newInstance
+  [Ljava.lang.Object;
+  java.lang.reflect.AccessibleObject
+  setAccessible
+  java.lang.Throwable
+  getCause
+  android.view.View$MeasureSpec
+  getSize
+  android.view.KeyEvent
+  getModifierMetaStateMask
+  java.lang.String
+  split
+  java.lang.String
+  java.lang.Integer
+  valueOf
+  java.lang.String
+  java.lang.Integer
+  intValue
+  java.lang.reflect.Method
+  invoke
+  java.lang.Object
+  [Ljava.lang.Object;
+  java.lang.Object
+  java.lang.Integer
+  TYPE
+
+### j\W0Nh.java (4 strings)
+  -1,3,-2,-3,4,4,5,-4,6,-5,-6,8,9,10,-7,4,10,-8,-9,-10,-10,-11,13,14,9,10,-12,16,-13,-14,-15,-16,3,-2,18,-17,19,-3,-18,21,-19,22,-19   [numeric list]
+  -1,-2,25,-3,28,29,-4,30,-5,31,-6,-7,29,-4,32,-8,31,33,33,-9,35,36,-4,37,-10,38,-6,-11,29,-4,39,-12,40,-6,-6,33,-13,29,-4,41,-14,42,43,44,-15,28,45,-4,46,47,-16,48,49,-17,50,-18,-19,18,33,-20,-21,-22,-23,-24,51,52,53,54,55,56,57,-25,-26,-27,-28,58,-20,59,60,61,62,63,64,65,61,66,67,-29,33,68,69,70,71,72,-30,33,73,74,75,-30,76,77,78,79,80,19,80,81,82,83,75,-30,84,85,82,86,-30,84,87,88,89,-31,90,78,91 ...   [numeric list]
+  -1,3,189,-2,48,-3,1423,-4,44,1424,-5,-6,-7,31,-8,33,-9,29,-5,33,-10,-11,18,33,-12,-13,-14,-15,-16,405,245,246,289,290,1425,1426,-17,-18,-19,-20,189,251,-12,232,124,151,220,59,65,61,59,125,-21,33,1427,1428,1429,1430,86,-22,1431,83,75,-22,33,73,1432,-23,1433,1434,1435,1436,1437,1438,1439,1440,33,75,-22,138,139,1441,1442,75,-22,138,33,101,1443,671,1444,1445,1446,-24,1447,1448,1449,1450,29,93,468,93,9 ...   [numeric list]
+  -1,1544,-2,1545,-3,1546,-4,45,-5,-6,-7,31,1547,-8,45,-5,33,-9,-10,18,33,-11,-12,-13,-14,-15,405,1548,290,1549,1550,-16,-17,-18,-19,250,251,-11,59,33,122,61,59,517,63,379,122,64,252,-20,33,1551,1459,1552,1553,33,75,-21,1554,72,-21,1554,384,-22,1555,1435,1556,1496,1557,1558,82,33,75,-21,84,140,1559,1560,83,75,-21,138,33,101,140,1559,1561,1562,1563,-23,1564,1565,1566,315,185,93,96,187,98,82,127,-21,1 ...   [numeric list]
+
+### j\ZMxD.java (4 strings)
+  -1,3,-2,-3,4,5,-4,6,-5,-6,8,9,-7,12,-8,-9,-10,-10,-11,13,9,-12,12,-13,-14,-15,-15   [numeric list]
+  -1,1389,-2,1390,16,-3,20,24,-4,30,-5,-6,23,23,-7,17,-8,1391,24,24,-9,18,-5,24,-10,-11,23,24,-12,-13,-14,-15,-16,38,39,264,265,1392,45,-17,-18,-19,-20,185,-12,48,53,163,116,186,281,56,-21,1393,1394,1395,63,-22,24,1396,63,-22,24,1397,63,-23,1398,1399,1400,1401,1402,1403,1404,364,63,-22,75,76,1405,1406,63,-22,175,177,1407,110,1405,1408,1409,-24,1410,1411,1412,286,374,181,87,297,223,637,63,-22,78,24,1 ...   [numeric list]
+  -1,56,-2,-3,-4,56,-5,3,-6,3,-7,16,1503,-8,-9,62,23,-10,55,-11,179,179,5,-12,6,-13,-14,1504,30,1499,-15,12,-16,-17,-18,-19,6,1505,55,-13,-20,1506,-21,1507,-21   [numeric list]
+  -1,16,-2,17,-3,-4,18,-5,19,16,-6,20,-7,21,18,-5,22,23,-8,20,24,-9,26,27,-5,28,23,23,-10,20,24,-9,26,29,30,-5,31,-11,20,24,-12,30,-5,32,23,23,-13,17,-14,26,29,30,-5,33,35,-15,36,-16,37,-17,-18,23,24,-19,-20,-21,-22,-23,38,39,40,41,42,43,44,45,-24,-25,-26,-27,46,47,-19,48,49,50,51,52,52,53,54,50,51,55,51,56,-28,57,58,59,60,61,62,63,-29,64,65,-29,24,66,67,-30,68,69,70,71,72,73,74,62,63,-29,75,76,72,7 ...   [numeric list]
+
+### j\ZXbW.java (51 strings)
+  java.nio.IntBuffer
+  java.nio.IntBuffer
+  get
+  java.lang.Integer
+  capacity
+  android.content.Context
+  android.content.Context
+  getPackageInfo
+  android.content.pm.Signature
+  toByteArray
+  getPackageInfo
+  android.content.Context
+  android.content.Context
+  getModifiers
+  getModifiers
+  getReturnType
+  getParameterTypes
+  capacity
+  MD5
+  android.content.pm.PackageInfo
+  android.content.pm.Signature
+  toByteArray
+  digest
+  java.nio.IntBuffer
+  get
+  java.lang.Integer
+  getMessage
+  getCause
+  Unexpected error fetching stack trace information: (
+  ): 
+  getMessage
+  CREATOR
+  $
+  java.lang.reflect.Method
+  getInstance
+  java.nio.ByteBuffer
+  java.nio.IntBuffer
+  load
+  java.util.Calendar
+  java.util.Calendar
+  setTime
+  java.util.Calendar
+  java.util.Calendar
+  java.security.spec.ECGenParameterSpec
+  java.security.KeyPairGenerator
+  getCertificateChain
+  java.security.cert.CertificateFactory
+  java.security.cert.Certificate
+  getEncoded
+  java.security.cert.CertificateFactory
+  generateCertificate
+
+### j\a44v.java (102 strings)
+  /dev/goldfish_address_space
+  912:87-6
+  bv{l,"
+  TGHENS
+  ro.product.brand
+  ro.secure
+  ro.build.product
+  full_x86
+  ro.build.fingerprint
+  /etc/sim.prop
+  generic/sdk/generic
+  generic_x86/sdk_x86/generic_x86
+  generic/google_sdk/generic
+  generic/vbox86p/vbox86p
+  google/sdk_gphone_x86/generic_x86
+  /sdcard/RFMoveData
+  ro.bootloader
+  ro.bootimage.build.fingerprint
+  Android-x86
+  ro.build.display.id
+  test-
+  init.svc.qemu-props
+  qemu.hw.mainkeys
+  qemu.sf.fake_camera
+  qemu.sf.lcd_density
+  ro.kernel.android.qemud
+  /data/.cpuinfo
+  ro.boot.qemu.avd_name
+  ro.odm.build.fingerprint
+  ro.product.build.fingerprint
+  ro.system.build.fingerprint
+  ro.system_ext.build.fingerprint
+  ro.vendor.build.fingerprint
+  ro.boot.redroid_net_dns1
+  ro.vendor_dlkm.build.fingerprint
+  /dev/socket/baseband_genyd
+  /dev/socket/genyd
+  /sys/qemu_trace
+  /system/lib/libc_malloc_debug_qemu.so
+  /dev/bst_gps
+  /dev/bst_time
+  /dev/socket/bstfolderd
+  /system/lib/libbstfolder_jni.so
+  ro.boot.redroid_net_dns2
+  {01"{6' 5771
+  /dev/bstorie
+  /dev/bst_ime
+  /data/downloads/.xb/bstk
+  /mnt/windows/BstSharedFolder
+  /proc/ioports
+  -{{='
+  /proc/self/maps
+  gralloc.goldfish.so
+  libGLES_bst.so
+  /etc/media_codecs.xml
+  /system/lib/libnb.so
+  bluestacks
+  /etc/mounts
+  /data/downloads/.dp/apps.xml
+  /proc/cpuinfo
+  qYZRP_E^
+  /data/misc/profiles/cur/0/com.microvirt.memuime
+  =6810'
+  /system/bin/nemuVM-nemu-control
+  /system/bin/nemuVM-prop
+  /system/lib/libnemuVMprop.so
+  ro.build.host
+  nease.net
+  /proc/filesystems
+  92:"$1
+  ro.product.manufacturer
+  .,'0
+  persist.sys.bd.debug.gpu.fake_gpu_renderer
+  persist.sys.bd.debug.gpu.fake_gpu_vendor
+  persist.sys.bd.debug.ro.cqi
+  persist.sys.bd.debug.ro.lac
+  /dev/goldfish_sync
+  persist.sys.bd.debug.ro.mcc
+  persist.sys.bd.debug.ro.mnc
+  K_REN[
+  /proc/modules
+  VBOXGUEST
+  /system/framework/windows-system_server.jar
+  /vendor/lib64/hw/audio.primary.windows.so
+  /sys/module/goldfish_battery
+  /vendor/lib64/hw/hwcomposer.windows.so
+  /system/lib64/cloud_aidl_interface-cpp.so
+  /etc/init/init.cloudservice.rc
+  gENYMOTION
+  UNKNOWN
+  ENTIKOSK
+  ro.product.device
+  generic
+  generic_x86
+  generic_x86_64
+  ro.product.model
+  emulator
+  App Runtime for Chrome
+  Android SDK built for x86
+  Android SDK built for x86_64
+  /etc/dg.prop
+  ro.hardware
+
+### j\cQeW.java (4 strings)
+  -1,1,-2,-3,4,4,5,-4,6,-5,-6,8,9,10,-7,13,-8,-9,-10,-10,-6,14,15,16,-7,4,16,-11,-12,-13,-13,-14,-14   [numeric list]
+  -1,1,69,-2,1418,-3,1419,21,8,-4,-4,953,-5,1420,-6,30,9,20,-7,-8,-9,1416,-4,1421,20,-10,1422,-4,20,-11,21,1423,-12,1424,-13,-8,20,-14,-15,299,-16,-17,-18,-19,-20,392,1425,145,1426,1427,271,-21,-22,-23,-24,205,-16,71,362,154,458,74,153,33,154,155,1428,-25,1429,1430,1431,1432,93,-26,158,1433,192,-26,1434,75,82,-27,1435,1436,1437,1438,1439,1440,1441,389,82,-26,94,20,170,1442,1443,98,192,-26,251,1444,1 ...   [numeric list]
+  -1,78,-2,-3,-4,78,-5,1,-6,1,-7,61,1548,-8,-9,75,61,-10,77,-11,4,4,5,-12,6,-13,-14,1549,10,-15,13,-16,-17,-18,-19,6,61,1550,-13,-20,1551,-21,1552,-21   [numeric list]
+  -1,19,20,-2,21,22,20,-3,9,23,20,-4,24,25,20,-5,-6,27,28,-7,-7,20,-8,29,-9,30,31,-10,32,33,-11,-6,34,36,-12,37,36,-13,38,-14,39,33,-15,-6,40,41,-16,30,42,-17,41,43,21,44,-7,-18,21,33,-19,-6,45,-13,46,47,20,-20,21,48,-21,50,20,-22,-6,51,52,20,-23,53,54,20,-23,55,56,53,-24,55,9,20,-25,-6,58,-26,59,-27,60,20,-28,-29,61,20,-30,-31,-32,-33,-34,62,63,64,65,66,67,-35,-36,-37,-38,69,70,-30,71,20,72,73,71,4 ...   [numeric list]
+
+### j\cTe.java (4 strings)
+  -1,1,-2,-3,4,5,6,-4,7,-5,-6,9,10,11,-7,5,-8,-9,-10,-10,-6,14,10,11,-7,4,11,-11,-12,-13,-14,7,16,17,6,-5,-15,19,-16,20,-16   [numeric list]
+  -1,-2,23,-3,24,25,-4,26,-5,-6,-7,-8,25,-4,27,-9,-10,-7,-11,28,-4,29,-12,30,32,-13,28,-4,33,-14,34,-15,35,28,-4,36,-16,37,-7,-11,28,-4,38,-17,40,-18,41,42,-19,-20,43,-21,-22,-23,-24,-25,44,45,46,47,49,-26,-27,-28,-29,50,51,-21,52,53,54,55,56,57,58,52,59,-30,42,60,61,62,63,64,-31,65,62,42,64,-31,66,67,68,69,6,70,71,64,-31,72,73,74,42,64,-31,75,42,76,77,78,-32,79,80,81,28,28,80,82,83,84,85,86,87,-31, ...   [numeric list]
+  -1,1355,-2,1356,-3,1357,-4,1354,1358,-5,-6,-7,-8,-9,1136,1144,25,-5,42,-10,-11,16,42,-12,-13,-14,-15,-16,217,218,1359,1360,49,-17,-18,-19,-20,1361,-12,158,108,58,52,63,63,110,111,55,374,188,-21,1362,1363,1364,1365,1366,64,-22,65,1367,63,64,-22,65,1367,51,64,-23,1368,1369,1370,1371,1372,6,1373,279,64,-22,195,1374,1375,64,-22,195,76,1376,1000,1377,1378,-24,1379,80,1380,1381,126,82,132,128,84,129,130 ...   [numeric list]
+  -1,1479,-2,1480,-3,1357,42,-4,25,-5,-6,-7,-8,-9,1481,25,-5,42,-10,-11,16,42,-12,-13,-14,-15,-16,217,1013,1482,1483,1484,49,-17,-18,-19,-20,286,-12,91,55,56,373,108,206,63,108,58,305,52,225,-21,42,1485,1486,42,64,-22,1487,63,64,-22,42,104,1488,51,64,-23,1489,1490,1491,1410,1371,1492,1493,1381,279,64,-22,72,147,1494,71,64,-22,195,1495,1496,74,58,1497,1498,-24,1499,80,1500,1422,28,28,365,132,130,175, ...   [numeric list]
+
+### j\dPwa_1.java (9 strings)
+  -1,1,2,3,2,4,5,6,2,7,8,9,-2,-3,-4,14,-5,15,-6,16,17,8,18,19,-7,-8,-9,14,-10,21,-11,22,-12,-13,24,24,25,26,-14,27,-15,29,26,-16,24,30,26,-17,-18,32,19,33,34,36,-19,30,-20,-21,-22,-22,-23,38,39,40,8,41,26,42,43,26,44,45,46,47,48,3,49,50,46,51,52,25,-24,30,-25,-26,-27,-27,-23,53,54,2,55,8,5,42,56,57,58,19,59,60,45,61,62,36,-24,30,-28,-29,-30,-31,14,-10,21,63,-32,26,-11,-18,64,51,3,49,50,62,52,25,-19, ...   [numeric list]
+  -1,14,109,-2,-3,-4,50,-5,109,-6,-7,-8,-9,75,-10,75,-11,14,-12,109,-12,116,-13,-14,-15,75,-16,50,-17,91,25,26,-18,27,-19,27,-19,27,-19,27,-19,27,-19,109,-20,15,14,-21,109,-21,-22,-23,-24,-25,-26,118,51,7,40,8,5,119,120,121,50,96,41,26,8,46,122,19,33,123,25,-27,24,25,-28,-29,-30,-30,-31,124,125,26,95,126,127,128,129,130,131,52,25,-32,30,-33,-34,-35,-36,27,132,108,26,-19,-26,133,36,-27,24,25,-37,-38, ...   [numeric list]
+  -1,14,-2,-3,24,24,77,-4,27,-5,-6,164,165,146,2,7,8,137,26,81,7,166,167,5,42,148,168,25,-7,30,-8,-9,-10,-10,-6,169,148,88,-7,30,-11,-12,-13,-14,14,-2,170,26,-3,-15,75,-16,50,-16,-14,-14   [numeric list]
+  -1,14,-2,-3,29,26,-4,27,-5,-6,171,172,55,125,26,119,49,50,173,50,96,41,174,62,52,25,-7,30,-8,-9,-10,-11,27,63,-12,26,-5,-6,175,7,176,19,41,147,8,19,42,177,178,104,114,179,51,52,25,-7,30,-13,-14,-15,-11,14,-2,63,-12,26,-3,-16,180,-17,181,-17,-18,182,-19,169,-19,-11,-11   [numeric list]
+  -1,24,24,77,-2,27,-3,14,-4,-5,183,14,-6,-7,-8,2,8,69,67,26,114,85,51,39,84,26,184,-9,-10,185,186,39,45,187,104,19,50,188,85,94,145,50,155,52,25,-11,24,25,-12,-13,-14,-14,-10,171,85,189,3,19,129,3,19,42,41,26,190,50,191,85,19,41,26,85,192,52,25,-11,24,25,-15,-16,-17,-17,-18,193,194,105,8,18,106,96,79,7,45,184,88,-19,24,25,-20,-21,-22,-22,-23,-23   [numeric list]
+  -1,91,25,26,-2,27,-3,14,-4,195,-5,196,-6,-7,-8,197,198,-9,26,199,-10,-11,-12,26,200,-13,26,199,-14,-15,-12,201,-16,-17,-18,202,194,19,203,69,7,128,5,81,7,8,19,204,42,205,26,206,88,-19,30,-20,-21,-22,-23,27,207,208,209,-3,-18,210,7,8,56,81,3,139,41,26,2,7,211,154,155,52,25,-19,30,-24,-25,-26,-23,-15,-12,201,-16,63,-27,26,-17,-18,212,2,57,8,9,5,213,41,26,19,214,8,81,26,46,50,101,25,-19,24,25,-28,-29 ...   [numeric list]
+  -1,14,-2,-3,24,24,77,-4,27,-5,-6,78,79,80,8,56,81,7,8,19,82,83,7,84,26,46,50,61,2,85,8,41,26,86,87,88,-7,30,-8,-9,-10,-11,14,-2,63,-12,26,-3,-13,89,-14,90,-14,-11,-11   [numeric list]
+  -1,14,-2,-3,91,77,-4,27,-5,-6,93,94,41,26,95,96,5,97,7,8,41,98,19,99,50,96,100,101,25,-7,24,25,-8,-9,-10,-10,-6,102,103,97,3,33,19,104,105,8,8,26,106,96,51,7,45,61,46,51,52,25,-7,30,-11,-12,-13,-14,14,-2,107,108,26,-3,-15,50,-16,75,-16,-14,-14   [numeric list]
+  -1,109,-2,-3,109,110,-4,-5,24,111,-6,27,-7,-8,112,113,26,85,114,34,52,25,-9,24,25,-10,-11,-12,-12,-13,-13   [numeric list]
+
+### j\eaN7.java (43 strings)
+  java.lang.Object
+  java.lang.Integer
+  TYPE
+  android.view.View
+  getDefaultSize
+  android.util.TypedValue
+  complexToFloat
+  android.view.ViewConfiguration
+  getMaximumDrawingCacheSize
+  java.lang.Integer
+  valueOf
+  java.lang.Long
+  TYPE
+  java.lang.Long
+  valueOf
+  java.lang.Object
+  java.lang.reflect.Constructor
+  newInstance
+  [Ljava.lang.Object;
+  java.lang.reflect.AccessibleObject
+  setAccessible
+  java.lang.Throwable
+  getCause
+  android.os.SystemClock
+  elapsedRealtime
+  android.graphics.drawable.Drawable
+  resolveOpacity
+  android.graphics.ImageFormat
+  getBitsPerPixel
+  android.view.ViewConfiguration
+  getMaximumFlingVelocity
+  java.lang.String
+  split
+  java.lang.String
+  java.lang.Integer
+  valueOf
+  java.lang.String
+  java.lang.Integer
+  intValue
+  java.lang.reflect.Method
+  invoke
+  java.lang.Object
+  [Ljava.lang.Object;
+
+### j\f7gE.java (102 strings)
+  /dev/goldfish_address_space
+  912:87-6
+  bv{l,"
+  TGHENS
+  ro.product.brand
+  ro.secure
+  ro.build.product
+  full_x86
+  ro.build.fingerprint
+  /etc/sim.prop
+  generic/sdk/generic
+  generic_x86/sdk_x86/generic_x86
+  generic/google_sdk/generic
+  generic/vbox86p/vbox86p
+  google/sdk_gphone_x86/generic_x86
+  /sdcard/RFMoveData
+  ro.bootloader
+  ro.bootimage.build.fingerprint
+  Android-x86
+  ro.build.display.id
+  test-
+  init.svc.qemu-props
+  qemu.hw.mainkeys
+  qemu.sf.fake_camera
+  qemu.sf.lcd_density
+  ro.kernel.android.qemud
+  /data/.cpuinfo
+  ro.boot.qemu.avd_name
+  ro.odm.build.fingerprint
+  ro.product.build.fingerprint
+  ro.system.build.fingerprint
+  ro.system_ext.build.fingerprint
+  ro.vendor.build.fingerprint
+  ro.boot.redroid_net_dns1
+  ro.vendor_dlkm.build.fingerprint
+  /dev/socket/baseband_genyd
+  /dev/socket/genyd
+  /sys/qemu_trace
+  /system/lib/libc_malloc_debug_qemu.so
+  /dev/bst_gps
+  /dev/bst_time
+  /dev/socket/bstfolderd
+  /system/lib/libbstfolder_jni.so
+  ro.boot.redroid_net_dns2
+  {01"{6' 5771
+  /dev/bstorie
+  /dev/bst_ime
+  /data/downloads/.xb/bstk
+  /mnt/windows/BstSharedFolder
+  /proc/ioports
+  -{{='
+  /proc/self/maps
+  gralloc.goldfish.so
+  libGLES_bst.so
+  /etc/media_codecs.xml
+  /system/lib/libnb.so
+  bluestacks
+  /etc/mounts
+  /data/downloads/.dp/apps.xml
+  /proc/cpuinfo
+  qYZRP_E^
+  /data/misc/profiles/cur/0/com.microvirt.memuime
+  =6810'
+  /system/bin/nemuVM-nemu-control
+  /system/bin/nemuVM-prop
+  /system/lib/libnemuVMprop.so
+  ro.build.host
+  nease.net
+  /proc/filesystems
+  92:"$1
+  ro.product.manufacturer
+  .,'0
+  persist.sys.bd.debug.gpu.fake_gpu_renderer
+  persist.sys.bd.debug.gpu.fake_gpu_vendor
+  persist.sys.bd.debug.ro.cqi
+  persist.sys.bd.debug.ro.lac
+  /dev/goldfish_sync
+  persist.sys.bd.debug.ro.mcc
+  persist.sys.bd.debug.ro.mnc
+  K_REN[
+  /proc/modules
+  VBOXGUEST
+  /system/framework/windows-system_server.jar
+  /vendor/lib64/hw/audio.primary.windows.so
+  /sys/module/goldfish_battery
+  /vendor/lib64/hw/hwcomposer.windows.so
+  /system/lib64/cloud_aidl_interface-cpp.so
+  /etc/init/init.cloudservice.rc
+  gENYMOTION
+  UNKNOWN
+  ENTIKOSK
+  ro.product.device
+  generic
+  generic_x86
+  generic_x86_64
+  ro.product.model
+  EMULATOR
+  App Runtime for Chrome
+  Android SDK built for x86
+  Android SDK built for x86_64
+  /etc/dg.prop
+  ro.hardware
+
+### j\fQ1o.java (102 strings)
+  /dev/goldfish_address_space
+  912:87-6
+  bv{l,"
+  TGHENS
+  ro.product.brand
+  ro.secure
+  ro.build.product
+  full_x86
+  ro.build.fingerprint
+  /etc/sim.prop
+  generic/sdk/generic
+  generic_x86/sdk_x86/generic_x86
+  generic/google_sdk/generic
+  generic/vbox86p/vbox86p
+  google/sdk_gphone_x86/generic_x86
+  /sdcard/RFMoveData
+  ro.bootloader
+  ro.bootimage.build.fingerprint
+  Android-x86
+  ro.build.display.id
+  test-
+  init.svc.qemu-props
+  qemu.hw.mainkeys
+  qemu.sf.fake_camera
+  qemu.sf.lcd_density
+  ro.kernel.android.qemud
+  /data/.cpuinfo
+  ro.boot.qemu.avd_name
+  ro.odm.build.fingerprint
+  ro.product.build.fingerprint
+  ro.system.build.fingerprint
+  ro.system_ext.build.fingerprint
+  ro.vendor.build.fingerprint
+  ro.boot.redroid_net_dns1
+  ro.vendor_dlkm.build.fingerprint
+  /dev/socket/baseband_genyd
+  /dev/socket/genyd
+  /sys/qemu_trace
+  /system/lib/libc_malloc_debug_qemu.so
+  /dev/bst_gps
+  /dev/bst_time
+  /dev/socket/bstfolderd
+  /system/lib/libbstfolder_jni.so
+  ro.boot.redroid_net_dns2
+  {01"{6' 5771
+  /dev/bstorie
+  /dev/bst_ime
+  /data/downloads/.xb/bstk
+  /mnt/windows/BstSharedFolder
+  /proc/ioports
+  -{{='
+  /proc/self/maps
+  gralloc.goldfish.so
+  libGLES_bst.so
+  /etc/media_codecs.xml
+  /system/lib/libnb.so
+  bluestacks
+  /etc/mounts
+  /data/downloads/.dp/apps.xml
+  /proc/cpuinfo
+  qYZRP_E^
+  /data/misc/profiles/cur/0/com.microvirt.memuime
+  =6810'
+  /system/bin/nemuVM-nemu-control
+  /system/bin/nemuVM-prop
+  /system/lib/libnemuVMprop.so
+  ro.build.host
+  nease.net
+  /proc/filesystems
+  92:"$1
+  ro.product.manufacturer
+  .,'0
+  persist.sys.bd.debug.gpu.fake_gpu_renderer
+  persist.sys.bd.debug.gpu.fake_gpu_vendor
+  persist.sys.bd.debug.ro.cqi
+  persist.sys.bd.debug.ro.lac
+  /dev/goldfish_sync
+  persist.sys.bd.debug.ro.mcc
+  persist.sys.bd.debug.ro.mnc
+  K_REN[
+  /proc/modules
+  VBOXGUEST
+  /system/framework/windows-system_server.jar
+  /vendor/lib64/hw/audio.primary.windows.so
+  /sys/module/goldfish_battery
+  /vendor/lib64/hw/hwcomposer.windows.so
+  /system/lib64/cloud_aidl_interface-cpp.so
+  /etc/init/init.cloudservice.rc
+  gENYMOTION
+  UNKNOWN
+  ENTIKOSK
+  ro.product.device
+  generic
+  generic_x86
+  generic_x86_64
+  ro.product.model
+  emulator
+  App Runtime for Chrome
+  Android SDK built for x86
+  Android SDK built for x86_64
+  /etc/dg.prop
+  ro.hardware
+
+### j\gfqX.java (56 strings)
+  CLOSED_ADS_BANNER_KEYS
+  KEY_NOTIFICATION_TOOLTIP_SHOWN
+  BIOMETRIC_RECOMMEND_VIEWED_TODAY
+  PUSH_TOKEN_TAG_KEY
+  pocket_list_cache
+  wallet_phishing_bottom_sheet_key
+  wallet_phishing_bottom_sheet_timestamp
+  KEY_KYC_WORKPLACE_LOCAL_DATE
+  sub_account_cleanup_seen_date
+  EVENT_DIALOG_UUID
+  EVENT_DIALOG_TIMESTAMP
+  KEY_MAIN_DIALOG_LAST_SHOWN_DATE
+  selected_pocket_uuid
+  member_restrict_notice_seen_date
+  PIN_INCORRECT_COUNT_LIMITED
+  TRADING_POPUP_DATETIME
+  ASK_BID_ORDER_AVAILABLE_SIZE_PERCENTAGE
+  ASK_BID_ORDER_INPUT_AVAILABLE_TYPE
+  KEY_MAIN_POCKET_UUID
+  ASK_BID_ORDER_SELECTOR_TYPE
+  CONVERSION_UNIT
+  timestamp_checksum
+  daily_report_banner_closed_time
+  EXCHANGE_MY_TAB_INFO_DIALOG_SHOWN
+  exchange_tabs
+  KEY_FIREBASE_TOPIC_MIGRATION
+  HOLDING_HIDE_LOW_BALANCE
+  HOLDING_SUMMARY_CHART_EXPANDED
+  ORDER_BID_TRANSACTION
+  HOLDINGS_INFO_DIALOG_SHOWN
+  KEYPAD_ORDERBOOK_TYPE
+  fcm_token_upload_timestamp
+  LAST_MASTER_NONCE
+  more_service_red_dot_clicked_map
+  KEY_NOTIFICATION_LAST_SEEN_DATE
+  ORDERBOOK_COUNT
+  PIN_INCORRECT_COUNT
+  PIN_INCORRECT_MAX_THRESHOLD
+  ORDER_ASK_TRANSACTION
+  recent_searched_coin_list
+  ASK_BID_ORDER_TOTAL_PRICE
+  TODAY_QUOTATION_VOL_TYPE
+  TRANSACTION_INFO_IN_ORDER_TAB
+  INVESTMENT_ASSETS_UNKNOWN_WHITE_LIST
+  key_wallet_main_filter_type
+  KEY_PUSH_RECEIVED
+  CHART_USING_TIMEZONE_UTC
+  ORDERTYPE_BID
+  mask_all_balances
+  KEY_CHART_ORDER_OPEN
+  COIN_INSTANT_ORDER_TOOLTIP_SHOWN
+  NEVER_SEE_AGAIN_BIOMETRIC_RECOMMEND
+  NOTICE_UUID
+  ORDERTYPE_ASK
+  NOTICE_TIMESTAMP
+  KEY_NOTIFICATION_IS_COLLECTING
+
+### j\hkPa.java (4 strings)
+  -1,1,-2,-3,4,5,-4,6,-5,-6,8,9,11,-7,12,-8,-9,-10,-11,6,8,15,5,-5,-6,16,17,-7,12,-12,-13,-14,-14,-15,19,-16,20,-16   [numeric list]
+  -1,22,22,-2,24,20,-3,26,27,-4,28,-5,24,20,-3,29,30,31,-4,32,22,22,-6,24,33,-7,35,-4,36,37,-8,24,-9,38,39,-4,40,37,-10,41,-11,-12,27,-4,42,22,-13,44,-14,45,46,27,-4,47,1,48,-15,49,-16,50,-17,-18,51,-19,-20,-21,-22,-23,52,53,52,54,55,56,57,58,46,-24,-25,-26,-27,60,61,-19,62,19,63,64,65,66,67,68,69,70,-28,71,72,73,74,-29,20,75,76,-29,20,75,77,78,79,80,-30,81,82,83,84,5,85,86,-29,87,20,88,89,90,91,92, ...   [numeric list]
+  -1,1,60,-2,1405,-3,24,-4,29,1406,-5,-6,37,-7,24,-8,-8,20,-9,31,-5,20,-10,-11,51,-12,-13,-14,-15,-16,52,1407,389,1408,1409,46,-17,-18,-19,-20,1410,-12,146,65,66,125,19,63,69,127,195,66,229,111,-21,20,1411,1412,1413,1414,80,-22,20,75,1415,150,-22,141,1416,80,-23,1417,1418,1419,1420,1421,1422,1423,1424,1425,20,80,-22,87,205,89,1424,1426,150,-22,170,1427,1428,119,120,1429,1430,1431,-24,1432,1433,1434, ...   [numeric list]
+  -1,1513,-2,1514,22,-3,24,-4,38,1207,27,-5,-6,22,22,-7,24,20,-8,1516,1517,-5,20,-9,-10,51,-11,-12,-13,-14,-15,495,496,133,1518,1519,1520,46,-16,-17,-18,-19,268,61,-11,69,462,66,69,19,19,173,228,66,229,301,-20,20,1521,1446,1522,1412,1523,20,80,-21,20,75,1524,150,-21,20,1525,119,80,-22,1450,1526,1418,1527,1528,1529,1530,1531,80,-21,87,20,104,1532,404,80,-21,170,88,1533,1534,531,1535,1536,-23,1419,153 ...   [numeric list]
+
+### j\lyNW.java (4 strings)
+  -1,1,-2,-3,4,5,-4,6,-5,-6,8,9,10,-7,4,10,-8,-9,-10,-11,1,-2,14,15,-3,-12,17,-13,18,-13   [numeric list]
+  -1,1394,-2,41,-3,21,-4,1395,-5,23,-6,-7,-8,26,-4,18,-9,23,-6,18,-10,-11,44,18,-12,-13,-14,-15,-16,45,268,615,1396,1397,1398,270,-17,-18,-19,-20,53,54,-12,108,17,169,109,57,332,109,57,4,17,140,77,57,61,-21,1399,1400,1401,18,79,-22,18,132,1402,79,-22,1403,116,79,-23,1404,1405,1406,1407,1408,1409,1410,425,79,-22,80,226,1411,155,-22,84,1412,1413,109,1414,1415,-24,1416,1417,1418,1419,198,464,95,98,99,2 ...   [numeric list]
+  -1,61,-2,-3,-4,61,-5,1,-6,1,-7,44,44,1,44,-8,-9,116,44,-10,77,-11,4,4,1361,-12,6,-13,-14,1517,198,99,1284,10,-15,4,10,-16,-17,-18,-18   [numeric list]
+  -1,-2,21,-3,22,-4,23,-5,24,-6,26,-7,27,-5,28,-8,29,18,-9,23,-5,30,-10,29,-11,29,31,-5,32,-12,-13,33,-14,23,-5,34,-15,36,-16,37,-5,38,40,-17,41,42,-18,43,-19,-20,44,18,-21,-22,-23,-24,-25,45,46,45,47,48,49,50,51,-26,-27,-28,-29,53,54,-21,55,56,57,58,59,56,60,61,-30,18,62,63,64,65,66,-31,18,67,68,-31,69,70,-32,71,72,73,74,75,76,77,76,78,79,-31,80,81,76,82,83,17,79,-31,84,85,86,18,87,88,89,-33,90,91, ...   [numeric list]
+
+### j\oKbU.java (11 strings)
+  -1,-2,-3,2,3,-4,4,-5,-6,7,10,-7,11,-8,-9,-10,-11,-2,13,-12,3,-3,-13,16,-14,17,-14,-11,-11   [numeric list]
+  -1,52,53,54,-2,19,-3,19,-4,-5,-6,59,3,-7,3,-7,-8,13,-9,68,-10,13,-11,69,-12,56,33,-13,92,3,-14,93,94,60,73,63,-15,33,-16,19,17,-17,95,-18,63,-9,68,-10,59,-11,19,38,-19,38,96,33,-13,71,16,62,63,64,65,-20,33,-16,19,17,-21,63,68,-22,63,-9,68,-10,59,-11,19,38,-23,16,13,74,-13,71,97,62,63,76,-24,98,60,99,63,71,17,62,63,-25,-26,100,101,-27,101,104,105,13,-28,74,-16,19,17,-29,67,16,-30,63,83,-31,67,97,-3 ...   [numeric list]
+  -1,113,114,54,-2,19,-3,19,-4,-5,-6,55,-7,3,-7,-8,13,-9,19,16,-10,13,-11,69,-12,56,33,-13,92,3,-14,115,59,72,116,17,65,-15,33,-16,66,-17,63,68,-18,63,-9,68,-10,59,-11,19,38,-19,117,13,33,-13,60,59,94,64,65,-20,33,-16,66,-21,63,68,-22,63,-9,19,16,-10,59,-11,69,-23,16,13,74,-13,60,59,118,119,120,-24,33,62,63,60,99,78,121,65,-25,-26,80,17,-27,41,13,13,-28,74,-16,66,-29,63,68,-30,67,33,-31,63,122,-32,6 ...   [numeric list]
+  -1,52,53,54,-2,19,-3,19,-4,-5,-6,55,-7,3,-7,-8,13,-9,68,-10,13,-11,69,-12,56,33,-13,57,-14,59,71,16,127,59,128,-15,33,-16,19,17,-17,95,-18,63,-9,19,16,-10,59,-11,19,38,-19,38,13,129,33,-13,60,59,16,62,116,79,63,-20,33,-16,19,17,-21,63,68,-22,63,-9,68,-10,59,-11,69,-23,16,13,74,-13,60,59,97,62,130,-24,33,62,63,71,16,65,60,59,79,63,-25,-26,80,17,-27,131,132,13,-28,74,-16,19,17,-29,63,19,16,-30,67,33 ...   [numeric list]
+  -1,56,134,135,-2,19,-3,19,-4,-5,-6,55,-7,3,-7,-8,13,-9,19,16,-10,13,-11,69,-12,56,33,-13,92,3,-14,59,60,59,16,127,59,79,63,-15,33,-16,66,-17,67,16,-18,63,-9,68,-10,59,-11,69,-19,38,96,33,-13,71,72,63,71,79,63,-20,33,-16,19,17,-21,63,19,16,-22,63,-9,19,16,-10,59,-11,19,38,-23,16,13,74,-13,60,75,63,76,-24,33,127,61,62,63,60,59,17,62,63,-25,-26,136,17,-27,132,13,-28,74,-16,66,-29,67,16,-30,63,83,-31, ...   [numeric list]
+  -1,113,111,135,-2,19,-3,19,-4,-5,-6,55,-7,3,-7,-8,13,-9,68,-10,13,-11,69,-12,56,33,-13,92,3,-14,59,71,16,65,64,65,-15,33,-16,19,17,-17,63,68,-18,63,-9,19,16,-10,59,-11,69,-19,38,13,129,33,-13,60,59,16,65,60,59,17,62,63,-20,33,-16,19,17,-21,95,-22,63,-9,68,-10,59,-11,19,38,-23,16,13,74,-13,60,141,65,76,-24,33,62,116,16,62,63,64,65,-25,-26,80,17,-27,105,13,-28,74,-16,19,17,-29,95,-30,67,33,-31,63,19 ...   [numeric list]
+  -1,113,147,-2,19,-3,19,-4,-5,-6,59,3,-7,3,-7,-8,13,-9,19,16,-10,13,-11,69,-12,56,33,-13,92,3,-14,59,148,62,63,60,59,17,65,-15,33,-16,19,17,-17,63,19,16,-18,63,-9,19,16,-10,59,-11,69,-19,38,70,13,33,-13,71,16,62,63,60,59,79,63,-20,33,-16,19,17,-21,67,16,-22,63,-9,19,16,-10,59,-11,69,-23,30,74,-13,60,75,149,120,-24,98,60,99,63,60,73,63,-25,-26,80,-27,150,151,82,-28,74,-16,19,17,-29,67,16,-30,63,83,- ...   [numeric list]
+  -1,56,159,111,160,54,-2,19,-3,19,-4,-5,-6,55,-7,3,-7,-8,13,-9,68,-10,13,-11,69,-12,56,33,-13,92,3,-14,93,16,62,63,71,17,65,-15,33,-16,66,-17,63,19,16,-18,63,-9,19,16,-10,59,-11,69,-19,38,70,13,33,-13,60,99,63,71,17,62,63,-20,33,-16,66,-21,67,16,-22,63,-9,19,16,-10,59,-11,69,-23,16,13,74,-13,71,161,130,-24,77,63,71,94,64,62,63,-25,-26,36,17,-27,105,13,-28,74,-16,66,-29,95,-30,63,19,33,-31,63,19,97, ...   [numeric list]
+  -1,22,-2,-3,22,-4,-5,33,33,32,-6,4,-7,-8,45,41,46,36,37,-9,11,-10,-11,-12,-13,4,47,48,-7,-14,49,35,36,37,-15,33,37,-16,-17,-18,-18,-19,50,-20,51,-20,-13,-13   [numeric list]
+  -1,52,53,54,-2,19,-3,19,-4,-5,-6,55,-7,3,-7,-8,13,-9,19,16,-10,13,-11,19,38,-12,56,33,-13,57,-14,59,60,61,62,63,64,65,-15,33,-16,66,-17,67,16,-18,63,-9,68,-10,59,-11,69,-19,38,70,13,33,-13,71,72,63,60,73,63,-20,33,-16,66,-21,63,19,16,-22,63,-9,68,-10,59,-11,19,38,-23,16,13,74,-13,60,75,63,76,-24,77,63,60,61,62,78,59,79,63,-25,-26,80,-27,50,81,82,-28,74,-16,19,17,-29,67,16,-30,63,83,-31,84,-32,63,- ...   [numeric list]
+  -1,-2,19,21,-3,-4,-5,22,-6,23,25,-7,-8,-9,-10,21,-11,22,-12,26,-13,-14,19,21,-15,-16,-17,22,-18,16,-19,-20,-21,-22,22,-23,16,-19,-24,-25,-17,13,21,-26,22,-27,21,-28,22,-29,-30,-31,-32,22,-33,28,29,-34,-35,30,-36,3,-37,-38,31,32,-39,4,-40,33,33,32,-26,2,3,-41,-42,34,35,36,37,-43,11,-44,-45,-46,-38,22,-6,19,38,21,25,39,-47,-5,-41,-42,40,41,42,-43,11,-48,-49,-50,-50,-51,16,-52,17,-52,-53,43,-54,44,-5 ...   [numeric list]
+
+### j\oMY2.java (101 strings)
+  /dev/goldfish_address_space
+  912:87-6
+  bv{l,"
+  TGHENS
+  ro.product.brand
+  ro.secure
+  ro.build.product
+  full_x86
+  ro.build.fingerprint
+  /etc/sim.prop
+  generic/sdk/generic
+  generic_x86/sdk_x86/generic_x86
+  generic/google_sdk/generic
+  generic/vbox86p/vbox86p
+  google/sdk_gphone_x86/generic_x86
+  /sdcard/RFMoveData
+  ro.bootloader
+  ro.bootimage.build.fingerprint
+  Android-x86
+  ro.build.display.id
+  test-
+  init.svc.qemu-props
+  qemu.hw.mainkeys
+  qemu.sf.fake_camera
+  qemu.sf.lcd_density
+  ro.kernel.android.qemud
+  /data/.cpuinfo
+  ro.boot.qemu.avd_name
+  ro.odm.build.fingerprint
+  ro.product.build.fingerprint
+  ro.system.build.fingerprint
+  ro.system_ext.build.fingerprint
+  ro.vendor.build.fingerprint
+  ro.boot.redroid_net_dns1
+  ro.vendor_dlkm.build.fingerprint
+  /dev/socket/baseband_genyd
+  /dev/socket/genyd
+  /sys/qemu_trace
+  /system/lib/libc_malloc_debug_qemu.so
+  /dev/bst_gps
+  /dev/bst_time
+  /dev/socket/bstfolderd
+  /system/lib/libbstfolder_jni.so
+  ro.boot.redroid_net_dns2
+  {01"{6' 5771
+  /dev/bstorie
+  /dev/bst_ime
+  /data/downloads/.xb/bstk
+  /mnt/windows/BstSharedFolder
+  /proc/ioports
+  -{{='
+  /proc/self/maps
+  gralloc.goldfish.so
+  libGLES_bst.so
+  /etc/media_codecs.xml
+  /system/lib/libnb.so
+  bluestacks
+  /etc/mounts
+  /data/downloads/.dp/apps.xml
+  /proc/cpuinfo
+  qYZRP_E^
+  /data/misc/profiles/cur/0/com.microvirt.memuime
+  =6810'
+  /system/bin/nemuVM-nemu-control
+  /system/bin/nemuVM-prop
+  /system/lib/libnemuVMprop.so
+  ro.build.host
+  nease.net
+  /proc/filesystems
+  92:"$1
+  ro.product.manufacturer
+  .,'0
+  persist.sys.bd.debug.gpu.fake_gpu_renderer
+  persist.sys.bd.debug.gpu.fake_gpu_vendor
+  persist.sys.bd.debug.ro.cqi
+  persist.sys.bd.debug.ro.lac
+  /dev/goldfish_sync
+  persist.sys.bd.debug.ro.mcc
+  persist.sys.bd.debug.ro.mnc
+  K_REN[
+  /proc/modules
+  /system/framework/windows-system_server.jar
+  /vendor/lib64/hw/audio.primary.windows.so
+  /sys/module/goldfish_battery
+  /vendor/lib64/hw/hwcomposer.windows.so
+  /system/lib64/cloud_aidl_interface-cpp.so
+  /etc/init/init.cloudservice.rc
+  gENYMOTION
+  UNKNOWN
+  ENTIKOSK
+  ro.product.device
+  generic
+  generic_x86
+  generic_x86_64
+  ro.product.model
+  emulator
+  App Runtime for Chrome
+  Android SDK built for x86
+  Android SDK built for x86_64
+  /etc/dg.prop
+  ro.hardware
+
+### j\pjp3.java (102 strings)
+  /dev/goldfish_address_space
+  912:87-6
+  bv{l,"
+  TGHENS
+  ro.product.brand
+  ro.secure
+  ro.build.product
+  full_x86
+  ro.build.fingerprint
+  /etc/sim.prop
+  generic/sdk/generic
+  generic_x86/sdk_x86/generic_x86
+  generic/google_sdk/generic
+  generic/vbox86p/vbox86p
+  google/sdk_gphone_x86/generic_x86
+  /sdcard/RFMoveData
+  ro.bootloader
+  ro.bootimage.build.fingerprint
+  Android-x86
+  ro.build.display.id
+  test-
+  init.svc.qemu-props
+  qemu.hw.mainkeys
+  qemu.sf.fake_camera
+  qemu.sf.lcd_density
+  ro.kernel.android.qemud
+  /data/.cpuinfo
+  ro.boot.qemu.avd_name
+  ro.odm.build.fingerprint
+  ro.product.build.fingerprint
+  ro.system.build.fingerprint
+  ro.system_ext.build.fingerprint
+  ro.vendor.build.fingerprint
+  ro.boot.redroid_net_dns1
+  ro.vendor_dlkm.build.fingerprint
+  /dev/socket/baseband_genyd
+  /dev/socket/genyd
+  /sys/qemu_trace
+  /system/lib/libc_malloc_debug_qemu.so
+  /dev/bst_gps
+  /dev/bst_time
+  /dev/socket/bstfolderd
+  /system/lib/libbstfolder_jni.so
+  ro.boot.redroid_net_dns2
+  {01"{6' 5771
+  /dev/bstorie
+  /dev/bst_ime
+  /data/downloads/.xb/bstk
+  /mnt/windows/BstSharedFolder
+  /proc/ioports
+  -{{='
+  /proc/self/maps
+  gralloc.goldfish.so
+  libGLES_bst.so
+  /etc/media_codecs.xml
+  /system/lib/libnb.so
+  BLUESTACKS
+  /etc/mounts
+  /data/downloads/.dp/apps.xml
+  /proc/cpuinfo
+  qYZRP_E^
+  /data/misc/profiles/cur/0/com.microvirt.memuime
+  =6810'
+  /system/bin/nemuVM-nemu-control
+  /system/bin/nemuVM-prop
+  /system/lib/libnemuVMprop.so
+  ro.build.host
+  nease.net
+  /proc/filesystems
+  92:"$1
+  ro.product.manufacturer
+  .,'0
+  persist.sys.bd.debug.gpu.fake_gpu_renderer
+  persist.sys.bd.debug.gpu.fake_gpu_vendor
+  persist.sys.bd.debug.ro.cqi
+  persist.sys.bd.debug.ro.lac
+  /dev/goldfish_sync
+  persist.sys.bd.debug.ro.mcc
+  persist.sys.bd.debug.ro.mnc
+  K_REN[
+  /proc/modules
+  VBOXGUEST
+  /system/framework/windows-system_server.jar
+  /vendor/lib64/hw/audio.primary.windows.so
+  /sys/module/goldfish_battery
+  /vendor/lib64/hw/hwcomposer.windows.so
+  /system/lib64/cloud_aidl_interface-cpp.so
+  /etc/init/init.cloudservice.rc
+  gENYMOTION
+  UNKNOWN
+  ENTIKOSK
+  ro.product.device
+  generic
+  generic_x86
+  generic_x86_64
+  ro.product.model
+  emulator
+  App Runtime for Chrome
+  Android SDK built for x86
+  Android SDK built for x86_64
+  /etc/dg.prop
+  ro.hardware
+
+### j\rnLo.java (4 strings)
+  -1,1,-2,-3,4,4,5,6,-4,7,-5,-6,9,10,5,-7,4,5,-8,-9,-10,-11,7,14,15,6,-5,-12,16,17,-13,4,5,-14,-15,-16,-16,-17,20,-18,21,-18   [numeric list]
+  -1,23,-2,24,25,26,27,21,28,21,-3,29,30,-4,31,21,-5,-6,33,34,-7,36,37,38,21,-8,39,-9,40,41,20,-10,-6,42,-11,37,44,-12,46,47,48,-13,49,50,-14,-6,51,-9,52,27,-15,-16,53,21,21,-17,29,20,-18,-6,54,21,-19,55,-20,56,46,-21,58,59,-22,-6,60,-23,46,61,-24,62,63,-25,64,-26,-6,65,66,-27,67,68,-28,69,21,-29,-30,70,21,-31,-32,-33,-34,-35,71,72,73,74,75,76,-36,-37,-38,-39,77,78,-31,79,80,81,82,83,84,20,85,83,79, ...   [numeric list]
+  -1,1433,-2,1434,-3,40,26,1435,-4,1436,41,1437,-5,1438,21,-6,29,21,-7,-8,-9,1396,21,-10,58,37,1439,1440,-11,46,1441,21,-12,29,20,-13,-8,21,-14,-15,310,-16,-17,-18,-19,-20,71,1442,265,1443,1444,-21,-22,-23,-24,77,78,-16,782,199,20,20,85,83,79,236,83,144,87,-25,1445,1446,1447,1448,21,97,-26,21,181,1449,-26,21,181,1450,-27,1451,1452,1453,1454,1455,1456,107,21,97,-26,104,21,109,110,1457,20,97,-26,104,1 ...   [numeric list]
+  -1,87,-2,-3,-4,87,-5,1,-6,1,-7,1562,70,-8,-9,1563,-10,6,-11,4,4,1406,-12,7,-13,-14,1287,29,115,1409,-15,868,-16,-17,-18,-19,7,1564,6,-13,-20,20,-21,21,-21   [numeric list]
+
+### j\wP8.java (4 strings)
+  -1,1,-2,-3,4,5,-4,6,-5,-6,8,9,10,-7,13,-8,-9,-10,-11,1,-2,15,16,-3,-12,18,-13,19,-13   [numeric list]
+  -1,1,38,-2,1396,-3,22,-4,-5,-6,-7,22,-8,-5,22,-9,-10,367,-11,-12,-13,-14,-15,248,249,250,453,1397,1398,253,-16,-17,-18,-19,38,39,-11,176,124,26,26,236,46,4,154,156,46,47,-20,22,1399,1400,1401,1402,1403,52,-21,22,130,1404,26,52,-21,1405,44,52,-22,1406,1407,1408,1409,1410,101,1411,22,52,-21,139,1412,1413,52,-21,81,22,1412,1414,1415,1416,-23,1417,1418,1419,1420,9,9,221,222,170,171,172,173,148,108,54, ...   [numeric list]
+  -1,1,93,-2,1512,-3,22,-4,-5,-6,-7,22,-8,-5,22,-9,-10,367,-11,-12,-13,-14,-15,34,375,250,1513,1514,-16,-17,-18,-19,318,-11,46,22,178,85,46,26,154,46,43,45,46,91,-20,22,1515,1399,1516,1404,1517,277,-21,1518,26,52,-21,118,1517,80,-22,1519,1520,1485,1464,1521,1522,1420,400,52,-21,139,1523,1419,108,26,52,-21,64,1524,286,1525,1526,-23,1527,1464,1528,1529,404,76,171,148,73,317,108,4,52,-21,81,22,82,65,93 ...   [numeric list]
+  -1,-2,22,-3,-4,23,-5,22,-6,-4,24,-7,22,-8,-4,25,-9,26,-10,-4,27,-11,26,-12,-4,28,-13,22,-14,-4,29,31,-15,32,-16,33,-17,-18,15,22,-19,-20,-21,-22,-23,34,35,36,37,-24,-25,-26,-27,38,39,-19,40,26,41,42,43,42,44,26,41,45,46,47,-28,22,48,49,50,51,52,-29,22,53,54,-29,22,55,56,52,-30,57,58,59,60,61,62,63,-29,64,65,66,54,-29,64,65,61,67,68,-31,69,70,71,67,72,9,9,73,74,75,76,77,78,79,80,-29,81,22,82,83,84, ...   [numeric list]
+
+### j\y9ct.java (53 strings)
+  java.nio.Buffer
+  java.nio.IntBuffer
+  get
+  toHexString
+  java.nio.Buffer
+  capacity
+  toByteArray
+  android.content.Context
+  android.content.Context
+  getModifiers
+  getModifiers
+  getModifiers
+  getParameterTypes
+  android.content.Context
+  android.content.Context
+  android.content.pm.PackageManager
+  java.nio.Buffer
+  capacity
+  SHA-256
+  toByteArray
+  digest
+  java.nio.Buffer
+  java.nio.IntBuffer
+  get
+  toHexString
+  java.lang.Throwable
+  java.lang.Throwable
+  java.lang.Throwable
+  getCause
+  Unexpected error fetching stack trace information: (
+  java.lang.Throwable
+  CREATOR
+  $X
+  java.lang.reflect.Method
+  getInstance
+  java.nio.ByteBuffer
+  java.nio.IntBuffer
+  java.util.Date
+  java.util.Date
+  java.util.Calendar
+  java.util.Calendar
+  java.util.Date
+  java.util.Calendar
+  java.util.Calendar
+  getTime
+  java.security.spec.ECGenParameterSpec
+  SHA-256
+  getCertificateChain
+  getEncoded
+  generateCertificate
+  1.3.6.1.4.1.11129.2.1.17
+  1.3.6.1.4.1.11129.2.1.17
+  java.nio.IntBuffer
+
+### kotlinx\serialization\UnknownFieldException.java (2 strings)
+  -1,1,2,3,-2,7,-3,7,-4,-5,-6,10,-7,11,-7,-8,12,-9,7,13,-10,12,-11,15,-12,16,17,-13,18,11,-14,20,13,21,22,23,24,25,-15,17,-16,7,23,-17,25,7,13,-18,25,-9,7,13,-10,22,-11,15,-19,26,12,17,-13,27,24,25,28,23,24,25,-20,17,-16,29,-21,30,13,-22,25,-9,31,-10,22,-11,15,-23,32,33,-13,34,22,35,36,37,-24,17,24,25,34,38,24,25,39,40,-25,-26,42,-27,43,12,-28,33,-16,29,-29,30,13,-30,30,17,-31,44,-32,25,-33,7,13,-10 ...   [numeric list]
+  ,
+
+### okhttp3\internal\http\StatusLine.java (102 strings)
+  /dev/goldfish_address_space
+  912:87-6
+  bv{l,"
+  TGHENS
+  ro.product.brand
+  ro.secure
+  ro.build.product
+  full_x86
+  ro.build.fingerprint
+  /etc/sim.prop
+  generic/sdk/generic
+  generic_x86/sdk_x86/generic_x86
+  generic/google_sdk/generic
+  generic/vbox86p/vbox86p
+  google/sdk_gphone_x86/generic_x86
+  /sdcard/RFMoveData
+  ro.bootloader
+  ro.bootimage.build.fingerprint
+  Android-x86
+  ro.build.display.id
+  test-
+  init.svc.qemu-props
+  qemu.hw.mainkeys
+  qemu.sf.fake_camera
+  qemu.sf.lcd_density
+  ro.kernel.android.qemud
+  /data/.cpuinfo
+  ro.boot.qemu.avd_name
+  ro.odm.build.fingerprint
+  ro.product.build.fingerprint
+  ro.system.build.fingerprint
+  ro.system_ext.build.fingerprint
+  ro.vendor.build.fingerprint
+  ro.boot.redroid_net_dns1
+  ro.vendor_dlkm.build.fingerprint
+  /dev/socket/baseband_genyd
+  /dev/socket/genyd
+  /sys/qemu_trace
+  /system/lib/libc_malloc_debug_qemu.so
+  /dev/bst_gps
+  /dev/bst_time
+  /dev/socket/bstfolderd
+  /system/lib/libbstfolder_jni.so
+  ro.boot.redroid_net_dns2
+  {01"{6' 5771
+  /dev/bstorie
+  /dev/bst_ime
+  /data/downloads/.xb/bstk
+  /mnt/windows/BstSharedFolder
+  /proc/ioports
+  -{{='
+  /proc/self/maps
+  gralloc.goldfish.so
+  libGLES_bst.so
+  /etc/media_codecs.xml
+  /system/lib/libnb.so
+  BLUESTACKS
+  /etc/mounts
+  /data/downloads/.dp/apps.xml
+  /proc/cpuinfo
+  qYZRP_E^
+  /data/misc/profiles/cur/0/com.microvirt.memuime
+  =6810'
+  /system/bin/nemuVM-nemu-control
+  /system/bin/nemuVM-prop
+  /system/lib/libnemuVMprop.so
+  ro.build.host
+  nease.net
+  /proc/filesystems
+  92:"$1
+  ro.product.manufacturer
+  .,'0
+  persist.sys.bd.debug.gpu.fake_gpu_renderer
+  persist.sys.bd.debug.gpu.fake_gpu_vendor
+  persist.sys.bd.debug.ro.cqi
+  persist.sys.bd.debug.ro.lac
+  /dev/goldfish_sync
+  persist.sys.bd.debug.ro.mcc
+  persist.sys.bd.debug.ro.mnc
+  K_REN[
+  /proc/modules
+  VBOXGUEST
+  /system/framework/windows-system_server.jar
+  /vendor/lib64/hw/audio.primary.windows.so
+  /sys/module/goldfish_battery
+  /vendor/lib64/hw/hwcomposer.windows.so
+  /system/lib64/cloud_aidl_interface-cpp.so
+  /etc/init/init.cloudservice.rc
+  gENYMOTION
+  UNKNOWN
+  ENTIKOSK
+  ro.product.device
+  generic
+  generic_x86
+  generic_x86_64
+  ro.product.model
+  emulator
+  App Runtime for Chrome
+  Android SDK built for x86
+  Android SDK built for x86_64
+  /etc/dg.prop
+  ro.hardware
+
+### org\bouncycastle\asn1\ASN1PrintableString.java (102 strings)
+  /dev/goldfish_address_space
+  912:87-6
+  bv{l,"
+  TGHENS
+  ro.product.brand
+  ro.secure
+  ro.build.product
+  full_x86
+  ro.build.fingerprint
+  /etc/sim.prop
+  generic/sdk/generic
+  generic_x86/sdk_x86/generic_x86
+  generic/google_sdk/generic
+  generic/vbox86p/vbox86p
+  google/sdk_gphone_x86/generic_x86
+  /sdcard/RFMoveData
+  ro.bootloader
+  ro.bootimage.build.fingerprint
+  Android-x86
+  ro.build.display.id
+  test-
+  init.svc.qemu-props
+  qemu.hw.mainkeys
+  qemu.sf.fake_camera
+  qemu.sf.lcd_density
+  ro.kernel.android.qemud
+  /data/.cpuinfo
+  ro.boot.qemu.avd_name
+  ro.odm.build.fingerprint
+  ro.product.build.fingerprint
+  ro.system.build.fingerprint
+  ro.system_ext.build.fingerprint
+  ro.vendor.build.fingerprint
+  ro.boot.redroid_net_dns1
+  ro.vendor_dlkm.build.fingerprint
+  /dev/socket/baseband_genyd
+  /dev/socket/genyd
+  /sys/qemu_trace
+  /system/lib/libc_malloc_debug_qemu.so
+  /dev/bst_gps
+  /dev/bst_time
+  /dev/socket/bstfolderd
+  /system/lib/libbstfolder_jni.so
+  ro.boot.redroid_net_dns2
+  {01"{6' 5771
+  /dev/bstorie
+  /dev/bst_ime
+  /data/downloads/.xb/bstk
+  /mnt/windows/BstSharedFolder
+  n13."n(.1.352
+  -{{='
+  /proc/self/maps
+  gralloc.goldfish.so
+  libGLES_bst.so
+  /etc/media_codecs.xml
+  /system/lib/libnb.so
+  bluestacks
+  /etc/mounts
+  /data/downloads/.dp/apps.xml
+  /proc/cpuinfo
+  qYZRP_E^
+  /data/misc/profiles/cur/0/com.microvirt.memuime
+  =6810'
+  /system/bin/nemuVM-nemu-control
+  /system/bin/nemuVM-prop
+  /system/lib/libnemuVMprop.so
+  ro.build.host
+  nease.net
+  /proc/filesystems
+  92:"$1
+  ro.product.manufacturer
+  .,'0
+  persist.sys.bd.debug.gpu.fake_gpu_renderer
+  persist.sys.bd.debug.gpu.fake_gpu_vendor
+  persist.sys.bd.debug.ro.cqi
+  persist.sys.bd.debug.ro.lac
+  /dev/goldfish_sync
+  persist.sys.bd.debug.ro.mcc
+  persist.sys.bd.debug.ro.mnc
+  K_REN[
+  /proc/modules
+  VBOXGUEST
+  /system/framework/windows-system_server.jar
+  /vendor/lib64/hw/audio.primary.windows.so
+  /sys/module/goldfish_battery
+  /vendor/lib64/hw/hwcomposer.windows.so
+  /system/lib64/cloud_aidl_interface-cpp.so
+  /etc/init/init.cloudservice.rc
+  gENYMOTION
+  UNKNOWN
+  ENTIKOSK
+  ro.product.device
+  generic
+  generic_x86
+  generic_x86_64
+  ro.product.model
+  emulator
+  App Runtime for Chrome
+  Android SDK built for x86
+  Android SDK built for x86_64
+  /etc/dg.prop
+  ro.hardware
+
+### org\bouncycastle\crypto\engines\CamelliaWrapEngine.java (102 strings)
+  /dev/goldfish_address_space
+  912:87-6
+  bv{l,"
+  TGHENS
+  ro.product.brand
+  ro.secure
+  ro.build.product
+  full_x86
+  ro.build.fingerprint
+  /etc/sim.prop
+  generic/sdk/generic
+  generic_x86/sdk_x86/generic_x86
+  generic/google_sdk/generic
+  generic/vbox86p/vbox86p
+  google/sdk_gphone_x86/generic_x86
+  /sdcard/RFMoveData
+  ro.bootloader
+  ro.bootimage.build.fingerprint
+  Android-x86
+  ro.build.display.id
+  test-
+  init.svc.qemu-props
+  qemu.hw.mainkeys
+  qemu.sf.fake_camera
+  qemu.sf.lcd_density
+  ro.kernel.android.qemud
+  /data/.cpuinfo
+  ro.boot.qemu.avd_name
+  ro.odm.build.fingerprint
+  ro.product.build.fingerprint
+  ro.system.build.fingerprint
+  ro.system_ext.build.fingerprint
+  ro.vendor.build.fingerprint
+  ro.boot.redroid_net_dns1
+  ro.vendor_dlkm.build.fingerprint
+  /dev/socket/baseband_genyd
+  /dev/socket/genyd
+  /sys/qemu_trace
+  /system/lib/libc_malloc_debug_qemu.so
+  /dev/bst_gps
+  /dev/bst_time
+  /dev/socket/bstfolderd
+  /system/lib/libbstfolder_jni.so
+  ro.boot.redroid_net_dns2
+  {01"{6' 5771
+  /dev/bstorie
+  /dev/bst_ime
+  /data/downloads/.xb/bstk
+  /mnt/windows/BstSharedFolder
+  /proc/ioports
+  -{{='
+  /proc/self/maps
+  gralloc.goldfish.so
+  libGLES_bst.so
+  /etc/media_codecs.xml
+  /system/lib/libnb.so
+  bluestacks
+  /etc/mounts
+  /data/downloads/.dp/apps.xml
+  /proc/cpuinfo
+  qYZRP_E^
+  /data/misc/profiles/cur/0/com.microvirt.memuime
+  =6810'
+  /system/bin/nemuVM-nemu-control
+  /system/bin/nemuVM-prop
+  /system/lib/libnemuVMprop.so
+  ro.build.host
+  nease.net
+  /proc/filesystems
+  92:"$1
+  ro.product.manufacturer
+  .,'0
+  persist.sys.bd.debug.gpu.fake_gpu_renderer
+  persist.sys.bd.debug.gpu.fake_gpu_vendor
+  persist.sys.bd.debug.ro.cqi
+  persist.sys.bd.debug.ro.lac
+  /dev/goldfish_sync
+  persist.sys.bd.debug.ro.mcc
+  persist.sys.bd.debug.ro.mnc
+  K_REN[
+  /proc/modules
+  VBOXGUEST
+  /system/framework/windows-system_server.jar
+  /vendor/lib64/hw/audio.primary.windows.so
+  /sys/module/goldfish_battery
+  /vendor/lib64/hw/hwcomposer.windows.so
+  /system/lib64/cloud_aidl_interface-cpp.so
+  /etc/init/init.cloudservice.rc
+  gENYMOTION
+  UNKNOWN
+  ENTIKOSK
+  ro.product.device
+  generic
+  generic_x86
+  generic_x86_64
+  ro.product.model
+  emulator
+  App Runtime for Chrome
+  Android SDK built for x86
+  Android SDK built for x86_64
+  /etc/dg.prop
+  ro.hardware
+

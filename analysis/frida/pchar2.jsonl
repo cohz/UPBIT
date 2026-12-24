@@ -1,0 +1,5 @@
+{"type": "info", "text": "A reflective arg4 length=4"}
+{"type": "info", "text": "A reflective ok, out[0]=null arrays=[https]"}
+{"type": "info", "text": "B via String arg4 length=4"}
+{"type": "info", "text": "B via String ok, out[0]=null arrays=[https]"}
+{"type": "done"}

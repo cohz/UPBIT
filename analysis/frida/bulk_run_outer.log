@@ -1,0 +1,88 @@
+02:29:44 headless app 6979 ready
+02:29:44 app 6979, runner 3000 bulk_00 bulk_01 bulk_02 bulk_03 bulk_04 bulk_05
+start bulk_01 at job 792 (864 jobs)
+  bulk_01 {'type': 'progress', 'batch': 'bulk_01', 'done': 100, 'total': 864, 'ok': 47, 'err': 71}
+  bulk_01 {'type': 'progress', 'batch': 'bulk_01', 'done': 300, 'total': 864, 'ok': 121, 'err': 211}
+  bulk_01 {'type': 'progress', 'batch': 'bulk_01', 'done': 400, 'total': 864, 'ok': 170, 'err': 273}
+  bulk_01 {'type': 'progress', 'batch': 'bulk_01', 'done': 500, 'total': 864, 'ok': 223, 'err': 340}
+  bulk_01 {'type': 'progress', 'batch': 'bulk_01', 'done': 600, 'total': 864, 'ok': 287, 'err': 394}
+  bulk_01 {'type': 'progress', 'batch': 'bulk_01', 'done': 700, 'total': 864, 'ok': 363, 'err': 452}
+  bulk_01 {'type': 'progress', 'batch': 'bulk_01', 'done': 800, 'total': 864, 'ok': 397, 'err': 513}
+no message for 30 s while in job {'batch': 'bulk_01', 'job': 1621, 'cls': 'j.cLs', 'method': 'wF9o', 'types': [], 'secs': 30.1}
+ran 35.6 s, exit 3
+02:30:20 main pass: stalled in bulk_01 job 1621 (j.cLs.wF9o); relaunching
+02:30:41 headless app 7370 ready
+02:30:41 app 7370, runner 3000 bulk_00 bulk_01 bulk_02 bulk_03 bulk_04 bulk_05
+start bulk_01 at job 1626 (30 jobs)
+bulk_01 done: {'type': 'done', 'batch': 'bulk_01', 'from': 1626, 'jobs': 30, 'ok': 61, 'err': 14}
+start bulk_02 at job 0 (1551 jobs)
+  bulk_02 {'type': 'progress', 'batch': 'bulk_02', 'done': 100, 'total': 1551, 'ok': 69, 'err': 64}
+  bulk_02 {'type': 'progress', 'batch': 'bulk_02', 'done': 200, 'total': 1551, 'ok': 162, 'err': 115}
+  bulk_02 {'type': 'progress', 'batch': 'bulk_02', 'done': 300, 'total': 1551, 'ok': 252, 'err': 176}
+  bulk_02 {'type': 'progress', 'batch': 'bulk_02', 'done': 400, 'total': 1551, 'ok': 357, 'err': 219}
+  bulk_02 {'type': 'progress', 'batch': 'bulk_02', 'done': 500, 'total': 1551, 'ok': 387, 'err': 280}
+  bulk_02 {'type': 'progress', 'batch': 'bulk_02', 'done': 600, 'total': 1551, 'ok': 432, 'err': 343}
+  bulk_02 {'type': 'progress', 'batch': 'bulk_02', 'done': 700, 'total': 1551, 'ok': 461, 'err': 409}
+  bulk_02 {'type': 'progress', 'batch': 'bulk_02', 'done': 800, 'total': 1551, 'ok': 506, 'err': 463}
+no message for 31 s while in job {'batch': 'bulk_02', 'job': 859, 'cls': 'j.oN9t', 'method': 'b', 'types': ['int[]', 'boolean', 'byte[]'], 'secs': 30.7}
+ran 36.6 s, exit 3
+02:31:18 main pass: stalled in bulk_02 job 859 (j.oN9t.b); relaunching
+02:31:39 headless app 7799 ready
+02:31:39 app 7799, runner 3000 bulk_00 bulk_01 bulk_02 bulk_03 bulk_04 bulk_05
+start bulk_02 at job 860 (691 jobs)
+  bulk_02 {'type': 'progress', 'batch': 'bulk_02', 'done': 100, 'total': 691, 'ok': 105, 'err': 60}
+  bulk_02 {'type': 'progress', 'batch': 'bulk_02', 'done': 200, 'total': 691, 'ok': 171, 'err': 121}
+  bulk_02 {'type': 'progress', 'batch': 'bulk_02', 'done': 300, 'total': 691, 'ok': 242, 'err': 186}
+  bulk_02 {'type': 'progress', 'batch': 'bulk_02', 'done': 400, 'total': 691, 'ok': 301, 'err': 248}
+  bulk_02 {'type': 'progress', 'batch': 'bulk_02', 'done': 500, 'total': 691, 'ok': 372, 'err': 302}
+  bulk_02 {'type': 'progress', 'batch': 'bulk_02', 'done': 600, 'total': 691, 'ok': 413, 'err': 348}
+bulk_02 done: {'type': 'done', 'batch': 'bulk_02', 'from': 860, 'jobs': 691, 'ok': 463, 'err': 410}
+start bulk_03 at job 0 (971 jobs)
+  bulk_03 {'type': 'progress', 'batch': 'bulk_03', 'done': 100, 'total': 971, 'ok': 60, 'err': 56}
+  bulk_03 {'type': 'progress', 'batch': 'bulk_03', 'done': 200, 'total': 971, 'ok': 195, 'err': 109}
+  bulk_03 {'type': 'progress', 'batch': 'bulk_03', 'done': 300, 'total': 971, 'ok': 455, 'err': 139}
+  bulk_03 {'type': 'progress', 'batch': 'bulk_03', 'done': 400, 'total': 971, 'ok': 763, 'err': 176}
+  bulk_03 {'type': 'progress', 'batch': 'bulk_03', 'done': 500, 'total': 971, 'ok': 1031, 'err': 199}
+  bulk_03 {'type': 'progress', 'batch': 'bulk_03', 'done': 600, 'total': 971, 'ok': 1260, 'err': 241}
+  bulk_03 {'type': 'progress', 'batch': 'bulk_03', 'done': 700, 'total': 971, 'ok': 1450, 'err': 287}
+  bulk_03 {'type': 'progress', 'batch': 'bulk_03', 'done': 800, 'total': 971, 'ok': 1630, 'err': 321}
+  bulk_03 {'type': 'progress', 'batch': 'bulk_03', 'done': 900, 'total': 971, 'ok': 1829, 'err': 359}
+bulk_03 done: {'type': 'done', 'batch': 'bulk_03', 'from': 0, 'jobs': 971, 'ok': 2029, 'err': 387}
+start bulk_04 at job 0 (953 jobs)
+  bulk_04 {'type': 'progress', 'batch': 'bulk_04', 'done': 100, 'total': 953, 'ok': 195, 'err': 36}
+  bulk_04 {'type': 'progress', 'batch': 'bulk_04', 'done': 200, 'total': 953, 'ok': 455, 'err': 77}
+  bulk_04 {'type': 'progress', 'batch': 'bulk_04', 'done': 300, 'total': 953, 'ok': 809, 'err': 106}
+  bulk_04 {'type': 'progress', 'batch': 'bulk_04', 'done': 400, 'total': 953, 'ok': 1066, 'err': 154}
+  bulk_04 {'type': 'progress', 'batch': 'bulk_04', 'done': 500, 'total': 953, 'ok': 1212, 'err': 205}
+  bulk_04 {'type': 'progress', 'batch': 'bulk_04', 'done': 600, 'total': 953, 'ok': 1445, 'err': 247}
+  bulk_04 {'type': 'progress', 'batch': 'bulk_04', 'done': 700, 'total': 953, 'ok': 1675, 'err': 281}
+no message for 30 s while in job {'batch': 'bulk_04', 'job': 786, 'cls': 'com.dunamu.exchange.ui.webview.view.SimpleWebViewActivity', 'method': 'BQNA', 'types': [], 'secs': 30.1}
+ran 44.6 s, exit 3
+02:32:24 main pass: stalled in bulk_04 job 786 (com.dunamu.exchange.ui.webview.view.SimpleWebViewActivity.BQNA); relaunching
+02:32:46 headless app 8164 ready
+02:32:46 app 8164, runner 3000 bulk_00 bulk_01 bulk_02 bulk_03 bulk_04 bulk_05
+start bulk_04 at job 790 (163 jobs)
+  bulk_04 {'type': 'progress', 'batch': 'bulk_04', 'done': 100, 'total': 163, 'ok': 34, 'err': 78}
+bulk_04 done: {'type': 'done', 'batch': 'bulk_04', 'from': 790, 'jobs': 163, 'ok': 67, 'err': 128}
+start bulk_05 at job 0 (1085 jobs)
+  bulk_05 {'type': 'progress', 'batch': 'bulk_05', 'done': 100, 'total': 1085, 'ok': 162, 'err': 44}
+  bulk_05 {'type': 'progress', 'batch': 'bulk_05', 'done': 200, 'total': 1085, 'ok': 398, 'err': 67}
+  bulk_05 {'type': 'progress', 'batch': 'bulk_05', 'done': 300, 'total': 1085, 'ok': 666, 'err': 72}
+  bulk_05 {'type': 'progress', 'batch': 'bulk_05', 'done': 400, 'total': 1085, 'ok': 954, 'err': 81}
+  bulk_05 {'type': 'progress', 'batch': 'bulk_05', 'done': 500, 'total': 1085, 'ok': 1026, 'err': 114}
+  bulk_05 {'type': 'progress', 'batch': 'bulk_05', 'done': 600, 'total': 1085, 'ok': 1042, 'err': 196}
+  bulk_05 {'type': 'progress', 'batch': 'bulk_05', 'done': 700, 'total': 1085, 'ok': 1058, 'err': 274}
+  bulk_05 {'type': 'progress', 'batch': 'bulk_05', 'done': 900, 'total': 1085, 'ok': 1110, 'err': 408}
+  bulk_05 {'type': 'progress', 'batch': 'bulk_05', 'done': 1000, 'total': 1085, 'ok': 1269, 'err': 432}
+bulk_05 done: {'type': 'done', 'batch': 'bulk_05', 'from': 0, 'jobs': 1085, 'ok': 1439, 'err': 435}
+ran 8.6 s, exit 0
+02:32:55 app 8164, runner 900 --retry bulk_00 bulk_01 bulk_02 bulk_03 bulk_04 bulk_05
+start bulk_01 at job 791 (2 jobs)
+bulk_01 done: {'type': 'done', 'batch': 'bulk_01', 'from': 791, 'jobs': 865, 'ok': 0, 'err': 1}
+start bulk_02 at job 859 (1 jobs)
+bulk_02 done: {'type': 'done', 'batch': 'bulk_02', 'from': 859, 'jobs': 692, 'ok': 23, 'err': 0}
+start bulk_04 at job 786 (1 jobs)
+bulk_04 done: {'type': 'done', 'batch': 'bulk_04', 'from': 786, 'jobs': 167, 'ok': 1, 'err': 0}
+ran 1.6 s, exit 0
+02:32:57 ALL-BATCHES-FINISHED
+exit 0

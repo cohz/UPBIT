@@ -1,0 +1,11 @@
+03:01:21 app 8164, runner 3000 extra_00 extra_01 extra_02
+start extra_00 at job 0 (33 jobs)
+extra_00 done: {'type': 'done', 'batch': 'extra_00', 'from': 0, 'jobs': 33, 'ok': 116, 'err': 3}
+start extra_01 at job 0 (34 jobs)
+extra_01 done: {'type': 'done', 'batch': 'extra_01', 'from': 0, 'jobs': 34, 'ok': 65, 'err': 0}
+start extra_02 at job 0 (31 jobs)
+extra_02 done: {'type': 'done', 'batch': 'extra_02', 'from': 0, 'jobs': 31, 'ok': 69, 'err': 1}
+ran 2.6 s, exit 0
+03:01:24 app 8164, runner 900 --retry extra_00 extra_01 extra_02
+nothing left to do
+03:01:24 ALL-BATCHES-FINISHED

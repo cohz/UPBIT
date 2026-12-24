@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "C:\Users\user\.zcode\workspace\draft-bf832e45-8e35-4b05-9678-c4df287d4247\analysis\frida\run_frida.py", line 71, in <module>
+    script = session.create_script(source)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages\frida\core.py", line 94, in wrapper
+    return f(*args, **kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages\frida\core.py", line 655, in create_script
+    return Script(self._impl.create_script(source, **kwargs))  # type: ignore
+                  ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+frida.TransportError: the connection is closed

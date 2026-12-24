@@ -1,0 +1,40 @@
+{"type": "info", "text": "declared methods: 18"}
+{"type": "sig", "name": "access$002", "params": "com.google.android.material.behavior.SwipeDismissBehavior,boolean", "mod": "4104"}
+{"type": "sig", "name": "clamp", "params": "float,float,float", "mod": "8"}
+{"type": "sig", "name": "clamp", "params": "int,int,int", "mod": "8"}
+{"type": "sig", "name": "ensureViewDragHelper", "params": "android.view.ViewGroup", "mod": "2"}
+{"type": "sig", "name": "fraction", "params": "float,float,float", "mod": "8"}
+{"type": "sig", "name": "updateAccessibilityActions", "params": "android.view.View", "mod": "2"}
+{"type": "sig", "name": "canSwipeDismissView", "params": "android.view.View", "mod": "1"}
+{"type": "sig", "name": "getDragState", "params": "", "mod": "1"}
+{"type": "sig", "name": "getListener", "params": "", "mod": "1"}
+{"type": "sig", "name": "onInterceptTouchEvent", "params": "androidx.coordinatorlayout.widget.CoordinatorLayout,android.view.View,android.view.MotionEvent", "mod": "1"}
+{"type": "sig", "name": "onLayoutChild", "params": "androidx.coordinatorlayout.widget.CoordinatorLayout,android.view.View,int", "mod": "1"}
+{"type": "sig", "name": "onTouchEvent", "params": "androidx.coordinatorlayout.widget.CoordinatorLayout,android.view.View,android.view.MotionEvent", "mod": "1"}
+{"type": "sig", "name": "setDragDismissDistance", "params": "float", "mod": "1"}
+{"type": "sig", "name": "setEndAlphaSwipeDistance", "params": "float", "mod": "1"}
+{"type": "sig", "name": "setListener", "params": "com.google.android.material.behavior.SwipeDismissBehavior$OnDismissListener", "mod": "1"}
+{"type": "sig", "name": "setSensitivity", "params": "float", "mod": "1"}
+{"type": "sig", "name": "setStartAlphaSwipeDistance", "params": "float", "mod": "1"}
+{"type": "sig", "name": "setSwipeDirection", "params": "int", "mod": "1"}
+{"type": "float", "name": "alphaEndSwipeDistance"}
+{"type": "float", "name": "alphaStartSwipeDistance"}
+{"type": "androidx.customview.widget.ViewDragHelper$Callback", "name": "dragCallback"}
+{"type": "float", "name": "dragDismissThreshold"}
+{"type": "boolean", "name": "interceptingEvents"}
+{"type": "com.google.android.material.behavior.SwipeDismissBehavior$OnDismissListener", "name": "listener"}
+{"type": "boolean", "name": "requestingDisallowInterceptTouchEvent"}
+{"type": "float", "name": "sensitivity"}
+{"type": "boolean", "name": "sensitivitySet"}
+{"type": "int", "name": "swipeDirection"}
+{"type": "androidx.customview.widget.ViewDragHelper", "name": "viewDragHelper"}
+{"type": "float", "name": "DEFAULT_ALPHA_END_DISTANCE"}
+{"type": "float", "name": "DEFAULT_ALPHA_START_DISTANCE"}
+{"type": "float", "name": "DEFAULT_DRAG_DISMISS_THRESHOLD"}
+{"type": "int", "name": "STATE_DRAGGING"}
+{"type": "int", "name": "STATE_IDLE"}
+{"type": "int", "name": "STATE_SETTLING"}
+{"type": "int", "name": "SWIPE_DIRECTION_ANY"}
+{"type": "int", "name": "SWIPE_DIRECTION_END_TO_START"}
+{"type": "int", "name": "SWIPE_DIRECTION_START_TO_END"}
+{"type": "info", "text": "done"}

@@ -1,0 +1,433 @@
+class	server	service	host	base	path	query	method	auth	response	segments(decrypted)	request-builder-calls
+j.A4FM	1	Upbit	ccx.upbit.com	api/v1	/transfers/chance		GET	true	ygZz	transfers | chance	
+j.A9ht	6	Cs v1	cs-hc.upbit.com	api/v1|v2|v3	/qna/add		POST	true	Void	qna | add | question_id | content	
+j.AAUU	13	OAuth v1	accounts.upbit.com	oauth/v1	/on-chain-verify/two-factors		POST	true	iinr	on-chain-verify | two-factors | client_id | type | addresses	
+j.AMVr_1	1	Upbit	ccx.upbit.com	api/v1	/{?a@598}/{?a@605}/{?a@612}		POST	true	iR4A		
+j.APlQ	29	Push v3	push-api.upbit.com	v2|v3	/messages/notifications		GET	true	Vt2b	messages | notifications	
+j.AWde	1	Upbit	ccx.upbit.com	api/v1	/certifications/two_factor_auths	|*	GET	true		certifications | two_factor_auths | |	
+j.AYIx	1	Upbit	ccx.upbit.com	api/v1	/upbit/qrcode/auth	qrcode_token={this.BQNA}	GET	true	Akx	upbit | qrcode | auth | qrcode_token	
+j.An6	2	Quotation	crix-api-cdn.upbit.com	v1	/crix/trends/change_rate	includeNonactive={z}; codeOnly={z2}; newListingMarketEmphasis={z3}; regionCode={str2}; nonce={System.currentTimeMillis()}	GET	false		crix | trends | change_rate | includeNonactive | codeOnly | newListingMarketEmphasis | regionCode | nonce	
+j.ArJ2	1	Upbit	ccx.upbit.com	api/v1	/currency*	net_type={this.BQNA}	GET	true		currency | net_type	
+j.Ax9d	1	Upbit	ccx.upbit.com	api/v1	/register_request_two_factor/status		POST	true	C0sZ	register_request_two_factor | status | tx_id | two_factor_type	
+j.a40L	1	Upbit	ccx.upbit.com	api/v1	/orders/clear/filtered	{strIntern2}={?}	GET	true	RGmj	orders | clear | filtered | markets[]	
+j.a5gT	1	Upbit	ccx.upbit.com	api/v1	/certifications/krw_account/cms_account/delete/authy		GET	true	Qm	certifications | krw_account | cms_account | delete | authy | authy_tid | token_tx_id	
+j.a8T_1	36	Upbit twap	ccx.upbit.com	scheduled-invest/api/v1/twap	/{?a@388}/{this.BaF4}		GET	true	Qm		
+j.aEX0	2	Quotation	crix-api-cdn.upbit.com	v1	/crix/masters	codes={this.BQNA}; regionCode={this.CJ1p}	GET	false		crix | masters | codes | regionCode	
+j.aEz	1	Upbit	ccx.upbit.com	api/v1	/regular_deposit_interest_payments*		GET	true	xDGg	regular_deposit_interest_payments	
+j.aFxH	1	Upbit	ccx.upbit.com	api/v1	/withdraws/phone/gift_message_templates		GET	true		withdraws | phone | gift_message_templates	
+j.aQKD	41	Upbit lending	ccx.upbit.com	lending/api/v2	/lendings/collaterals/summary		GET	true		lendings | collaterals | summary	
+j.aVPO	1	Upbit	ccx.upbit.com	api/v1	/members/me/trade_fee_conditions		GET	true		members | me | trade_fee_conditions	
+j.adij	6	Cs v1	cs-hc.upbit.com	api/v1|v2|v3	/coin_master*		GET	false		coin_master	
+j.adwW	1	Upbit	ccx.upbit.com	api/v1	/kyc/basic_and_addition/inspection		GET	true	llvC	kyc | basic_and_addition | inspection	
+j.ah0	1	Upbit	ccx.upbit.com	api/v1	/registration_chance	address={this.S9sc}; net_type={this.BaF4}	GET	true		registration_chance | address | net_type	
+j.ascI	1	Upbit	ccx.upbit.com	api/v1	/whitelists/config*/{?}		GET	true	UQPw	whitelists | config	
+j.B1Fx	1	Upbit	ccx.upbit.com	api/v1	/certifications/company/login/status		GET	true	NiyY	certifications | company | login | status	
+j.BKE7	12	NFT	nx.upbit.com	nx	/v2/notification-settings/general		GET	true		v2 | notification-settings | general	
+j.BLxK	36	Upbit twap	ccx.upbit.com	scheduled-invest/api/v1/twap	/order-plans/constraints/periods	market={this.S4y6}; client_price={plainString4}	GET	true	x0cr	order-plans | constraints | periods | market | total_order_quote_amount | order_price | client_price	
+j.BQ1	1	Upbit	ccx.upbit.com	api/v1	/travelrule/vasps/consent		POST	true	Qm	travelrule | vasps | consent | vasp_id	
+j.BRI	20	OCR	kr-druid-ocr.upbit.com	api/kr/ocr	/v1/config/android	{strIntern}={?}	GET	true	ADxJ	v1 | config | android | posicube_sdk_version	
+j.BX7M	1	Upbit	ccx.upbit.com	api/v1	/investments/currencies[]*	{?}={str}	GET	true		investments | currencies[]	
+j.BlQj	35	Ads	ads.upbit.com	ads/v1	/ads	,*	GET	false	AdsResponse	ads | ,	
+j.BrPc	1	Upbit	ccx.upbit.com	api/v1	/uma/kyc/validation/address		POST	true	String	uma | kyc | validation | address	
+j.BtKY	1	Upbit	ccx.upbit.com	api/v1	/verification_tokens		POST	true	AyMB	verification_tokens | action	
+j.b6ul	1	Upbit	ccx.upbit.com	api/v1	/travelrule/recipients	{strIntern}={lD3p.S4y6(iterable, (CharSequence) str2, null, nul}	GET	true		travelrule | recipients | withdraw_uuids	
+j.bADP	15	UpbitLogin v1	ccx.upbit.com	login/v1|v2			GET	false		Upbit-Certification | Upbit-Sequence | Upbit-Signature	
+j.bB2Q	1	Upbit	ccx.upbit.com	api/v1	/whitelists/crypto/{this.BQNA.name()}/request		POST	true	Qm	whitelists | crypto | request	
+j.bCw6	1	Upbit	ccx.upbit.com	api/v1	/member_settings/cash_receipt		POST	true	MemberSetting	member_settings | cash_receipt | cash_receipt_type | cash_receipt_info | confirmation	
+j.bRd9	36	Upbit twap	ccx.upbit.com	scheduled-invest/api/v1/twap	/order-plans/processing	currency={this.S4y6}	GET	true	SFK7	order-plans | processing | end_date | currency	
+j.bRm4	1	Upbit	ccx.upbit.com	api/v1	/open_api/tokens	access_keys={this.BQNA}	GET	true	olBd	open_api | tokens | access_keys	
+j.bRrC	1	Upbit	ccx.upbit.com	api/v1	/certifications/company/fds		GET	true	xN80	certifications | company | fds	
+j.bfo0	1	Upbit	ccx.upbit.com	api/v1	/withdraws/phishing		POST	true	Qm	withdraws | phishing | currency | amount | withdraw_type | address	
+j.bjiG	22	Upbit autoinvest	ccx.upbit.com	autoinvest/api/v1	/slots/opened		GET	true	Yrct	slots | opened	
+j.bm6a	1	Upbit	ccx.upbit.com	api/v1	/withdraws/coin/request		POST	true	bxo	withdraws | coin | request | tx_id | currency | amount | address | withdraw_confirmation	
+j.bp1u	1	Upbit	ccx.upbit.com	api/v1	/kyc/account/cms/ownership/request		POST	true	BGlc	kyc | account | cms | ownership | request | bank | account_number | confirmation	
+j.bts0	2	Quotation	crix-api-cdn.upbit.com	v1	/crix/recent/relatedMarkets	codes={str}	GET	false		crix | recent | relatedMarkets | codes	
+j.C0qm	1	Upbit	ccx.upbit.com	api/v1	/investments/events/by-pocket/limit*	markets[]*	GET	true		investments | events | by-pocket | limit | markets[]	
+j.CK3Q	1	Upbit	ccx.upbit.com	api/v1	/kyc/initialize		POST	true	Uvbq	kyc | initialize | async	
+j.CeAw	1	Upbit	ccx.upbit.com	api/v1	/{?a@191}/敵㍼㜠쯤ᑃ昵궆钽ᱩᆵ鎨稙他Ꙍ⁈⑵밦탬/exists		GET	true	qNyC	敵㍼㜠쯤ᑃ昵궆钽ᱩᆵ鎨稙他Ꙍ⁈⑵밦탬 | exists	
+j.Cgup	3	ApiManager	api-manager.upbit.com	api/v1	/app_update/required	app_name={this.BaF4}; {strIntern}={qxh4D6Rv.S4y6()}; {strIntern2}={?}; app_name*; app_version*; {?a@1122}={Build.MODEL}; {?a@1129}={Build.VERSION.RELEASE}	GET	false	OisR	app_update | required | app_name | app_version	
+j.CvrQ	47	(sLz)	?		/v2/timeline/channel	sort*; {strIntern}={?}	GET	false	klH	v2 | timeline | channel | sort	
+j.cJ2j	1	Upbit	ccx.upbit.com	api/v1	/natural_person/members_summary		GET	true	OIuZ	natural_person | members_summary	
+j.cLtb	1	Upbit	ccx.upbit.com	api/v1	/travelrule/vasps	is_corporate={strValueOf}	GET	true		travelrule | vasps | vasp_type | currency | net_type | is_corporate	
+j.cZj	1	Upbit	ccx.upbit.com	api/v1	/deposit_interests*		GET	true	DepositInterestsResponse	deposit_interests	
+j.cZrK	18	Attraction	attraction.upbit.com		/{this.S4y6.r9QI()}/{(String) next}		GET	true	hoRT	https 가 아닌 다운로드 URL 입니다.	
+j.ccw	6	Cs v1	cs-hc.upbit.com	api/v1|v2|v3	/coins*		GET	false		coins	
+j.cjtR	1	Upbit	ccx.upbit.com	api/v1	/whitelists/coin	currency={this.BaF4}; address={this.BQNA}; net_type={this.S4y6}	GET	true	Qm	whitelists | coin | currency | address | net_type	
+j.cv7X	3	ApiManager	api-manager.upbit.com	api/v1	/app_version	app_name={this.BQNA}; os={this.S9sc}; app_version={this.BaF4}	GET	false	kFn4	app_version | app_name | os	
+j.D32G	2	Quotation	crix-api-cdn.upbit.com	v1	/crix/recent/relatedForex	codes={this.S9sc}	GET	false		crix | recent | relatedForex | codes	
+j.D4BV	1	Upbit	ccx.upbit.com	api/v1	/banks/{?a@568}		GET	true	VAjn	banks	
+j.DAMH	1	Upbit	ccx.upbit.com	api/v1	/member_settings/protection		PUT	true	bkf0	member_settings | protection | tx_id | order	
+j.DAeE	1	Upbit	ccx.upbit.com	api/v1	/uma/carfs/countries		GET	true		uma | carfs | countries	
+j.DOK	12	NFT	nx.upbit.com	nx	/v2/notification-settings/general		PUT	true	nhk	v2 | notification-settings | general | type | isActivated | key | value | options	
+j.DggK	1	Upbit	ccx.upbit.com	api/v1	/personal_settings/exchange_sector_tag		POST	true		personal_settings | exchange_sector_tag	
+j.Dl5h	1	Upbit	ccx.upbit.com	api/v1	/certifications/two_factor_auths/delete/send		POST	true	iR4A	certifications | two_factor_auths | delete | send | two_factor_type	
+j.Dz7f	13	OAuth v1	accounts.upbit.com	oauth/v1	/on-chain-verify/authorize/chance		POST	true	TtlB	on-chain-verify | authorize | chance | client_id | addresses	
+j.d4Lo	1	Upbit	ccx.upbit.com	api/v1	/kyc/chance	{strIntern}={?}	GET	true	Qm	kyc | chance | kyc_version	
+j.dAt6	0	CommonType.None	?		/get_public_key		GET	false	KYCKeypadPublicKey	get_public_key	
+j.ddD	1	Upbit	ccx.upbit.com	api/v1	/funds/dtw_histories/detail/extended/type*	type={this.BaF4}; uuid={this.r9QI}; timezone_offset={this.S9sc}	GET	true	GKr4	funds | dtw_histories | detail | extended | type | uuid | locale | timezone_offset	
+j.dlnc	1	Upbit	ccx.upbit.com	api/v1	/certifications/identity/tx_id*/confirm		POST	true	xTZT	certifications | identity | confirm | tx_id | otp	
+j.dp4w	1	Upbit	ccx.upbit.com	api/v1	/certifications/request		GET	true	iR4A	certifications | request	
+j.dteX	1	Upbit	ccx.upbit.com	api/v1	/members/me/kyc	{strIntern}={?}	GET	true	gdB8	members | me | kyc | async	
+j.E0	1	Upbit	ccx.upbit.com	api/v1	/certifications/company/totp		POST	true	xN80	certifications | company | totp | workflow_txid | totp_security_token	
+j.ENJ1	22	Upbit autoinvest	ccx.upbit.com	autoinvest/api/v1	/recurring-buys/{this.S9sc}		GET	true	P2H8	recurring-buys	
+j.EQFe	4	Push v2	push-api.upbit.com	v2|v3	/subscriptions*		POST	true	Tt8u	subscriptions | content_name | options	
+j.EW3H	20	OCR	kr-druid-ocr.upbit.com	api/kr/ocr	/v4/config/maintenance	id_nationality_type={this.BQNA}	GET	true	uEof	v4 | config | maintenance | id_nationality_type	
+j.ErbX	13	OAuth v1	accounts.upbit.com	oauth/v1	/on-chain-verify/response_type*	response_type={this.S4y6}; client_id={this.BaF4}; redirect_uri={this.S9sc}	GET	true	eSDe	on-chain-verify | response_type | client_id | redirect_uri	
+j.EuTb	12	NFT	nx.upbit.com	nx	/v2/notification-settings/ad		PUT	true	vEWr	v2 | notification-settings | ad | type	
+j.Evk	1	Upbit	ccx.upbit.com	api/v1	/members/leave	{strIntern}={(String) objBaF4}; {strIntern2}={(String) objBaF5}	PATCH	true	Qm	members | leave | tx_id	
+j.ExYO	33	Search	search.upbit.com	currency/api/v1	/cryptocurrency/search	quoteCurrencyCode={this.BaF4}; keyword={this.S4y6}	GET	false	KOz8	cryptocurrency | search | quoteCurrencyCode | keyword	
+j.eDoU	4	Push v2	push-api.upbit.com	v2|v3	/users/settings		PUT	true	IvzA	users | settings | mute_quot | mute_quot_start_time | mute_quot_end_time	
+j.eEZL	1	Upbit	ccx.upbit.com	api/v1	/orders/page/all-pockets/active	limit={this.BQNA}; kind={this.S4y6.name()}; page={this.r9QI}; order_by={this.BaF4.name()}	GET	true	DO7G	orders | page | all-pockets | active | limit | kind | order_by	
+j.eNhw	29	Push v3	push-api.upbit.com	v2|v3	/types*/grouped/notifications		GET	true	Vt2b	grouped | notifications | types	
+j.eZuE	1	Upbit	ccx.upbit.com	api/v1	/deposits/krw/cms/request		POST	true	bxo	deposits | krw | cms | request | amount | 嶐늋揆Ⴝ⋍Ჹ䷒屖ಒᵵ䰹崟แᾉ	
+j.enML	1	Upbit	ccx.upbit.com	api/v1	/members/leave/request		GET	true	ofZg	members | leave | request	
+j.epgc	1	Upbit	ccx.upbit.com	api/v1	/certifications/company/token		GET	true	iCrJ	certifications | company | token	
+j.ez7K	34	CCX_PUBLIC	ccx-public.upbit.com	recurring-buy/api/v1	/presets		GET	false		presets	
+j.F1ov	4	Push v2	push-api.upbit.com	v2|v3	/users/settings*/{?}		GET	true	IvzA	users | settings	
+j.FQtQ	13	OAuth v1	accounts.upbit.com	oauth/v1	/authorize/chance	client_id={this.BQNA}	GET	true	JA1U	authorize | chance | client_id	
+j.FiG8	6	Cs v1	cs-hc.upbit.com	api/v1|v2|v3	/qna		POST	true	AIQb	qna | form_id | coin_id | field_data	
+j.Fjns	1	Upbit	ccx.upbit.com	api/v1	/open_api/request_two_factor		POST	true	iR4A	open_api | request_two_factor | two_factor_type | fund_source_count	
+j.FoUl	1	Upbit	ccx.upbit.com	api/v1	/certifications/identity/verification/register		POST	true	T3il	certifications | identity | verification | register | tid	
+j.FqW0	1	Upbit	ccx.upbit.com	api/v1	/uma/kyc/submission/{?a@708}		POST	true	Vlfh	uma | kyc | submission	
+j.Fsqy	36	Upbit twap	ccx.upbit.com	scheduled-invest/api/v1/twap	/configs/latest	market={this.BaF4}	GET	true	f08l	configs | latest | market	
+j.Fw9i	43	Upbit pocket	ccx.upbit.com	pocket/api/v1	/pockets/{this.S4y6}/deactivate		PATCH	true		pockets | deactivate	
+j.f52	1	Upbit	ccx.upbit.com	api/v1		display_type={this.BaF4.getType()}	GET	true	Xw	addition | display_type	
+j.fFcs	1	Upbit	ccx.upbit.com	api/v1	/order	uuid={str2}	PATCH	true	XNip	order | uuid	
+j.fJbj	27	DataLab	datalab-static.upbit.com	platform/v1	/index/recent*		GET	false		index | recent	
+j.fJuA	1	Upbit	ccx.upbit.com	api/v1	/upbit/qrcode/auth	qrcode_token={this.S4y6}	GET	true	Qm	upbit | qrcode | auth | qrcode_token	
+j.fKka	1	Upbit	ccx.upbit.com	api/v1	/whitelists/coin	currency*	GET	true		whitelists | coin | currency	
+j.fhL7	1	Upbit	ccx.upbit.com	api/v1	/travelrule/vasps/rule_out	is_corporate={strValueOf}	GET	true		travelrule | vasps | rule_out | is_corporate	
+j.fsgK	1	Upbit	ccx.upbit.com	api/v1	/personal_settings/exchange_sector_tag/full		GET	true	lv	personal_settings | exchange_sector_tag | full	
+j.ftTM	1	Upbit	ccx.upbit.com	api/v1	/{str.intern()}		GET	true	String	timestamp	
+j.fxxp	1	Upbit	ccx.upbit.com	api/v1	/certifications/workflow_auths/{?a@358}		GET	true	SsLE	certifications | workflow_auths	
+j.G0XQ	2	Quotation	crix-api-cdn.upbit.com	v1	/crix/type*/week	type={this.S9sc}; baseDate={this.BaF4}	GET	false	String	crix | week | type | baseDate	
+j.G3u1	1	Upbit	ccx.upbit.com	api/v1	/order_receipts/batch		PUT	true		order_receipts | batch	
+j.GKbv	20	OCR	kr-druid-ocr.upbit.com	api/kr/ocr	/v1/foreign/check		GET	true	pMF	v1 | foreign | check | kyc_uuid | id_birthday	
+com.dunamu.exchange.network.rest.get.GetOrders	1	Upbit	ccx.upbit.com	api/v1	/orders/get	state*; {?a@590}={str2}; state={this.QVXG.name()}; {strIntern}={i22}; {?a@638}={orderParamKind.name()}; {?a@647}={i25}; {?a@656}={orderBy.name()}	GET	true		orders | get | state	
+com.dunamu.exchange.network.rest.get.GetOrdersActive	1	Upbit	ccx.upbit.com	api/v1	/orders/state*	limit*; kind*; state={this.Y3sL.name()}; limit={this.BaF4}; kind={orderParamKind.name()}; page={i13}; order_by={orderBy.name()}	GET	true		orders | state | limit | kind | page | order_by	
+com.dunamu.exchange.network.rest.get.GetOrdersPageActive	1	Upbit	ccx.upbit.com	api/v1	/orders/page/active	market={this.BaF4}; markets[]={str2}; state={this.QVXG.name()}; limit={this.S9sc}; kind={orderParamKind.name()}; page={i15}; order_by={orderBy.name()}	GET	true	DO7G	{"data":[],"fetch_size":100,"total":0,"total_limit":1000,"total_exceeded":false} | orders | page | active | market | markets[] | state | limit | kind | order_by	
+com.dunamu.exchange.feature.twap.data.rest.GetTwapOrderPlansOrders	36	Upbit twap	ccx.upbit.com	scheduled-invest/api/v1/twap	/sort_type*/{this.BQNA}/orders	sort_type={this.BaF4.getCode()}; limit={this.S4y6}; next={this.S9sc}	GET	true	P3tN	orders | sort_type | limit | next	
+j.Gew	19	Druid	kr-druid-listing.upbit.com	api/kr/listing/v1	/report/{str}		POST	false	Qm	report | name | email | phone_number | content | attached_file	
+j.GgpN	6	Cs v1	cs-hc.upbit.com	api/v1|v2|v3	/template	form_id={this.BaF4}	GET	true	OQtO	template | form_id	
+j.GmAB	1	Upbit	ccx.upbit.com	api/v1	/kyc/self_issue/{?a@511}		GET	true	Qm	kyc | self_issue	
+j.GpCt	18	Attraction	attraction.upbit.com		/certifications/balance/{str}		POST	true	SPQl	certifications | balance | pin_txid | member_uuid_list	
+j.Gtr	1	Upbit	ccx.upbit.com	api/v1	/certifications/identity/change/confirm		POST	true	YiTC	certifications | identity | change | confirm | tx_id | otp	
+j.GwYG	36	Upbit twap	ccx.upbit.com	scheduled-invest/api/v1/twap	/order-plans/members/validate	market={this.BaF4}	GET	true	Qm	order-plans | members | validate | market	
+j.GyU	1	Upbit	ccx.upbit.com	api/v1	/funds/account/avg_buy_price	currency={this.BaF4}; unit_currency={this.S9sc}	GET	true	zWW	funds | account | avg_buy_price | currency | unit_currency	
+j.g7bx	1	Upbit	ccx.upbit.com	api/v1	/kyc/account/ownership/request	tx_id={this.BaF4}	GET	true	j1xi	kyc | account | ownership | request | tx_id	
+j.gJIw	1	Upbit	ccx.upbit.com	api/v1	/investments/events/by-pocket/chart-trades	event_at_start={this.BQNA}; event_at_end={this.S4y6}; market={this.QVXG}; cursor_uuid={this.BaF4}	GET	true		investments | events | by-pocket | chart-trades | event_at_start | event_at_end | market | limit | cursor_uuid	
+j.gLCQ	1	Upbit	ccx.upbit.com	api/v1	/uma/vip/{?a@418}		GET	true	huGt	uma | vip	
+j.gOqy	1	Upbit	ccx.upbit.com	api/v1	/currency	code={this.S4y6}	GET	true	M1_1	currency | code	
+j.gVep	39	Upbit my-report	ccx.upbit.com	my-report/api/v1	/features/notifications		POST	true	PO	features | notifications | enabled	
+j.ghfJ	36	Upbit twap	ccx.upbit.com	scheduled-invest/api/v1/twap	/order-plans/all/done	end_date*; end_date={this.S4y6}; limit={this.BaF4}; next={this.Y3sL}	GET	true	klAt	order-plans | all | done | end_date | market | currency | limit | next	
+j.gjU8	1	Upbit	ccx.upbit.com	api/v1	/giwa/withdraws/two_factors		POST	true	M2A6	giwa | withdraws | two_factors | action_uuid | two_factor_type	
+j.gozV	27	DataLab	datalab-static.upbit.com	platform/v1	/index/master		GET	false		index | master	
+j.gxY3	1	Upbit	ccx.upbit.com	api/v1	/upbit/auth		GET	true	Unit	upbit | auth	
+j.gzbS	3	ApiManager	api-manager.upbit.com	api/v1	/emergency_popup/notice	{strIntern}={?}	GET	false	EmergencyPopupResponse	emergency_popup | notice | os	
+j.H2qD	1	Upbit	ccx.upbit.com	api/v1	/bank_kycx/bank_account_status		GET	true	juiK	bank_kycx | bank_account_status | third_party_terms_agreed	
+j.H3XD	40	Upbit more-feature	ccx.upbit.com	more-feature/api/v1	/more-features/{?a@391}		GET	!fdWp.BQNA(this.CJ1p)		more-features	
+j.HNQC	18	Attraction	attraction.upbit.com		/v2/fmt*/monthly_profit_by_year	{strIntern}={?}; {?a@629}={this.BQNA.S4y6()}; {?a@637}={this.S4y6}	GET	true	hQs4	v2 | monthly_profit_by_year | fmt	
+j.HVYp	6	Cs v1	cs-hc.upbit.com	api/v1|v2|v3	/qna/{?a@378}/count/0		GET	true	wJzb	qna | count | 0	
+j.HmmB	1	Upbit	ccx.upbit.com	api/v1	/members/me	{strIntern}={?}	GET	true	hKq1	members | me | async	
+j.HpB7	1	Upbit	ccx.upbit.com	api/v1	/withdraw/dtw	uuid={this.S4y6}	GET	true	SGKz	withdraw | dtw | uuid	
+j.HuRn	1	Upbit	ccx.upbit.com	api/v1	/deposit_interests/{?a@199}		GET	true	heeB	deposit_interests	
+j.Hz2r	1	Upbit	ccx.upbit.com	api/v1	/travelrule/verify_name/address		POST	true	jHU	travelrule | verify_name | address | vasp_id | currency	
+j.hGJK	1	Upbit	ccx.upbit.com	api/v1	/investments/events/by-pocket	event_at_start*	GET	true		investments | events | by-pocket | event_at_start | event_at_end | currency | market	
+j.hI7Y	1	Upbit	ccx.upbit.com	api/v1	/uma/orderbook_agreement		GET	true	MFnh	uma | orderbook_agreement	
+j.hK7Z	13	OAuth v1	accounts.upbit.com	oauth/v1	/on-chain-verify/two-factors/verify		POST	true	JqFw	on-chain-verify | two-factors | verify | client_id | token | addresses	
+j.hSLY	1	Upbit	ccx.upbit.com	api/v1	/funds/account/avg_buy_price/reset		POST	true		funds | account | avg_buy_price | reset | pocket_uuid	
+j.hbpa	0	CommonType.None	?				GET	false	String	Failed to create RequestBody from attachment | x-amz-checksum-sha256 | Content-Type	
+j.hpLW	lAnkS4y6.BaF4()	?	?				GET			certificationUuid 가 없습니다 | TEE 서명 실패	
+j.ht8	18	Attraction	attraction.upbit.com		/cert_type*/{str}	cert_type={certificateType.getValue()}; cert_file_format*	GET	true	BTcT	cert_type | cert_file_format	
+j.I4g6	1	Upbit	ccx.upbit.com	api/v1	/tx_id*/otp/email/otp*		POST	true	JqFw	otp | email | tx_id	
+j.I6hz	22	Upbit autoinvest	ccx.upbit.com	autoinvest/api/v1	/recurring-buys/{this.BaF4}		GET	true	P2H8	recurring-buys	
+j.IKvM	1	Upbit	ccx.upbit.com	api/v1			PUT	true	FUyW	alias | personal_wallet_id | address_alias	
+j.IL0s	1	Upbit	ccx.upbit.com	api/v1	/whitelists/coin/two_factor_type*/request_two_factor		POST	true	iR4A	whitelists | coin | request_two_factor | two_factor_type	
+j.IVfc	1	Upbit	ccx.upbit.com	api/v1	/withdraws/phone		POST	true	IUoT	withdraws | phone | tx_id | two_factor_type | currency | amount | recipient_name | recipient_phone | memo	
+j.IZPx	3	ApiManager	api-manager.upbit.com	api/v1	/popup_groups	{strIntern}={?}; {strIntern2}={?}	GET	false	Vcog	popup_groups | screen_key	
+j.If0D	1	Upbit	ccx.upbit.com	api/v1	/uma/otp/email/request		POST	true	kYRY	uma | otp | email | request	
+j.Ihzj	20	OCR	kr-druid-ocr.upbit.com	api/kr/ocr	/v2/foreign/register		POST	true	U4Es	v2 | foreign | register | id_image | certificate_image | encrypted_key	
+j.i57n	1	Upbit	ccx.upbit.com	api/v1	/funds*		GET	true	wfNm	funds	
+j.i8Oa	30	CmsNews	cms-news-api.upbit.com	api	/v2/news	category={this.S9sc}	GET	false	K73r	v2 | news | category	
+j.ipyx	1	Upbit	ccx.upbit.com	api/v1	/withdraws/crypto/request_two_factor		POST	true	B9Cd_1	withdraws | crypto | request_two_factor | currency | amount | address | transaction_type	
+j.J4AD	1	Upbit	ccx.upbit.com	api/v1	/personal_settings/{?a@524}		POST	true		personal_settings	
+j.JFp6	1	Upbit	ccx.upbit.com	api/v1	/withdraws/crypto/*	={this.S9sc}; address={this.S4y6}; net_type={this.BaF4}; fiat_token_tx_id={this.BQNA}	GET	true	Mby5	withdraws | crypto |  | address | net_type | fiat_token_tx_id	
+j.JNmI	34	CCX_PUBLIC	ccx-public.upbit.com	recurring-buy/api/v1	/home		GET	false	qaDs	home	
+j.JXeb	1	Upbit	ccx.upbit.com	api/v1	/whitelists/recaptcha	app_id={this.BaF4}	GET	false	LA12	whitelists | recaptcha | app_id	
+j.Jpu0	0	CommonType.None	?		/lang/{strBaF4}/deposit-withdraw-desc/crypto-currency-withdraw-desc2/{sb.toString()}		GET	false	yyvn	https | lang | deposit-withdraw-desc | crypto-currency-withdraw-desc2 | .json	
+j.JsGa	1	Upbit	ccx.upbit.com	api/v1	/whitelists/crypto	currency={this.S9sc}; address={this.BQNA}; net_type={this.S4y6}	GET	true	Qm	whitelists | crypto | currency | address | net_type	
+j.JxTP	1	Upbit	ccx.upbit.com	api/v1	/whitelists/coin/register/request		POST	true	Qm	whitelists | coin | register | request | otp | channel	
+j.j566	11	Cs v2	cs-hc.upbit.com	api/v1|v2|v3	/travelrule/deposit_status	deposit_uuid={this.S4y6}	GET	true	DepositStatusResponse	travelrule | deposit_status | deposit_uuid	
+j.jGs0	1	Upbit	ccx.upbit.com	api/v1	/order_receipts		POST	true	OXQb	order_receipts | type | target | Required value was null. | label | ord_type	
+j.jad	1	Upbit	ccx.upbit.com	api/v1	/whitelists/crypto/{this.BaF4.name()}/request_two_factor		GET	true	d891	whitelists | crypto | request_two_factor	
+j.jd4U	0	CommonType.None	?		/api/{jd4U.aj6e(this.BaF4)}	nonce={jS4y6}	GET	false	TcmT	https | api | nonce	
+j.jihX	1	Upbit	ccx.upbit.com	api/v1	/upbit/auth/migrate		POST	false	wkxC	upbit | auth | migrate | refresh_token | device_name	
+j.jnV	22	Upbit autoinvest	ccx.upbit.com	autoinvest/api/v1	/recurring-buys/{this.S9sc}/executions	page={this.BQNA}; page*	GET	true	ip9y	recurring-buys | executions | page	
+j.jyNZ	1	Upbit	ccx.upbit.com	api/v1	/certifications/krw_account/cms_account_ownership/request		POST	true	BGlc	certifications | krw_account | cms_account_ownership | request | bank | account_number | confirmation	
+j.jzML	1	Upbit	ccx.upbit.com	api/v1	/withdraws/chance	currency={this.S4y6}	GET	true	huHY	withdraws | chance | currency	
+j.K0CS	1	Upbit	ccx.upbit.com	api/v1	/uma/kyc/submission/basic		GET	true	Vlfh	uma | kyc | submission | basic	
+j.K2bQ	2	Quotation	crix-api-cdn.upbit.com	v1	/crix/candles/{this.QVXG.getParam()}/{num.intValue()}	nonce*; nonce={System.currentTimeMillis()}; count={strValueOf}; convertingPriceUnit={this.S9sc}; to={this.Y3sL}; cursor={str2}	GET	true		crix | candles | nonce | count | convertingPriceUnit | to | cursor	
+j.K94u	1	Upbit	ccx.upbit.com	api/v1	/whitelists/coin/on/request		POST	true	Qm	whitelists | coin | on | request | tx_id | two_factor_type	
+j.KDf0	22	Upbit autoinvest	ccx.upbit.com	autoinvest/api/v1	/settings		GET	true	Qm	settings	
+j.KK00	1	Upbit	ccx.upbit.com	api/v1	/uma/carfs/documents/upload/presigned		POST	true	hbue	uma | carfs | documents | upload | presigned	
+j.KShX	1	Upbit	ccx.upbit.com	api/v1	/app/init		GET	true	rIrv	app | init | startup_state	
+j.KTx2	1	Upbit	ccx.upbit.com	api/v1	/kyc/account/cms/ars/request		POST	true	XwvB	kyc | account | cms | ars | request | async_token	
+j.KX25	1	Upbit	ccx.upbit.com	api/v1	/currency/verification	net_type*; net_type={this.BQNA}	GET	true	y4fI	currency | verification | net_type	
+j.KbRZ	3	ApiManager	api-manager.upbit.com	api/v1	/featured_contents/thread/coin_info	page={i7}; per_page={i9}	GET	false	tTxA	featured_contents | thread | coin_info | page | per_page	
+j.KbbB	1	Upbit	ccx.upbit.com	api/v1	/certifications/krw_account/cms_account_ars/request		POST	true	XwvB	certifications | krw_account | cms_account_ars | request | tx_id | async_token	
+j.Kumd	2	Quotation	crix-api-cdn.upbit.com	v1	/crix/candles/lines	code={str}; nonce={System.currentTimeMillis()}; date={str3}	GET	false	HyzC	crix | candles | lines | code | nonce | date	
+j.KyfO	20	OCR	kr-druid-ocr.upbit.com	api/kr/ocr	/v4/mobile/verify/{this.BaF4}		POST	true	dn8Y	v4 | mobile | verify | txId	
+j.k06h	1	Upbit	ccx.upbit.com	api/v1	/investments/events/by-member	event_at_start={this.QVXG}; event_at_end={this.S4y6}; event_at_start*; event_at_end*	GET	true		investments | events | by-member | event_at_start | event_at_end | currency | event_types[]	
+j.k254	1	Upbit	ccx.upbit.com	api/v1	/members/terms_agreement/token		POST	true	sy3R	members | terms_agreement | token | term | two_factor_type	
+j.kFX	2	Quotation	crix-api-cdn.upbit.com	v1	/forex/recent	codes={this.BaF4}	GET	false		forex | recent | codes	
+j.kXeo	42	PubInfo	pub-info.upbit.com	api/v1	/announcements/{?a@509}/latest		GET	false	wwWY	announcements | latest	
+j.kg	1	Upbit	ccx.upbit.com	api/v1	/withdraws/currency*/rule_out/address_validation	currency={this.BQNA}; address={this.S4y6}; net_type={this.BaF4}; fiat_token_tx_id={this.S9sc}; vasp_id={this.QVXG}	GET	true	Qm	withdraws | rule_out | address_validation | currency | address | net_type | fiat_token_tx_id | vasp_id	
+j.khSc	1	Upbit	ccx.upbit.com	api/v1	/deposits/generate_coin_address		POST	true	zPdC	deposits | generate_coin_address | currency | hidden | net_type	
+j.klw	37	Upbit auto-order	ccx.upbit.com	auto-order/api/v1	/orders/market*	market={this.S9sc}	GET	true		orders | market	
+j.kmS6	4	Push v2	push-api.upbit.com	v2|v3	/subscriptions		GET	true	Tt8u	subscriptions | id | options	
+j.kpH	1	Upbit	ccx.upbit.com	api/v1	/certifications/two_factor_auths/delete/status	two_factor_type={this.S9sc.getCode()}; tx_id={this.BQNA}	GET	true	BQ0g	certifications | two_factor_auths | delete | status | two_factor_type | tx_id	
+j.kvr	22	Upbit autoinvest	ccx.upbit.com	autoinvest/api/v1	/recurring-buys/{this.BaF4}/resume		GET	true	P2H8	recurring-buys | resume	
+j.kxUk	12	NFT	nx.upbit.com	nx	/v2/notification-settings/ad		GET	true	vEWr	v2 | notification-settings | ad	
+j.L7od	6	Cs v1	cs-hc.upbit.com	api/v1|v2|v3	/qna	limit_count=20; limit_count*; sort_answer={this.S4y6}	GET	true	Da8i	qna | limit_count | sort_answer	
+j.LTlV	1	Upbit	ccx.upbit.com	api/v1	/personal_settings/exchange_sector_tag/content	key={this.S9sc}	GET	true	Pbxy	personal_settings | exchange_sector_tag | content | key	
+j.LXTK	20	OCR	kr-druid-ocr.upbit.com	api/kr/ocr	/v4/mobile/verify		POST	true	elpj	v4 | mobile | verify | mobile_id_app_id	
+j.LYbB	1	Upbit	ccx.upbit.com	api/v1	/deposits/phone		POST	true	JqFw	deposits | phone | txid	
+j.LcB6	1	Upbit	ccx.upbit.com	api/v1	/staking*		POST	true	lT2f	staking | query	
+j.LnId	1	Upbit	ccx.upbit.com	api/v1	/currencies*		GET	true		currencies	
+j.LvM	1	Upbit	ccx.upbit.com	api/v1	/withdraws/coin/fiat_amount_token		POST	true	FMzo	withdraws | coin | fiat_amount_token | currency | amount | fiat_amount	
+j.lEkm	1	Upbit	ccx.upbit.com	api/v1	/orders/cancel_and_new		POST	true	JsBI	orders | cancel_and_new	
+j.lIOB	1	Upbit	ccx.upbit.com	api/v1	/orders/clear/multiple	order_uuids={str}	PATCH	true		orders | clear | multiple | order_uuids	
+j.le5V	22	Upbit autoinvest	ccx.upbit.com	autoinvest/api/v1	/settings*		GET	true	Q2Db	settings	
+j.lkZF	1	Upbit	ccx.upbit.com	api/v1	/funds/dtw_history/extended/by-pocket	type={this.BQNA}; uuid={this.S4y6}	GET	true	SGKz	funds | dtw_history | extended | by-pocket | type | uuid	
+j.lmVl	22	Upbit autoinvest	ccx.upbit.com	autoinvest/api/v1	/recurring-buys*/{this.S9sc}		GET	true	P2H8	recurring-buys	
+j.lpHq	42	PubInfo	pub-info.upbit.com	api/v1	/announcements/news/search	search={this.S9sc}; page={this.S4y6}; per_page={this.BaF4}	GET	false	vLnz	announcements | news | search | page | per_page	
+j.lpXb	1	Upbit	ccx.upbit.com	api/v1	/member_feature_settings		POST	true		member_feature_settings | uid | enabled | query_uids	
+j.lpl9	1	Upbit	ccx.upbit.com	api/v1	/kyc/account/cms/ars/status	tx_id={this.S9sc}	GET	true	Qm	kyc | account | cms | ars | status | tx_id	
+j.lq7k	10	Panda	panda.upbit.com	api/v1	/mission/uid	{this.S4y6}={this.BaF4}	GET	true	KWU	mission | uid	
+j.lyou	1	Upbit	ccx.upbit.com	api/v1	/members/nick/change_chance		GET	true	k5Jd	members | nick | change_chance	
+j.M7ls	1	Upbit	ccx.upbit.com	api/v1	/bank_kycx/bank_account_status_realtime		GET	true	juiK	bank_kycx | bank_account_status_realtime | third_party_terms_agreed	
+j.MAko	1	Upbit	ccx.upbit.com	api/v1	/open_api/tokens	pocket_uuid={this.S4y6}	GET	true		open_api | tokens | pocket_uuid	
+j.MAw4	1	Upbit	ccx.upbit.com	api/v1	/members/terms_agreement/agree		POST	true		members | terms_agreement | agree | terms	
+j.MQLG	1	Upbit	ccx.upbit.com	api/v1	/investments/assets/pockets	pocketUuid={this.BQNA}	GET	true		investments | assets | pockets | pocketUuid	
+j.McWZ		?	?		/member_settings/get*		GET	true		member_settings | get	
+j.Mgw3	1	Upbit	ccx.upbit.com	api/v1	/uma/zonecode*/address_details	sido*; zonecode={this.r9QI}; sido={this.BaF4}; sigungu={this.S9sc}; road={this.BQNA}	GET	true	vOEi	uma | address_details | zonecode | sido | sigungu | road	
+j.Mv9q	1	Upbit	ccx.upbit.com	api/v1	/transfers/all		POST	true	QOwB	transfers | all | application/json; charset=utf-8	
+j.Mx74	1	Upbit	ccx.upbit.com	api/v1	/kyc/self_issue		POST	true	Qm	kyc | self_issue	
+j.m4W	1	Upbit	ccx.upbit.com	api/v1	/banks*		GET	true		banks	
+j.m8Zp	1	Upbit	ccx.upbit.com	api/v1	/members/terms_agreement/groups	{strIntern}={?}	GET	true		members | terms_agreement | groups | name	
+j.mKBV	4	Push v2	push-api.upbit.com	v2|v3	/subscriptions	content_name*	GET	true	UpFZ	subscriptions | content_name	
+j.mbor	1	Upbit	ccx.upbit.com	api/v1	/certifications/krw_account/cms_account_ownership/request	tx_id={this.S9sc}	GET	true	j1xi	certifications | krw_account | cms_account_ownership | request | tx_id	
+j.md8d	1	Upbit	ccx.upbit.com	api/v1	/{?a@479}/protection		GET	true	bkf0	protection	
+j.me9	2	Quotation	crix-api-cdn.upbit.com	v1	/crix/recent	codes={this.BQNA}	GET	false		crix | recent | codes	
+j.mr0p	17	ForexMaster	crix-static.upbit.com		/{str.intern()}		GET	true		forexmaster	
+j.mtL3	1	Upbit	ccx.upbit.com	api/v1	/investments/assets/nft		GET	true	EXs5	investments | assets | nft	
+j.mujY	0	CommonType.None	?		/lang/{bO_1.BaF4(MShf.S9sc().S4y6(this.CJ1p))}/deposit-withdraw-desc/{strArrSplit[i]}/crypto-currency-deposit-limits2/{sb.toString()}		GET	false	yyvn	/ | https | lang | deposit-withdraw-desc | crypto-currency-deposit-limits2	
+j.N0AQ	1	Upbit	ccx.upbit.com	api/v1			POST	true	iR4A	additional_request_two_factor | net_type | address | address_alias | wallet_id | two_factor_type	
+j.N0Iy	1	Upbit	ccx.upbit.com	api/v1	/withdraws/phone/chance	currency={this.S9sc}	GET	true	e7DZ	withdraws | phone | chance | currency	
+j.N0dh	1	Upbit	ccx.upbit.com	api/v1	/uma/kyc/submission/basic_and_addition		POST	true	Vlfh	uma | kyc | submission | basic_and_addition	
+j.NCD6	1	Upbit	ccx.upbit.com	api/v1	/personal_settings/exchange_sector_tag*		GET	true		personal_settings | exchange_sector_tag	
+j.NQ6I	1	Upbit	ccx.upbit.com	api/v1	/upbit/web/token		POST	true	VG6V	upbit | web | token | state | redirect_host	
+j.NSzQ	18	Attraction	attraction.upbit.com		/v2/pocket/fmt*	{strIntern}={?}; {?b@867}={this.BQNA}; {?a@877}={this.BaF4}; {?a@888}={this.S4y6.S4y6()}	GET	true	hQs4	v2 | pocket | fmt	
+j.NepZ	7	Upbit	ccx.upbit.com	api/v1	/signin/history	limit={num}; page={num2}	GET	true		signin | history | limit | page	
+j.Nn8F	43	Upbit pocket	ccx.upbit.com	pocket/api/v1	/pockets/active*	active={bool.booleanValue()}	GET	true		pockets | active	
+j.NqiD	1	Upbit	ccx.upbit.com	api/v1	/_ownership*/krw_account/{sb.toString()}/{?a@451}	{?a@469}={str}	GET	true	Qm	krw_account | _ownership	
+j.Nv1G		?	?		/member_settings		GET	true		member_settings | application/json; charset=utf-8	
+j.n0II	1	Upbit	ccx.upbit.com	api/v1	/deposit_interests/quick_payment_chance*		GET	true	rCBF	deposit_interests | quick_payment_chance	
+j.nOVW	1	Upbit	ccx.upbit.com	api/v1	/members/nick/suggestion		GET	true	h77i	members | nick | suggestion	
+j.nan	1	Upbit	ccx.upbit.com	api/v1	/investments/assets/all		GET	true		investments | assets | all	
+j.ncaq	0	CommonType.None	?		/lang/{bO_1.BaF4(MShf.S9sc().S4y6(this.CJ1p))}/deposit-withdraw-desc/{strArrSplit[i]}/crypto-currency-deposit-desc/{sb.toString()}		GET	false	yyvn	/ | https | lang | deposit-withdraw-desc | crypto-currency-deposit-desc | .json	
+j.niZw	1	Upbit	ccx.upbit.com	api/v1	/withdraws/crypto/rule_out/address_validation	currency={this.S4y6}; address={this.BQNA}; net_type={this.S9sc}; fiat_token_tx_id={this.BaF4}; vasp_id={this.Y3sL}	GET	true	Qm	withdraws | crypto | rule_out | address_validation | currency | address | net_type | fiat_token_tx_id | vasp_id	
+j.O9TS	1	Upbit	ccx.upbit.com	api/v1	/withdraws/coin/validate_address	currency={this.S4y6}; address={this.S9sc}; net_type={this.BaF4}; fiat_token_tx_id={this.BQNA}	GET	true	Mby5	withdraws | coin | validate_address | currency | address | net_type | fiat_token_tx_id	
+j.OAKS	42	PubInfo	pub-info.upbit.com	api/v1	/announcements/news	per_page*; per_page={this.BaF4}	GET	false	vLnz	announcements | news | per_page	
+j.OVzW	1	Upbit	ccx.upbit.com	api/v1	/withdraws/delay	currency={this.BQNA}	GET	true	iCtq	withdraws | delay | currency	
+j.OcHK	5	Master	crix-static.upbit.com		/v2/crix_master	nonce={jKxbt}	GET	false		v2 | crix_master | nonce	
+j.OiE2	4	Push v2	push-api.upbit.com	v2|v3	/subscriptions	id={this.S4y6}	PATCH	true	aHV	subscriptions | id	
+j.OiFy	5	Master	crix-static.upbit.com		/nonce*/crix_master_timestamp	nonce={System.currentTimeMillis()}	GET	false	qEI7	crix_master_timestamp | nonce	
+j.OjTY	1	Upbit	ccx.upbit.com	api/v1	/open_api/tokens/unblock		POST	true	JJPe	open_api | tokens | unblock | access_key | scope	
+j.Om7	4	Push v2	push-api.upbit.com	v2|v3	/subscriptions	{strIntern}={?}; {?a@603}={strBQNA}	GET	true	MSdZ	subscriptions	
+j.OuUF	2	Quotation	crix-api-cdn.upbit.com	v1	/crix/recent/prices	baseCurrencyCode={this.S4y6}	GET	false		crix | recent | prices | baseCurrencyCode	
+j.Ow1I	7	Upbit	ccx.upbit.com	api/v1	/workflows/fund_password_and_totp/verify		POST	true	nUjM	workflows | fund_password_and_totp | verify | workflow_txid | fund_password | security_token	
+j.o71j	20	OCR	kr-druid-ocr.upbit.com	api/kr/ocr	/v2.1/foreign/verify		GET	true	pMF	v2.1 | foreign | verify | tx_id	
+j.oOHz	1	Upbit	ccx.upbit.com	api/v1	/tx_id*/{?a@377}/cms_account_ars/status	tx_id={this.S9sc}	GET	true	Qm	cms_account_ars | status | tx_id	
+j.oTtg	1	Upbit	ccx.upbit.com	api/v1	/open_api/tokens		PUT	true		open_api | tokens | tx_id | access_keys | trusted_ip_list	
+j.oUf	36	Upbit twap	ccx.upbit.com	scheduled-invest/api/v1/twap	/members/settings		GET	true	OG7	members | settings	
+j.oXPE	36	Upbit twap	ccx.upbit.com	scheduled-invest/api/v1/twap	/order-plans/done	start_date={this.Y3sL}; start_date*; limit={this.S9sc}; next={this.r9QI}	GET	true	klAt	order-plans | done | start_date | market | currency | limit | next	
+j.ohHv	37	Upbit auto-order	ccx.upbit.com	auto-order/api/v1	/orders/available-markets	service={this.BaF4.getCode()}	GET	true	MMNI	orders | available-markets | service	
+j.P33q	16	Upbit preview	ccx.upbit.com	preview/v1	/upbit/auth		GET	false	iCrJ	upbit | auth	
+j.PE	22	Upbit autoinvest	ccx.upbit.com	autoinvest/api/v1	/page*	page={this.BaF4}; size={this.BQNA}	GET	true	J1lN	page | size | state	
+j.PRp	1	Upbit	ccx.upbit.com	api/v1	/orders/clear/all-pockets		GET	true	RGmj	orders | clear | all-pockets	
+j.PZe	6	Cs v1	cs-hc.upbit.com	api/v1|v2|v3	/categories/category_type*	{strIntern}={?}	GET	true	u5	categories | category_type	
+j.PeL_1	6	Cs v1	cs-hc.upbit.com	api/v1|v2|v3	/{?a@558}/{this.S4y6}		GET	false	kyKn		
+j.PhDx	36	Upbit twap	ccx.upbit.com	scheduled-invest/api/v1/twap	/members/settings		GET	true	OG7	members | settings | application/json; charset=utf-8	
+j.Piiz	1	Upbit	ccx.upbit.com	api/v1	/member_settings/cash_receipt	{strIntern}={?}	GET	true	Qm	member_settings | cash_receipt | confirmation	
+j.PkB	3	ApiManager	api-manager.upbit.com	api/v1	/banner_groups	screen={str2}; os={str3}	GET	false	mE0Z	banner_groups | screen | os	
+j.Ptq	1	Upbit	ccx.upbit.com	api/v1	/deposits/networks	currency={this.S9sc}	GET	true		deposits | networks | currency	
+j.pB	43	Upbit pocket	ccx.upbit.com	pocket/api/v1	/pockets/{this.S9sc}/deactivate/chance		GET	true		pockets | deactivate | chance	
+j.pEeG	2	Quotation	crix-api-cdn.upbit.com	v1	/crix/notice	code={this.S9sc}; noticeType={this.BQNA.getType()}; nonce={System.currentTimeMillis()}	GET	false		crix | notice | code | noticeType | nonce	
+j.pKP	1	Upbit	ccx.upbit.com	api/v1	/personal_settings/exchange_ranking_tag		GET	true		personal_settings | exchange_ranking_tag	
+j.pLpA	21	ApiManager graphql	api-manager.upbit.com	graphql			POST	false	xCD3	query { keyValueEntries(keys: 	
+j.pQvl	1	Upbit	ccx.upbit.com	api/v1	/withdraws/phone/recent		GET	true		withdraws | phone | recent	
+j.pSeW	1	Upbit	ccx.upbit.com	api/v1	/覸楮㜳숍/network/wallet		GET	false		覸楮㜳숍 | network | wallet	
+j.pcRC	46	GrowthEvent	apps.upbit.com	events/v1	/new-event-alert/opt-in*		GET	true	YmO	new-event-alert | opt-in	
+j.peIU	1	Upbit	ccx.upbit.com	api/v1	/uma/orderbook_agreement		POST	true	JqFw	uma | orderbook_agreement | provide	
+j.pfsT	1	Upbit	ccx.upbit.com	api/v1	/deposits/virtual_bank_account*		GET	true	yUis	deposits | virtual_bank_account	
+j.pkiC	29	Push v3	push-api.upbit.com	v2|v3	/group-subscriptions*		PUT	true	BkXv	group-subscriptions | group_name | content_name | content_options	
+j.pwxQ	1	Upbit	ccx.upbit.com	api/v1	/giwa/withdraws		POST	true	JqFw	giwa | withdraws | action_uuid | two_factor_type | tx_id | withdraw_confirmation	
+j.Q6tZ	42	PubInfo	pub-info.upbit.com	api/v1	/announcements/search	os={this.S9sc}; search={this.r9QI}; page={this.BaF4}; per_page={this.BQNA}; category={this.S4y6}	GET	false	vLnz	announcements | search | os | page | per_page | category	
+j.QFrz	22	Upbit autoinvest	ccx.upbit.com	autoinvest/api/v1	/executions/{this.BQNA}		GET	true	SDc2	executions	
+j.QKK	1	Upbit	ccx.upbit.com	api/v1			GET	true		basic	
+j.QRA5	22	Upbit autoinvest	ccx.upbit.com	autoinvest/api/v1	/presets		GET	true		presets	
+j.QX6	1	Upbit	ccx.upbit.com	api/v1	/members/me/order_chance	market={this.BaF4}; pocketUuid={this.S9sc}	GET	true	RwpA	members | me | order_chance | market | pocketUuid	
+j.QXkk	1	Upbit	ccx.upbit.com	api/v1	/orders/clear	side*; {?a@465}={this.BQNA}	PATCH	true		orders | clear | side	
+j.QXxC	31	CmsDisclosure	cms-disclosure-api.upbit.com	api	/v1/disclosure	page={this.S9sc}; size={this.BaF4}	GET	false	Wijv	v1 | disclosure | page | size	
+j.Qdz	1	Upbit	ccx.upbit.com	api/v1	/personal_settings/exchange_ranking_tag		GET	true		personal_settings | exchange_ranking_tag	
+j.Qfw	4	Push v2	push-api.upbit.com	v2|v3	/devices*		POST	true	Void	devices | os	
+j.Ql3E	1	Upbit	ccx.upbit.com	api/v1	/certifications/{?a@394}/totp/request_two_factor		GET	true	iR4A	certifications | totp | request_two_factor	
+j.QsPo	29	Push v3	push-api.upbit.com	v2|v3	/group-subscriptions	{?a@410}={this.BaF4}	GET	true	BkXv	group-subscriptions	
+j.Qsl	1	Upbit	ccx.upbit.com	api/v1	/upbit/auth		PUT	false	iCrJ	upbit | auth | refresh_token | testtest | ubt_INIT_REQEUST_HEADER_NO_REFRESH_TOKEN	
+j.QxEl	1	Upbit	ccx.upbit.com	api/v1	/{?a@451}/markets	{?a@489}={str2}	GET	true	n0YG	markets	
+j.q7QY	1	Upbit	ccx.upbit.com	api/v1	/kyc/account/cms/ownership/verify		POST	true	Qm	kyc | account | cms | ownership | verify | tx_id | otp	
+j.qQzG	1	Upbit	ccx.upbit.com	api/v1	/transfers*		POST	true	QOwB	transfers | application/json; charset=utf-8	
+j.qVXq	1	Upbit	ccx.upbit.com	api/v1	/open_api/token/scopes		GET	true		open_api | token | scopes	
+j.qlAW	1	Upbit	ccx.upbit.com	api/v1	/withdraws/coin/amount*		POST	true	a8oM	withdraws | coin | amount | address | currency | transaction_type | two_factor_type | memo	
+j.quj4	1	Upbit	ccx.upbit.com	api/v1	/order_receipts		GET	true		order_receipts	
+j.R1ZR	1	Upbit	ccx.upbit.com	api/v1	/members/terms_agreement/bulk		POST	true		members | terms_agreement | bulk | terms | agreed	
+j.R9di	13	OAuth v1	accounts.upbit.com	oauth/v1	/authorize		POST	true	Be6S	authorize | client_id | redirect_uri | response_type | key_hash | scopes | code_challenge | state	
+j.RIPL	6	Cs v1	cs-hc.upbit.com	api/v1|v2|v3	/qna/answer/read		POST	true	aHV	qna | answer | read | question_id | read_state	
+j.RKKD	3	ApiManager	api-manager.upbit.com	api/v1	/coin_info/pub/{sb.toString()}		GET	false	wlxF	coin_info | pub | .json	
+j.RRT6	1	Upbit	ccx.upbit.com	api/v1	/certifications/two_factor_auths/status	two_factor_type={this.S9sc.getCode()}; tx_id={this.S4y6}	GET	true	BQ0g	certifications | two_factor_auths | status | two_factor_type | tx_id	
+j.RRw	18	Attraction	attraction.upbit.com		/certification-issuabilities/{str}		GET	true	UU2D	certification-issuabilities	
+j.RTnZ	1	Upbit	ccx.upbit.com	api/v1	/{?a@408}/exchange_tab		GET	true		exchange_tab	
+j.Rb35	13	OAuth v1	accounts.upbit.com	oauth/v1	/authorize	response_type={this.BQNA}; client_id={this.S9sc}; response_type*; state={this.BaF4}	GET	true	sT91	authorize | response_type | client_id | state	
+j.Rfov	27	DataLab	datalab-static.upbit.com	platform/v1	/index/candles/lines/{this.BQNA}/{this.S4y6}		GET	false	HyzC	index | candles | lines	
+j.RgjE	1	Upbit	ccx.upbit.com	api/v1	/status/network/histories	currency={this.S9sc}; net_type={this.BQNA}; page={this.BaF4}; per={this.S4y6}	GET	false	v9Mo	status | network | histories | currency | net_type | page | per	
+j.RjD	1	Upbit	ccx.upbit.com	api/v1	/certifications/krw_account/cms_account_ownership/verify		POST	true	Qm	certifications | krw_account | cms_account_ownership | verify | tx_id | otp | async	
+j.Rl6B	1	Upbit	ccx.upbit.com	api/v1	/personal_settings/exchange_ranking_tag/content	key={this.S9sc}	GET	true	CFN2	personal_settings | exchange_ranking_tag | content | key	
+j.RlGU	1	Upbit	ccx.upbit.com	api/v1	/{?a@484}/quick_payment		GET	true	FUkm	quick_payment	
+j.RlLe	42	PubInfo	pub-info.upbit.com	api/v1	/categories	os={this.BaF4}	GET	false	Ohsq	categories | os	
+j.RtK0	12	NFT	nx.upbit.com	nx	/v1/notification-settings/do-not-disturb		PUT	true	Ctcc	v1 | notification-settings | do-not-disturb | isActivated | kstStartHour | kstEndHour	
+j.RwnY	1	Upbit	ccx.upbit.com	api/v1	/deposits/coin_address	currency={this.S9sc}; net_type={this.BaF4}	GET	true	zPdC	deposits | coin_address | currency | net_type	
+j.r3jX	1	Upbit	ccx.upbit.com	api/v1	/member_settings/cash_receipt		GET	true	XdPG	member_settings | cash_receipt	
+j.rmv	31	CmsDisclosure	cms-disclosure-api.upbit.com	api	/v1/disclosure/{this.BQNA}	is_darkmode={this.BaF4}	GET	false	r1c	v1 | disclosure | is_darkmode	
+j.rnVb	1	Upbit	ccx.upbit.com	api/v1	/personal_settings/exchange_sector_tag*		GET	true		personal_settings | exchange_sector_tag	
+j.rtdC	1	Upbit	ccx.upbit.com	api/v1	/member_feature_settings	{strIntern}={lD3p.S4y6(iterable, (CharSequence) str2, null, nul}	GET	true		member_feature_settings | uid	
+j.S1og	1	Upbit	ccx.upbit.com	api/v1	/favorites/markets/밀퀏汹		GET	true	n0YG	favorites | markets | 밀퀏汹	
+j.SEnM	1	Upbit	ccx.upbit.com	api/v1	/open_api/token	access_key_digest={this.S4y6}	GET	true	MTG9	open_api | token | access_key_digest	
+j.SPX7	3	ApiManager	api-manager.upbit.com	api/v1	/kv/{this.S9sc}	nonce={System.currentTimeMillis()}	GET	false	e5Zm	kv | nonce	
+j.SbDm	1	Upbit	ccx.upbit.com	api/v1	/kyc/account/cms/ownership/request	tx_id={this.BaF4}	GET	true	j1xi	kyc | account | cms | ownership | request | tx_id	
+j.Svi8	20	OCR	kr-druid-ocr.upbit.com	api/kr/ocr	/v2.1/korean/verify		POST	true	pMF	v2.1 | korean | verify | tx_id | id_type | name	
+j.SzgY	1	Upbit	ccx.upbit.com	api/v1	/members/terms_agreement		GET	true		members | terms_agreement	
+j.SznA	42	PubInfo	pub-info.upbit.com	api/v1	/announcements/latest	os={this.BaF4}	GET	false	wwWY	announcements | latest | os	
+j.s9Ar	1	Upbit	ccx.upbit.com	api/v1	/open_api/trust_ip/validate	ips={this.S9sc}	GET	true	DQ4	open_api | trust_ip | validate | ips	
+j.sDRQ	1	Upbit	ccx.upbit.com	api/v1	/open_api/tokens/block		POST	true	JJPe	open_api | tokens | block | access_key | scope | pin_bio_token_tx_id	
+j.sHO7	20	OCR	kr-druid-ocr.upbit.com	api/kr/ocr	/v2/korean/register		POST	true	U4Es	v2 | korean | register | image/jpg | id_image | encrypted_key	
+j.sK5c	1	Upbit	ccx.upbit.com	api/v1	/applications	client_id={this.BaF4}	PATCH	true	Qm	applications | client_id	
+j.sL7	1	Upbit	ccx.upbit.com	api/v1	/kyc/account/ownership/request		POST	true	BGlc	kyc | account | ownership | request | bank | account_number | confirmation	
+j.sPo	11	Cs v2	cs-hc.upbit.com	api/v1|v2|v3	/travelrule/deposit_submit		POST	true	kvM	travelrule | deposit_submit | deposit_uuid | txid | exchange | attachment | description | privacy_confirm	
+j.seAt	1	Upbit	ccx.upbit.com	api/v1	/upbit/auth		POST	false	iCrJ	upbit | auth | client_id	
+j.sgtw	12	NFT	nx.upbit.com	nx	/v1/notification-settings/do-not-disturb		GET	true	Ctcc	v1 | notification-settings | do-not-disturb	
+j.TJXm	2	Quotation	crix-api-cdn.upbit.com	v1	/crix/trades/ticks	nonce={System.currentTimeMillis()}; code={this.BQNA}; count*	GET	false		crix | trades | ticks | nonce | code | count	
+j.TYNR	4	Push v2	push-api.upbit.com	v2|v3	/subscriptions*		POST	true	J6GM	subscriptions | content_name | target_price	
+j.Tcd4	36	Upbit twap	ccx.upbit.com	scheduled-invest/api/v1/twap	/order-plans/{this.BQNA}/summaries/failed		GET	true	fbLG	order-plans | summaries | failed	
+j.Tjj6	38	Upbit exchange-notification	ccx.upbit.com	exchange/notification/api/v1	/settings		GET	true		settings	
+j.t1d1	1	Upbit	ccx.upbit.com	api/v1	/funds/account/{AW37.BaF4}		PUT	true	Qlyv	funds | account | currency | price	
+j.tGpy	36	Upbit twap	ccx.upbit.com	scheduled-invest/api/v1/twap	/order-plans/all/processing	currency={this.BaF4}	GET	true	SFK7	order-plans | all | processing | start_date | end_date | market | currency	
+j.tLoA	1	Upbit	ccx.upbit.com	api/v1	/withdraws/crypto/request		POST	true	bxo	withdraws | crypto | request | currency | address | tx_id | transaction_type | fee | memo	
+j.tRKa	1	Upbit	ccx.upbit.com	api/v1	/upbit/qrcode/auth		POST	true	Qm	upbit | qrcode | auth | qrcode_token | authorize_number	
+j.tV4n	1	Upbit	ccx.upbit.com	api/v1		orders/pockets/clear*	GET	true	Unit	orders/pockets/clear	
+j.tYU4	1	Upbit	ccx.upbit.com	api/v1	/uma/carfs/submit		POST	true	Qm	uma | carfs | submit	
+j.tkty	1	Upbit	ccx.upbit.com	api/v1	/deposit_interests/firm_banking_account/valid		GET	true	JqFw	deposit_interests | firm_banking_account | valid	
+j.tlJP	3	ApiManager	api-manager.upbit.com	api/v1	/laboratory	{strIntern}={?}; os*	GET	false		laboratory | os	
+j.tpIh	24	FraudReporting	ufr.upbit.com	v2	/suspicious-transactions/name*		POST	false	Unit	suspicious-transactions | name | email | phone | details | currencyName | form | Required value was null. | attachment	
+j.tq	43	Upbit pocket	ccx.upbit.com	pocket/api/v1	/pockets/chance		GET	true	vaSc	pockets | chance	
+j.tsjL	48	CCX_PUBLIC	ccx-public.upbit.com	info/public-api/v1	/market-notices	market={this.S9sc}	GET	false	TIPp	market-notices | market	
+j.U1QA	32	Cs v3	cs-hc.upbit.com	api/v1|v2|v3	/travelrule/deposit_input_field_corp		GET	true		travelrule | deposit_input_field_corp	
+j.U2Q0	1	Upbit	ccx.upbit.com	api/v1	/wallet/list	{strIntern}={?}	GET	true		wallet | list | wc_version	
+j.UJNR	43	Upbit pocket	ccx.upbit.com	pocket/api/v1	/pockets		POST	true	kmam	pockets | name	
+j.UiTH	2	Quotation	crix-api-cdn.upbit.com	v1	/crix/trends/acc_trade_price_24h	includeNonactive={z}; codeOnly={z2}; newListingMarketEmphasis={z3}; regionCode={str2}; nonce={System.currentTimeMillis()}	GET	false		crix | trends | acc_trade_price_24h | includeNonactive | codeOnly | newListingMarketEmphasis | regionCode | nonce	
+j.u2y0	42	PubInfo	pub-info.upbit.com	api/v1	/announcements/{this.BQNA}	os={this.BaF4}; is_darkmode={this.S9sc}	GET	false	qt0J	announcements | os | is_darkmode	
+j.u51p	1	Upbit	ccx.upbit.com	api/v1	/additional_request_two_factor/status		POST	true	C0sZ	additional_request_two_factor | status | tx_id | two_factor_type	
+j.uDXQ	1	Upbit	ccx.upbit.com	api/v1	/uma/kyc/validation/workplace/address		POST	true	String	uma | kyc | validation | workplace | address	
+j.uJyW	36	Upbit twap	ccx.upbit.com	scheduled-invest/api/v1/twap	/order-plans*		POST	true	MOU0	order-plans | application/json; charset=utf-8	
+j.uMoI	1	Upbit	ccx.upbit.com	api/v1	/withdraws/phone/request_two_factor		POST	true	SN4f	withdraws | phone | request_two_factor | two_factor_type | currency | amount | recipient_name | recipient_phone	
+j.uQM	1	Upbit	ccx.upbit.com	api/v1	/delete	personal_wallet_id={this.BaF4}	GET	true	Qm	delete | personal_wallet_id	
+j.ubvd	3	ApiManager	api-manager.upbit.com	api/v1	/emergency_notice	{strIntern}={?}	GET	false	ZeN3	emergency_notice | os	
+j.ugRq	1	Upbit	ccx.upbit.com	api/v1	/travelrule/vasps/rule_out/consent		POST	true	Qm	travelrule | vasps | rule_out | consent | vasp_id	
+j.uiqJ	30	CmsNews	cms-news-api.upbit.com	api	/v2/coin-report		GET	false	v7nG	v2 | coin-report | page	
+j.V2wx	31	CmsDisclosure	cms-disclosure-api.upbit.com	api	/v1/disclosure/search	query={this.S4y6}; page={this.S9sc}; size={this.BaF4}	GET	false	Wijv	v1 | disclosure | search | query | page | size	
+j.V4Pf	3	ApiManager	api-manager.upbit.com	api/v1	/emergency_popup/maintenance	{strIntern}={?}	GET	false	EmergencyPopupResponse	emergency_popup | maintenance | os	
+j.V8RR	1	Upbit	ccx.upbit.com	api/v1	/funds/account/{AW37.BaF4}	currency={str}	PATCH	true	Qlyv	funds | account | currency	
+j.VFkX	1	Upbit	ccx.upbit.com	api/v1	/network/list	wallet_id={this.S9sc}	GET	true		network | list | wallet_id	
+j.VR7N	18	Attraction	attraction.upbit.com		/v2/portfolio/daily_profit_by_month	{strIntern}={?}; fmt*; {?b@706}={this.S9sc}; {?a@713}={this.S4y6.S4y6()}	GET	true	hQs4	v2 | portfolio | daily_profit_by_month | fmt	
+j.VbX9	1	Upbit	ccx.upbit.com	api/v1	/withdraws/recent	currency={str2}; currency*; net_type={this.S4y6}; state={str3}	GET	true		withdraws | recent | currency | net_type | state	
+j.Vib0	1	Upbit	ccx.upbit.com	api/v1	/withdraws/krw/cms/request		POST	true	bxo	withdraws | krw | cms | request | amount | tx_id | two_factor_type | withdraw_confirmation	
+j.VlH	1	Upbit	ccx.upbit.com	api/v1	/whitelists/currency*	net_type={this.S9sc}	GET	true		whitelists | currency | net_type	
+j.Vr3p	1	Upbit	ccx.upbit.com	api/v1	/members/leave/chance		GET	true	Vh1e	members | leave | chance	
+j.v25	1	Upbit	ccx.upbit.com	api/v1	/certifications/identity/change/request_otp		POST	true	YiTC	certifications | identity | change | request_otp | name | identity_number | phone_number | carrier_code	
+j.v6sm	18	Attraction	attraction.upbit.com		/{?a@556}/available_date		GET	true	PZOv	available_date	
+j.vJvE	1	Upbit	ccx.upbit.com	api/v1	/staking/currencies	currency={this.BQNA}	GET	true	WCLg	staking | currencies | currency	
+j.vNQh	1	Upbit	ccx.upbit.com	api/v1	/funds/fiat_sum	locked={this.S9sc}	GET	true	YUx5	funds | fiat_sum | locked	
+j.vZa1	1	Upbit	ccx.upbit.com	api/v1	/members/me/order_chance	market={str}; nonce={jS4y6}	GET	true	RwpA	members | me | order_chance | market | nonce	
+j.vfCY	1	Upbit	ccx.upbit.com	api/v1	/orders/pockets/cancel_and_new		POST	true	JsBI	orders | pockets | cancel_and_new	
+j.vfNx	1	Upbit	ccx.upbit.com	api/v1	/members		PUT	true	JqFw	members | nick	
+j.vmmF	1	Upbit	ccx.upbit.com	api/v1	/funds/account/avg_buy_price/get	currency={this.BaF4}; unit_currency={this.BQNA}	GET	true	zWW	funds | account | avg_buy_price | get | currency | unit_currency	
+j.vn6Q	1	Upbit	ccx.upbit.com	api/v1	/orders*		POST	true	XNip	orders	
+j.vva1	2	Quotation	crix-api-cdn.upbit.com	v1	/crix/trends/trade_price	includeNonactive={z}; codeOnly={z2}; newListingMarketEmphasis={z3}; regionCode={str2}; nonce={System.currentTimeMillis()}	GET	false		crix | trends | trade_price | includeNonactive | codeOnly | newListingMarketEmphasis | regionCode | nonce	
+j.W4jv	1	Upbit	ccx.upbit.com	api/v1	/order_receipts/reset		PUT	true	String	order_receipts | reset	
+j.W4uG	20	OCR	kr-druid-ocr.upbit.com	api/kr/ocr	/v1/public_key		GET	false	TYS	v1 | public_key	
+j.WDgQ	1	Upbit	ccx.upbit.com	api/v1	/signin/dormancy/release		GET	true	Qm	signin | dormancy | release	
+j.WEj	1	Upbit	ccx.upbit.com	api/v1	/members/me/primary		GET	true	MembersMePrimaryResponse	members | me | primary	
+j.WGhp	1	Upbit	ccx.upbit.com	api/v1	/kyc/basic_and_addition		GET	true	llvC	kyc | basic_and_addition	
+j.WMVX	5	Master	crix-static.upbit.com		/v2/crix_master	nonce={jS4y6}	GET	false		v2 | crix_master | nonce	
+j.WPa	18	Attraction	attraction.upbit.com		/certifications/transaction/{str}		POST	true	SPQl	certifications | transaction | pin_txid | member_uuid_list	
+j.WXI8	22	Upbit autoinvest	ccx.upbit.com	autoinvest/api/v1	/recurring-buys/validations		GET	true	nAJk	recurring-buys | validations	
+j.WscM	18	Attraction	attraction.upbit.com		/v2/pocket/monthly_profit_by_year	{strIntern}={?}; fmt*; {?a@252}={this.S9sc}	GET	true	hQs4	v2 | pocket | monthly_profit_by_year | fmt	
+j.WusT	1	Upbit	ccx.upbit.com	api/v1	/uma/carfs/details		GET	true	P4p	uma | carfs | details	
+j.Wz3f	15	UpbitLogin v1	ccx.upbit.com	login/v1|v2	/identity_verification/carriers		GET	false		identity_verification | carriers	
+j.w2xc	1	Upbit	ccx.upbit.com	api/v1	/deposits/phone	txid={this.S9sc}	GET	true	hsjv	deposits | phone | txid	
+j.w7lD	32	Cs v3	cs-hc.upbit.com	api/v1|v2|v3	/travelrule/deposit_input_field		GET	true		travelrule | deposit_input_field	
+j.wI5S	1	Upbit	ccx.upbit.com	api/v1	/fund_sources/krw_defaults		GET	true	op1Y	fund_sources | krw_defaults	
+j.wJtr	22	Upbit autoinvest	ccx.upbit.com	autoinvest/api/v1	/currencies*		GET	true		currencies	
+j.wiB	18	Attraction	attraction.upbit.com		/certifications/interest_receipt/{str}		POST	true	SPQl	certifications | interest_receipt | pin_txid | start_date	
+j.ws6f	1	Upbit	ccx.upbit.com	api/v1	/funds/dtw_histories/extended/by-pocket	currency={this.S9sc}; filter={lowerCase}; page={this.BQNA}; per={this.BaF4}	GET	true	jTbk	funds | dtw_histories | extended | by-pocket | currency | filter | page | per	
+j.wyQD	1	Upbit	ccx.upbit.com	api/v1	/applications*		GET	true		applications	
+j.X8VR	20	OCR	kr-druid-ocr.upbit.com	api/kr/ocr	/v2/license/android		GET	false	IwW	v2 | license | android	
+j.Xg3j	43	Upbit pocket	ccx.upbit.com	pocket/api/v1	/pockets/uuids*		PATCH	true		pockets | uuids	
+j.Xg6U	1	Upbit	ccx.upbit.com	api/v1	/kyc/workflows		GET	true	RnmW	kyc | workflows	
+j.xDwg	1	Upbit	ccx.upbit.com	api/v1	/members/carf		GET	true	W7jb	members | carf	
+j.xE88	1	Upbit	ccx.upbit.com	api/v1	/whitelists/currency*/register/request_two_factor		GET	true	d891	whitelists | register | request_two_factor | currency | nickname	
+j.xVph	22	Upbit autoinvest	ccx.upbit.com	autoinvest/api/v1	/two-factors*		POST	true	refA	two-factors	
+j.xXrf	22	Upbit autoinvest	ccx.upbit.com	autoinvest/api/v1	/currency_code*		POST	true	P2H8	currency_code | total	
+j.xaoJ	38	Upbit exchange-notification	ccx.upbit.com	exchange/notification/api/v1	/settings*		PUT	true	v1ur	settings | enabled | service_type	
+j.xgK	1	Upbit	ccx.upbit.com	api/v1	/favorites/markets		POST	true	n0YG	favorites | markets	
+j.YBYL	22	Upbit autoinvest	ccx.upbit.com	autoinvest/api/v1	/recurring-buys/{this.S4y6}/pause		GET	true	P2H8	recurring-buys | pause	
+j.YIOD	1	Upbit	ccx.upbit.com	api/v1	/{?a@414}/account		GET	true	zNWd	account	
+j.YKAr	1	Upbit	ccx.upbit.com	api/v1	/upbit/{?a@397}/all		PATCH	true	Unit	upbit | all	
+j.YKn	42	PubInfo	pub-info.upbit.com	api/v1	/announcements	page={this.S4y6}; per_page={this.BaF4}; category={this.BQNA}; os={this.S9sc}	GET	false	vLnz	announcements | page | per_page | category | os	
+j.YSrO	1	Upbit	ccx.upbit.com	api/v1	/withdraws/crypto/fiat_amount_token		POST	true	FMzo	withdraws | crypto | fiat_amount_token | currency | fiat_amount	
+j.Ybnc	43	Upbit pocket	ccx.upbit.com	pocket/api/v1	/pockets/{this.S4y6}/name		PATCH	true		pockets | name	
+j.YfQ8	1	Upbit	ccx.upbit.com	api/v1	/withdraws/networks	currency={this.BaF4}	GET	true		withdraws | networks | currency	
+j.YkNY	1	Upbit	ccx.upbit.com	api/v1	/kyc/account/ownership/verify		POST	true	Qm	kyc | account | ownership | verify | tx_id | otp | async	
+j.YpXh	36	Upbit twap	ccx.upbit.com	scheduled-invest/api/v1/twap	/order-plans/{this.S9sc}		GET	true	MOU0	order-plans	
+j.y1fo	13	OAuth v1	accounts.upbit.com	oauth/v1	/on-chain-verify/authorize		POST	true	nQIt	on-chain-verify | authorize | client_id | redirect_uri | response_type | scopes | code	
+j.y5Iy	this.BaF4	?	?				GET	false		Upbit-Certification | Upbit-Sequence | Upbit-Signature	
+j.y5t	1	Upbit	ccx.upbit.com	api/v1	/bank_kycx/unblock_long_term*		GET	true	JqFw	bank_kycx | unblock_long_term	
+j.y6qW	1	Upbit	ccx.upbit.com	api/v1	/members/terms_agreement*		POST	true	gkh	members | terms_agreement | term | agreed | token	
+j.yXkh	1	Upbit	ccx.upbit.com	api/v1	/signature/uuid*		POST	true	FUyW	signature | uuid	
+j.yb3P	34	CCX_PUBLIC	ccx-public.upbit.com	recurring-buy/api/v1	/currencies*		GET	false		currencies	
+j.yo2a	1	Upbit	ccx.upbit.com	api/v1	/personal_settings/exchange_ranking_tag/full		GET	true	lv	personal_settings | exchange_ranking_tag | full	
+j.yx8a	1	Upbit	ccx.upbit.com	api/v1	/whitelists/coin/on/request_two_factor		POST	true	iR4A	whitelists | coin | on | request_two_factor | two_factor_type	
+j.yxZh	43	Upbit pocket	ccx.upbit.com	pocket/api/v1	/pockets/slots		PATCH	true		pockets | slots | items	
+j.Z8Ye	1	Upbit	ccx.upbit.com	api/v1	/whitelists/two_factor_type*/off/request		POST	true	Qm	whitelists | off | request | two_factor_type	
+j.ZER8	1	Upbit	ccx.upbit.com	api/v1	/certifications/identity/verification/name*		POST	true	eGEy	certifications | identity | verification | name | identity_number | phone_number | carrier_code	
+j.ZMW	29	Push v3	push-api.upbit.com	v2|v3	/group-subscriptions		GET	true	BkXv	group-subscriptions | group_name | content_options | uuid	
+j.ZR9a	18	Attraction	attraction.upbit.com		/certifications/{str}	page_size={this.BaF4}; cursor*	GET	true	Jgsm	certifications | page_size | cursor	
+j.ZWAv	1	Upbit	ccx.upbit.com	api/v1	/uma/kyc/validation/workplace/name		POST	true	String	uma | kyc | validation | workplace | name	
+j.Zd5	1	Upbit	ccx.upbit.com	api/v1	/giwa/withdraws/actions	action_uuid={this.S9sc}	GET	true	NuLv	giwa | withdraws | actions | action_uuid	
+j.Zdjn	1	Upbit	ccx.upbit.com	api/v1	/travelrule/verify_name/deposit		POST	true	jHU	travelrule | verify_name | deposit | vasp_id | deposit_uuid	
+j.z2Qo_1	1	Upbit	ccx.upbit.com	api/v1	/{?a@473}/{?a@488}		GET	true	QOwB		
+j.zJbR	1	Upbit	ccx.upbit.com	api/v1			POST	true	iR4A	register_request_two_factor | net_type | address | address_alias | wallet_id | two_factor_type	
+j.zMft_1	1	Upbit	ccx.upbit.com	api/v1	/{?a@374}/{?a@382}		GET	true	Nzp		
+j.zhOD	4	Push v2	push-api.upbit.com	v2|v3	/messages/notifications/{this.S4y6}		GET	true	LY6o	messages | notifications	
+j.zw5m	1	Upbit	ccx.upbit.com	api/v1	/members/me/private		GET	true	MembersMePrivateResponse	members | me | private	
+j.zyoZ	6	Cs v1	cs-hc.upbit.com	api/v1|v2|v3	/qna*/{this.S4y6}		GET	true	IAFU	qna	
