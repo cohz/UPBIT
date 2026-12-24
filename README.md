@@ -14,7 +14,7 @@
 
 | 경로 | 내용 |
 |---|---|
-| **`report/`** | 분석 리포트 본문 ([`UPBIT.md`](report/UPBIT.md)) + 전수표 [`listing-config-signal.md`](report/listing-config-signal.md)·[`delisting-wallet-signal.md`](report/delisting-wallet-signal.md) |
+| **`report/`** | 분석 리포트 본문 ([`UPBIT.md`](report/UPBIT.md)) + 전수표/분석 [`listing-config-signal.md`](report/listing-config-signal.md)·[`delisting-wallet-signal.md`](report/delisting-wallet-signal.md)·[`microstructure-edges.md`](report/microstructure-edges.md)·[`orderbook-identity.md`](report/orderbook-identity.md)·[`listing-5min-backtest.md`](report/listing-5min-backtest.md) |
 | **`data/`** | **자료** — 정적 분석으로 앱에서 추출·복호화한 산출물 |
 | `data/strings/` | 복호화 문자열 (`decrypted_strings_bulk.tsv` 9,603행 등), URL 표, 커버리지 |
 | `data/endpoints/` | **API 지도** (`endpoints.tsv` 432행), 요청 클래스 맵, 호스트 목록, 콜사이트 덤프(`callsites/`) |
