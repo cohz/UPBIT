@@ -44,5 +44,10 @@
 - 주문: gw `/exchange/*`(AutoSplitOrder/TWAP 등 고급주문), `/asset/*`(잔고·평단·출금가능).
 - 보안: ASM(앱실드), FIDO, OCR 패키지락.
 
+## 7. 문자열 심층 마이닝 (신규상장·보안)
+- **하드코딩 시크릿 없음**(테스트 문자열뿐). 외부 호스트: posicube(OCR KYC)·ahnlab TDS(앱보안)·KB/kakao(뱅킹·간편인증)·braze/appsflyer(분석)·tradingview.
+- **신규상장 내부 구조**(앱 내부·gw/인증, 공개 아님): `newCoinList`·`newCoins`·`newlyListedCoinData`·`NEWLY_LISTED_RES_IDX`·`isNewCoin`·`realTimeNewCoinRegister`·`UP_LISTING_PUSH`(상장 푸시알림 타입)·`CRYPTO_LISTING`·`_speciallaw/network/NewTokenInfo`(특금법 토큰정보).
+- `/v1/market/all?isDetails=true` 공개필드 = `market, korean_name, english_name, **market_warning**`(신규코인 플래그 없음). → **신규상장 정보는 gw(인증) 쪽**이며, 업비트처럼 공개로 수주 전 노출되는 채널은 빗썸엔 안 보임.
+
 ## 결론
 빗썸은 **업비트 호환 `/v1` + 동형 웹소켓**을 제공해 **교차거래소 전략을 단일 코드로** 구현 가능하고, `/v1/candles/minutes`로 **분봉 해상도 레이턴시 측정**이 가능하다. 단 **상장 선행신호의 '길이'는 업비트(수주)가 빗썸(임박)보다 우월** — 선점은 업비트 config 신호로 잡고, 체결/매도는 빗썸 `/v1`·ws로 실행하는 조합이 합리적.
