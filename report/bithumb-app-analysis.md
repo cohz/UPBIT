@@ -15,7 +15,8 @@
 (dev/qa/stage 변형 다수 — 개발환경 URL 노출)
 
 ## 2. 실시간 웹소켓 — 업비트와 동형
-`wss://wss1.bithumb.com/public`(구독형). 채널 타입: **ticker · transaction · orderbook · orderbookdepth**, snapshot/realtime 구분, subscribe/unsubscribe. → 업비트(ticker/trade/orderbook)와 **같은 모델**. 레이턴시 플레이의 실시간 채널.
+`wss://wss1.bithumb.com/public`(구독형, **빗썸 자체 포맷**). 채널 타입: **ticker · transaction · orderbook · orderbookdepth**, snapshot/realtime 구분, subscribe/unsubscribe.
+> ⚠️ **정정(실측)**: 업비트 포맷으로 구독하려면 **`wss://ws-api.bithumb.com/websocket/v1`** 를 써야 함. `wss1.bithumb.com/public`에 업비트 포맷을 보내면 `{"status":"SUCCESS"}` ack만 주고 즉시 끊김(그쪽은 빗썸 고유 포맷 전용). `ws-api.../websocket/v1`에서 trade/orderbook 업비트 동형 수신 확인(trade엔 `ttms`, 업비트 orderbook엔 `tms`; 빗썸 orderbook엔 `tms` 없음).
 
 ## 3. ★ 업비트 호환 `/v1` API — 라이브 검증 완료
 `api.bithumb.com`이 **업비트와 동일 포맷의 `/v1`** 를 제공(전부 HTTP 200 실측):
