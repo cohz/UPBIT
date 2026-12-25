@@ -52,6 +52,31 @@
 
 → **업비트 상장은 마켓 종류(KRW/BTC/USDT) 불문, 그 코인의 KRW 시장(빗썸)을 즉시 끌어올린다.** 단 1분봉에서도 움직임이 상장 分(15:50)에 집중 → 초단위 선행 포착은 여전히 라이브 틱 필요.
 
+## 6. 교차거래소 상장 선후 — 업비트는 "빗썸에 있는 코인"을 나중에 올린다 (실측)
+배치 20종의 최초 거래일 비교(실측, `~`=월단위 근사):
+
+| 빗썸 선행(실측) | 일수 | | 빗썸 선행(근사) |
+|---|---|---|---|
+| ZEST | 64일 | | SUSHI ~2101, REQ ~1645, RPL ~1310 |
+| US | 49일 | | EIGEN ~761, DBR ~700, COOKIE ~668 |
+| KGEN | 46일 | | SXT ~579, VERONA ~395 |
+| DNA | 40일 | | BANK/AEON ~153, TRB ~122 |
+| ACU | 40일 | | |
+
+- **20종 중 16종 빗썸 선상장, 3종 동시(CT·HYPE·ON 1일차), 업비트 선상장은 CARDS 1종뿐.**
+- → **탐지 시점(업비트 config paused 생성)에 해당 코인은 십중팔구 이미 빗썸/바이낸스에서 거래 중** = **포지셔닝 자체는 성립**(매집 가능).
+- ⚠️ 단 SUSHI·REQ류는 수년 전부터 상장돼 "업비트 상장 펌핑" 효과가 희석 + §2 백테스트대로 **보유기간(수주) 하락이 지배** → 하락장에선 여전히 손실(−99.8%). 포지셔닝 가능 ≠ 수익.
+
+## 7. 업비트 KRW 추가상장 워치리스트 — 62종 (실측 교집합)
+업비트 BTC/USDT엔 있고 KRW엔 없는 79종 중 **빗썸 KRW에 이미 있는 62종**(= KRW추가 유력 모집단):
+`ACS ACU AEON AIOZ ALLO APE ARPA AUDIO BANK BICO BNT BRETT CHR COOKIE CTR CTSI CYS DBR DNA EDEN EIGEN ENJ EPT FLR FORT GEN GRAM GWEI HUMA ICNT INIT JOE KGEN LDO LWP MAGIC NEX NEXO OBSR OGN OSMO PAXG PEAQ RAD REI REQ REZ RLC RPL SAPIEN SCR SHELL SUSHI SWELL SXT TRB US USELESS VERONA XAN YB ZEST`
+(DNA·US·ACU·KGEN·ZEST는 실제로 이 경로로 업비트 KRW 추가됨)
+
+## 8. 빗썸 자체 선행신호 — 없음 + API 정정
+- 빗썸 `assetsstatus` 선개방(입금1·거래無) **0건**. 공지 API `feed-api.bithumb.com/v1/notices`(무인증 JSON)는 **항상 최신 5건만**(과거조회·lead 없음) → 공지 그 자체이지 선행신호 아님.
+- ⚠️ **API 정정**: 업비트 `api.upbit.com/v1/status/wallet`은 이제 **401(인증필요)**. 무인증 지갑상태는 **`ccx.upbit.com/api/v1/status/wallet`만** 열림.
+- 입금 선개방(deposit_only→working) lead 전수 재확인: **전부 25분 미만**(DIA 24.1분 최대), 긴 케이스 0.
+
 ## 5. 결론
 - **매집-보유로는 정보우위가 돈이 안 됨**(어느 거래소든, 하락장에서 −99.8%).
 - **유일한 단기 알파 후보 = 상장순간 빗썸 선반응 레이턴시 플레이** — 메커니즘은 실측 확정, 그러나 **초단위 실현 가능성은 다음 실제 상장 때 라이브 틱으로 측정해야** 결론 가능.
